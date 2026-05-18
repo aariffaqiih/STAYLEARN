@@ -1,0 +1,8 @@
+.env 
+__pycache__/ 
+*.pyc 
+app.log 
+*.db 
+*.pkl 
+*.joblib 
+~$PITCH.pptx 

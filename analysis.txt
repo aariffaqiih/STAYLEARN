@@ -1,0 +1,17 @@
+Ini analisis menyeluruh yang menarik — StayLearn saat ini sudah menyentuh SDG 4.4 (career skills) dan sebagian 4.1 (dropout prevention), tapi masih banyak target SDG 4 yang belum disentuh sama sekali. Berikut roadmap lengkapnya.Sekarang biarkan saya jelaskan secara mendalam mana yang paling kritis dan mengapa.
+
+---
+
+**Yang paling mengubah game adalah Prioritas 1.** Semua bisa kamu build dengan data yang sudah ada di database sekarang, tanpa perlu dataset baru.
+
+**Equity Dashboard (SDG 4.5)** adalah fitur yang paling "langsung terlihat" oleh pengambil kebijakan kampus. Cukup tambah satu halaman analytics baru di `counselor/analytics.html` yang memfilter data berdasarkan `location_type` (proxy untuk urban/rural) dan `family_income` quintile. Jika dropout rate mahasiswa rural 2x lebih tinggi dari urban, itu adalah temuan yang bisa langsung dibawa ke rapat pimpinan. Ini yang disebut "dampak nyata."
+
+**Financial Barrier Analyzer** adalah fitur yang langsung menyentuh mahasiswa secara individual. Saat `family_income < 5000` dan `financial_aid_status == 0`, sistem seharusnya otomatis menampilkan daftar beasiswa yang bisa diakses — bukan hanya "cari beasiswa" yang generik. Ini menyentuh SDG 4.3 (akses ke pendidikan tinggi) dan 4.b (beasiswa) sekaligus.
+
+**Intervention Effectiveness Tracking** adalah fitur yang membuat StayLearn credible secara akademis. Saat ini sistem bisa memprediksi risiko, tapi tidak bisa membuktikan bahwa intervensi konseling benar-benar berhasil. Jika kamu bisa menghitung "mahasiswa yang dikonseling rata-rata p_dropout turun 18% dalam 30 hari", itu adalah angka yang bisa masuk ke laporan akreditasi BAN-PT atau bahkan paper penelitian.
+
+**Multi-Institutional Benchmark** adalah yang paling ambisius di Prioritas 2, tapi ini yang mengubah StayLearn dari "tool kampus" menjadi "platform nasional." Dengan arsitektur Flask yang sudah kamu miliki, ini berarti menambah satu tabel `institutions` di database, membuat endpoint publik yang mengembalikan aggregated stats, dan membangun landing page sederhana. Kampus lain bisa register dan langsung dapat benchmark.
+
+Satu hal teknis penting: model `LogisticRegression` yang kamu train sekarang belum pernah diuji fairness-nya. Sebelum menampilkan Equity Dashboard, kamu perlu cek apakah model memiliki **algorithmic bias** — misalnya, apakah model lebih sering salah untuk mahasiswa rural dibanding urban? Ini bisa dilakukan dengan menghitung false positive rate dan false negative rate per subgroup di `test_predictor.py`. Tanpa ini, sebuah "equity dashboard" bisa justru memperkuat bias yang sudah ada.
+
+Untuk menjadikan dampak SDG benar-benar terukur dan bisa dikutip, buat satu halaman `public/impact.html` yang menampilkan angka-angka agregat secara real-time: berapa mahasiswa yang diprediksi berisiko tinggi, berapa yang sudah dikonseling, berapa yang status konselingnya "done." Ini adalah "social proof" StayLearn yang bisa masuk ke laporan SDG perguruan tinggi.Kalau mau mulai implementasi salah satu fitur di atas, bilang saja mana yang ingin kamu kerjakan duluan — bisa langsung ke kode.

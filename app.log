@@ -1,0 +1,1423 @@
+2026-03-25 10:53:14,685 INFO: Index page accessed
+2026-03-25 10:53:19,282 INFO: Random data generated
+2026-03-25 10:53:20,971 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 14174.8, 'financial_aid_status': 0, 'distance_to_institute': 15.8, 'internet_connectivity_issues': 2, 'motivation_score': 7, 'stress_levels': 2, 'career_alignment': 1, 'family_support': 1, 'attendance_rate': 73, 'test_scores_avg': 46, 'backlogs': 5, 'teaching_quality_rating': 5}
+2026-03-25 10:53:24,768 INFO: Random data generated
+2026-03-25 10:53:25,431 INFO: Random data generated
+2026-03-25 10:53:26,849 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 36276.6, 'financial_aid_status': 2, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 1, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 91.5, 'test_scores_avg': 55.5, 'backlogs': 8, 'teaching_quality_rating': 7}
+2026-03-25 10:54:00,030 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 75, 'test_scores_avg': 73.5, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:02,990 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 75, 'test_scores_avg': 73.5, 'backlogs': 2, 'teaching_quality_rating': 6}
+2026-03-25 10:54:06,184 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 75, 'test_scores_avg': 73.5, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:08,442 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 75, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:10,588 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 84, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:12,826 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 88.5, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:16,014 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 88.5, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:19,321 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 7, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 88.5, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:21,752 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 2000, 'financial_aid_status': 0, 'distance_to_institute': 16.7, 'internet_connectivity_issues': 1, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 88.5, 'test_scores_avg': 81, 'backlogs': 2, 'teaching_quality_rating': 7}
+2026-03-25 10:54:25,473 INFO: Batch page accessed
+2026-03-25 10:54:53,287 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 10:55:01,676 INFO: Index page accessed
+2026-03-25 10:55:02,814 INFO: Index page accessed
+2026-03-25 11:04:49,915 INFO: Index page accessed
+2026-03-25 11:04:52,264 INFO: Random data generated
+2026-03-25 11:04:53,763 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 49588.7, 'financial_aid_status': 2, 'distance_to_institute': 43.9, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 95.5, 'test_scores_avg': 37.5, 'backlogs': 6, 'teaching_quality_rating': 8}
+2026-03-25 11:04:58,783 INFO: Random data generated
+2026-03-25 11:05:00,246 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 34889.3, 'financial_aid_status': 1, 'distance_to_institute': 21.2, 'internet_connectivity_issues': 2, 'motivation_score': 7, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 60, 'test_scores_avg': 65.5, 'backlogs': 1, 'teaching_quality_rating': 8}
+2026-03-25 11:05:03,303 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 34889.3, 'financial_aid_status': 1, 'distance_to_institute': 21.2, 'internet_connectivity_issues': 2, 'motivation_score': 7, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 60, 'test_scores_avg': 65.5, 'backlogs': 1, 'teaching_quality_rating': 8}
+2026-03-25 11:05:04,960 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 34889.3, 'financial_aid_status': 1, 'distance_to_institute': 21.2, 'internet_connectivity_issues': 2, 'motivation_score': 7, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 60, 'test_scores_avg': 65.5, 'backlogs': 1, 'teaching_quality_rating': 8}
+2026-03-25 11:05:06,607 INFO: Random data generated
+2026-03-25 11:05:08,231 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 12512.2, 'financial_aid_status': 2, 'distance_to_institute': 49.2, 'internet_connectivity_issues': 2, 'motivation_score': 8, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 69.5, 'test_scores_avg': 80, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:05:12,637 INFO: Batch page accessed
+2026-03-25 11:05:41,952 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 11:14:52,773 INFO [18f7a0e3-395d-41c2-898f-a80c337882ab] Index page accessed
+2026-03-25 11:14:56,122 INFO [ce0dba64-49f0-4460-a706-d387ebebb540] Random data generated
+2026-03-25 11:14:57,234 INFO [1b0ec9c1-ad7b-473f-92d7-20e56f6a6283] Random data generated
+2026-03-25 11:14:59,124 INFO [c9c25188-775b-4965-b03f-80b27ef55910] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 2, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 2, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 14.5, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 6}
+2026-03-25 11:15:05,152 INFO [e2b38c2d-12f2-4b50-bdc3-13c997c9a701] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 2, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 2, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:07,876 INFO [1e94515a-34ae-48b6-b4c2-6c337c913308] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 2, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 9, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:11,464 INFO [1c5dd15c-2e9e-427c-8162-144f3c8a7a71] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 2, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:13,428 INFO [1bb74752-9b5e-43e2-abd2-28cce469156a] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 2, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 7, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:22,797 INFO [bf4395d4-3421-4e56-96f9-eed598460cfe] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 0, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 3, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:32,291 INFO [eee2e6d0-eec8-48d3-bacd-2cfe37a2f62b] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 0, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 11:15:35,315 INFO [979fc78b-ae95-4d1c-abef-439fac92d8c2] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 0, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 10}
+2026-03-25 11:15:37,565 INFO [4f98536b-a2c8-41c1-8434-b499c170c084] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 0, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 82, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 8}
+2026-03-25 11:15:40,181 INFO [bf1d22c0-5270-45b7-9a86-71d379f26ef5] Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 31027.4, 'financial_aid_status': 0, 'distance_to_institute': 15.7, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 98.5, 'test_scores_avg': 85.5, 'backlogs': 3, 'teaching_quality_rating': 8}
+2026-03-25 11:15:55,991 INFO [84bbb75a-ec8c-4511-bd04-0a3b6ace080b] Random data generated
+2026-03-25 11:16:40,854 INFO [b9bfcc9b-0467-404f-a70e-65ef77d9f721] Batch page accessed
+2026-03-25 11:16:43,111 INFO [56767bce-cff3-485a-a3dd-4e8e742ed32a] Index page accessed
+2026-03-25 11:16:49,028 INFO [e3bd50da-2113-45bd-a57b-6cb2e82a6086] Random data generated
+2026-03-25 11:16:50,048 INFO [b0f54e11-8bf6-44b6-a440-9bba354a88eb] Random data generated
+2026-03-25 11:16:51,674 INFO [cbf00696-398a-44f8-8db9-e3ef01f00945] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 17, 'test_scores_avg': 60, 'backlogs': 0, 'teaching_quality_rating': 4}
+2026-03-25 11:16:57,967 INFO [91cff70b-6951-4670-a2dc-952cfd004931] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 87, 'test_scores_avg': 60, 'backlogs': 0, 'teaching_quality_rating': 7}
+2026-03-25 11:17:01,281 INFO [19d36f90-fdd2-4db3-912c-38a4eec20efb] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 87, 'test_scores_avg': 100, 'backlogs': 0, 'teaching_quality_rating': 7}
+2026-03-25 11:17:04,741 INFO [3c984d85-e632-49c0-9d75-f7f6a9ad89f7] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 87, 'test_scores_avg': 82, 'backlogs': 0, 'teaching_quality_rating': 7}
+2026-03-25 11:17:07,298 INFO [399ae1fa-7734-4f44-ba5d-804788629e4a] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 87, 'test_scores_avg': 74, 'backlogs': 0, 'teaching_quality_rating': 7}
+2026-03-25 11:17:08,964 INFO [b5265d21-521d-48b5-9349-f1e407e08a67] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 71.5, 'test_scores_avg': 74, 'backlogs': 0, 'teaching_quality_rating': 7}
+2026-03-25 11:17:12,092 INFO [cc577be4-6faa-4202-922e-e7a88ba23fe2] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 71.5, 'test_scores_avg': 74, 'backlogs': 0, 'teaching_quality_rating': 6}
+2026-03-25 11:17:13,406 INFO [024b99e4-6537-4bd9-8a49-ea10336ea6a0] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 71.5, 'test_scores_avg': 74, 'backlogs': 1, 'teaching_quality_rating': 6}
+2026-03-25 11:17:15,437 INFO [912b2ea1-27ea-4583-a159-489a7838d238] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 1, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 71.5, 'test_scores_avg': 74, 'backlogs': 1, 'teaching_quality_rating': 7}
+2026-03-25 11:17:23,109 INFO [eddc61f7-4af9-4972-abf7-f9a7fd48456e] Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 9977.2, 'financial_aid_status': 0, 'distance_to_institute': 28.4, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 71.5, 'test_scores_avg': 74, 'backlogs': 1, 'teaching_quality_rating': 7}
+2026-03-25 11:18:23,334 INFO [13014c0d-e5e3-497f-a9f3-71b97acbe9d6] Index page accessed
+2026-03-25 11:19:12,701 INFO [5c3b3bcd-fc0c-403d-8676-646428579d24] Index page accessed
+2026-03-25 11:19:16,451 INFO [486f6f71-20fc-4fa9-b39d-507b16c86d76] Index page accessed
+2026-03-25 11:19:52,510 INFO [fa593d20-4402-4d12-9fc3-ce13ffe8bde2] Index page accessed
+2026-03-25 11:45:55,531 INFO [82578e67-ee10-4c44-a923-e9923573ad2a] Batch page accessed
+2026-03-25 11:46:19,093 INFO [77c675bd-e64a-4344-a838-8c6ac372ed09] Batch page accessed
+2026-03-25 11:54:52,631 INFO [a9d8bdf4-c7fc-4c55-bc13-70465f8912bd] Batch page accessed
+2026-03-25 11:59:15,180 INFO [11114885-72e7-42f5-94ef-62714846ee1d] Batch page accessed
+2026-03-25 12:00:33,333 INFO [22e95208-6e24-43b6-aeb0-bb89fd735d9c] Batch page accessed
+2026-03-25 12:01:07,971 INFO [bd1e92ea-181b-47cd-88f8-ecc578c64e1b] Batch page accessed
+2026-03-25 12:04:07,695 INFO [8c92fd3f-2a6f-4178-aec3-3b8a3d75130a] Batch page accessed
+2026-03-25 12:20:05,335 INFO [4523070b-ed4b-4c8c-9cee-c2bf10adc7bb] Batch page accessed
+2026-03-25 12:49:11,729 ERROR [no-request-id] Gagal memuat model: Model tidak ditemukan di: D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\staylearn_model.joblib. Pastikan file staylearn_model.joblib ada di folder yang sesuai.
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\app.py", line 103, in create_app
+    predictor = Predictor(
+        app.config["MODEL_PATH"],
+        max_batch_rows=app.config["MAX_BATCH_ROWS"],
+        dataset_path=app.config["DATASET_PATH"]
+    )
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\predictor.py", line 220, in __init__
+    raise FileNotFoundError(
+    ...<2 lines>...
+    )
+FileNotFoundError: Model tidak ditemukan di: D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\staylearn_model.joblib. Pastikan file staylearn_model.joblib ada di folder yang sesuai.
+2026-03-25 12:50:05,352 INFO [413e1186-14a4-422f-89da-19f705da779c] Batch page accessed
+2026-03-25 12:50:12,915 ERROR [32dec516-2df4-415c-aae8-c23c898e73f7] Template tidak ditemukan: D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\template_batch.csv
+2026-03-25 12:50:18,228 ERROR [eeb6f401-8f80-4f17-b9d4-9351a854b09b] Template tidak ditemukan: D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\template_batch.csv
+2026-03-25 12:50:22,489 ERROR [373f82db-853a-4bb1-bce4-b4bf96f0cac5] Template tidak ditemukan: D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\template_batch.csv
+2026-03-25 12:52:17,019 INFO [1569cbbb-983e-44f7-9809-f083c3386bc0] Index page accessed
+2026-03-25 12:52:24,536 INFO [fd9a1b93-a44a-4b28-8296-045dae393fd9] Batch page accessed
+2026-03-25 12:52:43,765 ERROR [804b567d-36b8-4d71-9014-457270bac5f9] Kesalahan tak terduga pada batch: name 'pd' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\app.py", line 149, in batch_predict
+    df = pd.read_csv(io.StringIO(decoded))
+         ^^
+NameError: name 'pd' is not defined
+2026-03-25 12:53:09,883 ERROR [c9da9074-9b30-4c7c-a595-5319d1add697] Kesalahan tak terduga pada batch: name 'pd' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\STAYLEARN EXPERIMENTAL\app.py", line 149, in batch_predict
+    df = pd.read_csv(io.StringIO(decoded))
+         ^^
+NameError: name 'pd' is not defined
+2026-03-25 12:55:04,678 INFO: Index page accessed
+2026-03-25 12:55:07,369 INFO: Batch page accessed
+2026-03-25 12:55:21,524 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 12:55:27,108 INFO: Batch result from cache for hash 33ad18057b8cffee094b63042b6c404f
+2026-03-25 12:55:28,356 INFO: Batch result from cache for hash 33ad18057b8cffee094b63042b6c404f
+2026-03-25 12:55:30,145 INFO: Index page accessed
+2026-03-25 12:55:36,565 INFO: Random data generated
+2026-03-25 12:55:43,467 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 17, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,056 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 58, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,486 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 58.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,496 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 59.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,510 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 60.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,522 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 61.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,583 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 62, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,630 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 63.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,796 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 64, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:50,812 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 15443.3, 'financial_aid_status': 0, 'distance_to_institute': 28.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 64.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 12:55:56,155 INFO: Random data generated
+2026-03-25 12:55:57,112 INFO: Index page accessed
+2026-03-25 12:55:58,955 INFO: Random data generated
+2026-03-25 12:56:07,439 INFO: Index page accessed
+2026-03-25 12:56:08,875 INFO: Random data generated
+2026-03-25 12:56:15,690 INFO: Index page accessed
+2026-03-25 12:56:17,236 INFO: Random data generated
+2026-03-25 12:57:36,446 INFO: Index page accessed
+2026-03-25 12:57:38,170 INFO: Random data generated
+2026-03-25 12:57:39,061 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 15.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:43,941 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 55.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:43,951 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 56, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:43,963 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 56.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,005 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 57.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,015 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 58, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,029 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 58.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,258 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 59.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,267 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 60, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:57:44,277 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28419.5, 'financial_aid_status': 0, 'distance_to_institute': 27.1, 'internet_connectivity_issues': 0, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 61.5, 'test_scores_avg': 60, 'backlogs': 7, 'teaching_quality_rating': 7}
+2026-03-25 12:59:06,942 INFO: Index page accessed
+2026-03-25 12:59:09,474 INFO: Random data generated
+2026-03-25 12:59:10,818 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 4626.3, 'financial_aid_status': 1, 'distance_to_institute': 3.3, 'internet_connectivity_issues': 2, 'motivation_score': 1, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 29, 'test_scores_avg': 76, 'backlogs': 9, 'teaching_quality_rating': 2}
+2026-03-25 12:59:16,886 INFO: Random data generated
+2026-03-25 12:59:17,387 INFO: Random data generated
+2026-03-25 12:59:18,813 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 3543.5, 'financial_aid_status': 2, 'distance_to_institute': 40.7, 'internet_connectivity_issues': 1, 'motivation_score': 1, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 1, 'attendance_rate': 63.5, 'test_scores_avg': 63.5, 'backlogs': 4, 'teaching_quality_rating': 5}
+2026-03-25 12:59:19,971 INFO: Random data generated
+2026-03-25 12:59:21,226 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 29172.1, 'financial_aid_status': 1, 'distance_to_institute': 18.9, 'internet_connectivity_issues': 2, 'motivation_score': 4, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 34, 'test_scores_avg': 68, 'backlogs': 2, 'teaching_quality_rating': 2}
+2026-03-25 12:59:22,730 INFO: Random data generated
+2026-03-25 12:59:23,829 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 24398.9, 'financial_aid_status': 1, 'distance_to_institute': 42.5, 'internet_connectivity_issues': 0, 'motivation_score': 4, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 3, 'attendance_rate': 91.5, 'test_scores_avg': 98.5, 'backlogs': 1, 'teaching_quality_rating': 4}
+2026-03-25 12:59:25,859 INFO: Random data generated
+2026-03-25 12:59:27,022 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 25009.8, 'financial_aid_status': 2, 'distance_to_institute': 43.7, 'internet_connectivity_issues': 1, 'motivation_score': 3, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 46.5, 'test_scores_avg': 61, 'backlogs': 5, 'teaching_quality_rating': 4}
+2026-03-25 12:59:28,162 INFO: Random data generated
+2026-03-25 12:59:32,132 INFO: Random data generated
+2026-03-25 12:59:33,176 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 48921.4, 'financial_aid_status': 2, 'distance_to_institute': 8.3, 'internet_connectivity_issues': 1, 'motivation_score': 1, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 3, 'attendance_rate': 17.5, 'test_scores_avg': 68.5, 'backlogs': 2, 'teaching_quality_rating': 2}
+2026-03-25 12:59:35,017 INFO: Random data generated
+2026-03-25 12:59:35,686 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 15574.1, 'financial_aid_status': 0, 'distance_to_institute': 36.7, 'internet_connectivity_issues': 2, 'motivation_score': 6, 'stress_levels': 1, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 94, 'test_scores_avg': 77, 'backlogs': 3, 'teaching_quality_rating': 4}
+2026-03-25 12:59:45,472 INFO: Batch page accessed
+2026-03-25 12:59:59,146 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 13:00:11,072 INFO: Index page accessed
+2026-03-25 13:00:14,565 INFO: Random data generated
+2026-03-25 13:00:16,187 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 13150.9, 'financial_aid_status': 2, 'distance_to_institute': 37.9, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 93, 'test_scores_avg': 39, 'backlogs': 9, 'teaching_quality_rating': 2}
+2026-03-25 13:00:17,929 INFO: Random data generated
+2026-03-25 13:00:18,800 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 5440.6, 'financial_aid_status': 2, 'distance_to_institute': 37.1, 'internet_connectivity_issues': 1, 'motivation_score': 9, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 41.5, 'test_scores_avg': 65.5, 'backlogs': 5, 'teaching_quality_rating': 5}
+2026-03-25 14:50:53,669 INFO: Batch page accessed
+2026-03-25 14:51:18,190 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 14:54:31,100 INFO: Index page accessed
+2026-03-25 14:54:35,687 INFO: Random data generated
+2026-03-25 14:54:38,431 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 16420.4, 'financial_aid_status': 1, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 43, 'test_scores_avg': 50.5, 'backlogs': 5, 'teaching_quality_rating': 2}
+2026-03-25 14:54:48,119 INFO: Random data generated
+2026-03-25 14:54:49,380 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 26120.3, 'financial_aid_status': 1, 'distance_to_institute': 31.1, 'internet_connectivity_issues': 1, 'motivation_score': 4, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 50, 'test_scores_avg': 53.5, 'backlogs': 2, 'teaching_quality_rating': 1}
+2026-03-25 14:54:50,695 INFO: Random data generated
+2026-03-25 14:54:52,034 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 18372.5, 'financial_aid_status': 1, 'distance_to_institute': 44.6, 'internet_connectivity_issues': 1, 'motivation_score': 3, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 2, 'attendance_rate': 20, 'test_scores_avg': 38.5, 'backlogs': 1, 'teaching_quality_rating': 2}
+2026-03-25 14:54:53,415 INFO: Random data generated
+2026-03-25 14:54:54,648 INFO: Random data generated
+2026-03-25 14:54:55,574 INFO: Random data generated
+2026-03-25 14:54:57,122 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 13057.5, 'financial_aid_status': 0, 'distance_to_institute': 20, 'internet_connectivity_issues': 2, 'motivation_score': 6, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 98.5, 'test_scores_avg': 91.5, 'backlogs': 1, 'teaching_quality_rating': 1}
+2026-03-25 14:55:00,799 INFO: Random data generated
+2026-03-25 14:55:01,722 INFO: Random data generated
+2026-03-25 14:55:02,175 INFO: Random data generated
+2026-03-25 14:55:03,603 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48021.6, 'financial_aid_status': 0, 'distance_to_institute': 19.7, 'internet_connectivity_issues': 0, 'motivation_score': 2, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 1, 'attendance_rate': 35.5, 'test_scores_avg': 94.5, 'backlogs': 2, 'teaching_quality_rating': 2}
+2026-03-25 14:55:05,191 INFO: Random data generated
+2026-03-25 14:55:06,088 INFO: Random data generated
+2026-03-25 14:55:06,631 INFO: Random data generated
+2026-03-25 14:55:07,904 INFO: Random data generated
+2026-03-25 14:55:08,414 INFO: Random data generated
+2026-03-25 14:55:09,455 INFO: Random data generated
+2026-03-25 14:55:10,136 INFO: Random data generated
+2026-03-25 14:55:11,054 INFO: Random data generated
+2026-03-25 14:55:11,655 INFO: Random data generated
+2026-03-25 14:55:13,154 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48340.2, 'financial_aid_status': 2, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 2, 'motivation_score': 1, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 52.5, 'test_scores_avg': 89.5, 'backlogs': 1, 'teaching_quality_rating': 9}
+2026-03-25 14:55:15,254 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48340.2, 'financial_aid_status': 2, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 2, 'motivation_score': 1, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 52.5, 'test_scores_avg': 89.5, 'backlogs': 1, 'teaching_quality_rating': 9}
+2026-03-25 14:55:16,930 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48340.2, 'financial_aid_status': 2, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 2, 'motivation_score': 1, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 52.5, 'test_scores_avg': 89.5, 'backlogs': 1, 'teaching_quality_rating': 9}
+2026-03-25 14:55:17,798 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48340.2, 'financial_aid_status': 2, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 2, 'motivation_score': 1, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 52.5, 'test_scores_avg': 89.5, 'backlogs': 1, 'teaching_quality_rating': 9}
+2026-03-25 14:55:24,330 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 48340.2, 'financial_aid_status': 2, 'distance_to_institute': 4.1, 'internet_connectivity_issues': 2, 'motivation_score': 4, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 69, 'test_scores_avg': 89.5, 'backlogs': 1, 'teaching_quality_rating': 9}
+2026-03-25 14:55:35,966 INFO: Batch page accessed
+2026-03-25 14:55:38,605 INFO: Index page accessed
+2026-03-25 14:55:41,982 INFO: Random data generated
+2026-03-25 14:55:43,873 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 49199, 'financial_aid_status': 1, 'distance_to_institute': 32.4, 'internet_connectivity_issues': 2, 'motivation_score': 6, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 3, 'attendance_rate': 93.5, 'test_scores_avg': 38, 'backlogs': 3, 'teaching_quality_rating': 3}
+2026-03-25 14:57:35,053 INFO: Index page accessed
+2026-03-25 14:57:37,525 INFO: Index page accessed
+2026-03-25 14:57:39,687 INFO: Random data generated
+2026-03-25 14:57:42,382 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 12353.1, 'financial_aid_status': 2, 'distance_to_institute': 20.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 54, 'test_scores_avg': 51, 'backlogs': 3, 'teaching_quality_rating': 3}
+2026-03-25 14:58:24,558 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 12353.1, 'financial_aid_status': 2, 'distance_to_institute': 20.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 54, 'test_scores_avg': 51, 'backlogs': 3, 'teaching_quality_rating': 3}
+2026-03-25 14:58:27,355 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 12353.1, 'financial_aid_status': 2, 'distance_to_institute': 20.6, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 54, 'test_scores_avg': 86.5, 'backlogs': 3, 'teaching_quality_rating': 3}
+2026-03-25 14:58:29,718 INFO: Batch page accessed
+2026-03-25 15:04:28,049 INFO: Index page accessed
+2026-03-25 15:04:30,848 INFO: Random data generated
+2026-03-25 15:04:32,434 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 14163.5, 'financial_aid_status': 0, 'distance_to_institute': 13.4, 'internet_connectivity_issues': 0, 'motivation_score': 4, 'stress_levels': 2, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 14, 'test_scores_avg': 90.5, 'backlogs': 8, 'teaching_quality_rating': 4}
+2026-03-25 15:04:34,974 INFO: Random data generated
+2026-03-25 15:04:36,550 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 28088.9, 'financial_aid_status': 2, 'distance_to_institute': 13.9, 'internet_connectivity_issues': 0, 'motivation_score': 4, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 41.5, 'test_scores_avg': 62, 'backlogs': 1, 'teaching_quality_rating': 6}
+2026-03-25 15:04:53,967 INFO: Random data generated
+2026-03-25 15:04:55,880 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 16980.5, 'financial_aid_status': 1, 'distance_to_institute': 13.9, 'internet_connectivity_issues': 1, 'motivation_score': 5, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 1, 'attendance_rate': 69, 'test_scores_avg': 60.5, 'backlogs': 9, 'teaching_quality_rating': 7}
+2026-03-25 15:05:00,990 INFO: Random data generated
+2026-03-25 15:05:02,683 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 47508, 'financial_aid_status': 2, 'distance_to_institute': 37.6, 'internet_connectivity_issues': 0, 'motivation_score': 1, 'stress_levels': 3, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 20.5, 'test_scores_avg': 67, 'backlogs': 3, 'teaching_quality_rating': 4}
+2026-03-25 15:05:04,046 INFO: Random data generated
+2026-03-25 15:05:05,865 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 6326.7, 'financial_aid_status': 1, 'distance_to_institute': 15.1, 'internet_connectivity_issues': 1, 'motivation_score': 10, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 98.5, 'test_scores_avg': 89, 'backlogs': 3, 'teaching_quality_rating': 7}
+2026-03-25 15:05:07,726 INFO: Random data generated
+2026-03-25 15:05:09,154 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 4623.5, 'financial_aid_status': 1, 'distance_to_institute': 17.6, 'internet_connectivity_issues': 0, 'motivation_score': 9, 'stress_levels': 3, 'career_alignment': 1, 'family_support': 2, 'attendance_rate': 80.5, 'test_scores_avg': 82.5, 'backlogs': 1, 'teaching_quality_rating': 7}
+2026-03-25 15:05:11,399 INFO: Random data generated
+2026-03-25 15:05:13,051 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 46621.8, 'financial_aid_status': 2, 'distance_to_institute': 17.2, 'internet_connectivity_issues': 2, 'motivation_score': 4, 'stress_levels': 3, 'career_alignment': 3, 'family_support': 1, 'attendance_rate': 69, 'test_scores_avg': 77.5, 'backlogs': 5, 'teaching_quality_rating': 6}
+2026-03-25 15:05:14,735 INFO: Random data generated
+2026-03-25 15:05:16,169 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 45367.9, 'financial_aid_status': 2, 'distance_to_institute': 15.5, 'internet_connectivity_issues': 0, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 16.5, 'test_scores_avg': 74.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 15:05:17,511 INFO: Random data generated
+2026-03-25 15:05:19,222 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 40750.3, 'financial_aid_status': 0, 'distance_to_institute': 41.6, 'internet_connectivity_issues': 1, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 3, 'family_support': 3, 'attendance_rate': 98.5, 'test_scores_avg': 53.5, 'backlogs': 0, 'teaching_quality_rating': 5}
+2026-03-25 15:05:21,326 INFO: Random data generated
+2026-03-25 15:05:22,750 INFO: Random data generated
+2026-03-25 15:05:24,851 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 46595.6, 'financial_aid_status': 1, 'distance_to_institute': 24.9, 'internet_connectivity_issues': 2, 'motivation_score': 3, 'stress_levels': 2, 'career_alignment': 1, 'family_support': 1, 'attendance_rate': 62, 'test_scores_avg': 44.5, 'backlogs': 2, 'teaching_quality_rating': 8}
+2026-03-25 15:05:26,582 INFO: Random data generated
+2026-03-25 15:05:30,589 INFO: Index page accessed
+2026-03-25 15:05:33,334 INFO: Random data generated
+2026-03-25 15:05:34,014 INFO: Random data generated
+2026-03-25 15:05:35,083 INFO: Random data generated
+2026-03-25 15:05:35,662 INFO: Random data generated
+2026-03-25 15:05:36,634 INFO: Random data generated
+2026-03-25 15:05:38,107 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 12473.5, 'financial_aid_status': 0, 'distance_to_institute': 37.5, 'internet_connectivity_issues': 1, 'motivation_score': 6, 'stress_levels': 1, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 96.5, 'test_scores_avg': 38, 'backlogs': 3, 'teaching_quality_rating': 3}
+2026-03-25 15:12:12,859 INFO: Index page accessed
+2026-03-25 15:12:15,307 INFO: Index page accessed
+2026-03-25 15:12:17,371 INFO: Random data generated
+2026-03-25 15:12:17,959 INFO: Random data generated
+2026-03-25 15:12:18,821 INFO: Random data generated
+2026-03-25 15:12:19,317 INFO: Random data generated
+2026-03-25 15:12:20,189 INFO: Random data generated
+2026-03-25 15:12:20,622 INFO: Random data generated
+2026-03-25 15:12:21,773 INFO: Random data generated
+2026-03-25 15:12:23,206 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Semi-urban', 'family_income': 7043.3, 'financial_aid_status': 2, 'distance_to_institute': 22.6, 'internet_connectivity_issues': 1, 'motivation_score': 4, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 62.5, 'test_scores_avg': 85.5, 'backlogs': 1, 'teaching_quality_rating': 10}
+2026-03-25 15:20:36,487 INFO: Index page accessed
+2026-03-25 15:20:39,128 INFO: Random data generated
+2026-03-25 15:20:41,634 INFO: Random data generated
+2026-03-25 15:20:42,213 INFO: Random data generated
+2026-03-25 15:20:44,717 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Rural', 'family_income': 47540.6, 'financial_aid_status': 1, 'distance_to_institute': 14.7, 'internet_connectivity_issues': 0, 'motivation_score': 3, 'stress_levels': 1, 'career_alignment': 2, 'family_support': 2, 'attendance_rate': 75, 'test_scores_avg': 54, 'backlogs': 8, 'teaching_quality_rating': 4}
+2026-03-25 15:20:46,749 INFO: Random data generated
+2026-03-25 15:20:48,794 INFO: Prediksi individu berhasil untuk data: {'location_type': 'Urban', 'family_income': 48335.3, 'financial_aid_status': 2, 'distance_to_institute': 17.8, 'internet_connectivity_issues': 1, 'motivation_score': 8, 'stress_levels': 2, 'career_alignment': 1, 'family_support': 3, 'attendance_rate': 45, 'test_scores_avg': 85.5, 'backlogs': 4, 'teaching_quality_rating': 5}
+2026-03-25 15:20:51,509 INFO: Batch page accessed
+2026-03-25 15:21:07,418 INFO: Batch prediksi berhasil, total 5 baris, hash: 33ad18057b8cffee094b63042b6c404f
+2026-03-25 16:33:30,796 INFO [973a2026-4921-438a-9e65-0c7b3d0e7487] GET / accessed
+2026-03-25 16:33:34,943 INFO [dafc4ea5-bbb3-4689-937c-291f9023f552] GET /api/random accessed
+2026-03-25 16:33:37,369 INFO [c0484138-460a-4516-9baa-c5a71b94aa19] GET /api/random accessed
+2026-03-25 16:33:38,340 INFO [7e65721d-187c-4e61-a2f2-ea16eb409f05] GET /api/random accessed
+2026-03-25 16:33:39,001 INFO [be9231e4-3f4f-412c-82a8-e33c71172d1d] GET /api/random accessed
+2026-03-25 16:33:39,908 INFO [d5412950-40a3-437f-8a6a-3a8180089819] GET /api/random accessed
+2026-03-25 16:33:40,378 INFO [5cf60309-abf1-4df8-a187-6af35a73c4c4] GET /api/random accessed
+2026-03-25 16:33:41,716 INFO [b0a2d049-c6f4-4acd-a383-1da22a6317d6] GET /api/random accessed
+2026-03-25 16:33:43,484 INFO [14b69e84-e9ae-41bd-9769-a933442e662e] POST /api/predict accessed
+2026-03-25 16:33:45,390 INFO [eace3c62-c041-4323-8e0c-6d692ddc4e62] GET /api/random accessed
+2026-03-25 16:33:47,153 INFO [63a81791-ce1a-44cf-9038-a5413fe24896] GET /api/random accessed
+2026-03-25 16:33:48,225 INFO [2da53220-6cd7-46e4-86ee-e7e213061bcc] GET /api/random accessed
+2026-03-25 16:33:48,769 INFO [e684e423-d556-4186-ad02-1306270ead1c] GET /api/random accessed
+2026-03-25 16:33:49,758 INFO [d7f64e93-bb7a-4c3b-a66c-572152af7bc4] GET /api/random accessed
+2026-03-25 16:33:51,521 INFO [27844483-b266-4ba3-bf0c-4a037a7fc4e0] POST /api/predict accessed
+2026-03-25 16:33:53,841 INFO [e779a762-3852-4015-a10a-a1800beb8e06] GET /api/random accessed
+2026-03-25 16:33:54,361 INFO [4c5bfe45-7d65-49d0-b216-f7ad2513f3ce] GET /api/random accessed
+2026-03-25 16:33:55,234 INFO [a8e25cbe-2661-4a11-a89e-8e34bc4e821e] GET /api/random accessed
+2026-03-25 16:33:55,874 INFO [bcee90e7-7323-46b6-ba40-4224d6e75869] GET /api/random accessed
+2026-03-25 16:33:56,826 INFO [ec58fbf7-98eb-4de1-9bfc-39daab7c1eb6] GET /api/random accessed
+2026-03-25 16:33:57,314 INFO [ded70017-4a04-4b82-8000-5637590d522c] GET /api/random accessed
+2026-03-25 16:33:58,224 INFO [311293f1-526b-4334-8c26-9c7893936cd7] GET /api/random accessed
+2026-03-25 16:33:59,906 INFO [f9ec4bbd-e341-45f0-8554-734d225f9980] POST /api/predict accessed
+2026-03-25 16:34:01,957 INFO [f526bc40-b70e-40f0-ab17-c2ce245afeec] POST /api/predict accessed
+2026-03-25 16:34:10,399 INFO [f1968ab6-bda6-461a-9dcb-cba77b036b05] GET /batch accessed
+2026-03-25 16:34:29,027 INFO [8c58f123-0931-490c-b0cd-7051296fc8f5] POST /api/batch accessed
+2026-03-25 16:41:15,864 INFO [64b32670-17c5-44c6-91f7-6385e2b7ecd0] GET / accessed
+2026-03-25 16:41:20,316 INFO [b27c267c-d111-4ebb-ac99-440b0a1dfd83] GET /api/random accessed
+2026-03-25 16:41:25,230 INFO [49f309da-ebb2-436a-934f-d86a093efa03] POST /api/predict accessed
+2026-03-25 16:41:27,626 INFO [b7ace60b-3403-4450-a8d7-5bdf239da9db] GET /api/random accessed
+2026-03-25 16:41:28,537 INFO [ccac9e58-832c-4968-a974-e83f4cf1f152] GET /api/random accessed
+2026-03-25 16:41:30,043 INFO [040bf0e1-bfdb-4c55-bd48-6d81142e0aab] POST /api/predict accessed
+2026-03-25 16:41:33,221 INFO [6bfb2ca6-f203-4eff-89a9-e3ff7804414a] GET /api/random accessed
+2026-03-25 16:41:33,794 INFO [0782c890-fd1a-48f2-9e4b-1230ce8cbfb5] GET /api/random accessed
+2026-03-25 16:41:34,986 INFO [4300ec1e-5c91-42f7-992f-84523bcc5156] GET /api/random accessed
+2026-03-25 16:41:35,713 INFO [5d019065-e0e8-4833-8184-f9acf111a027] GET /api/random accessed
+2026-03-25 16:41:36,672 INFO [b41f05b3-59f8-492d-97c5-96e6bc50ea2c] GET /api/random accessed
+2026-03-25 16:41:37,947 INFO [9269a56c-7f99-4dce-bf48-1ea0626f566f] POST /api/predict accessed
+2026-03-25 16:41:39,686 INFO [f17ccfea-e24d-40ff-be20-fa9c4fd1735d] GET /api/random accessed
+2026-03-25 16:41:40,650 INFO [81cc9fbb-43f6-4ffc-80a8-30029ed6e910] GET /api/random accessed
+2026-03-25 16:41:41,969 INFO [2a049296-cefa-4561-9548-e901c3a7487e] GET /api/random accessed
+2026-03-25 16:41:42,762 INFO [b26b0699-1772-4e39-9d53-98e644a4e1c9] GET /api/random accessed
+2026-03-25 16:41:43,721 INFO [49c8b492-8870-407a-b443-236a205178ed] GET /api/random accessed
+2026-03-25 16:41:44,338 INFO [b03d1db8-b912-497c-92ad-cc6d72f3f75e] GET /api/random accessed
+2026-03-25 16:41:46,017 INFO [123a1f56-eecc-440a-96f2-32ba8b98853d] POST /api/predict accessed
+2026-03-25 16:41:47,674 INFO [c16cd6d4-3d0c-4168-9abd-ffaaf1d8bfbd] POST /api/predict accessed
+2026-03-25 16:41:49,740 INFO [5e6d36ef-3064-4bb3-815d-853776b16b94] GET /batch accessed
+2026-03-25 16:42:19,223 INFO [a03f0f49-d2e6-427e-9c0e-4c519abbab85] POST /api/batch accessed
+2026-03-25 16:45:09,766 INFO [b16142c3-557f-45ac-b1da-6e1dfa074914] GET / accessed
+2026-03-25 16:45:12,651 INFO [409c1241-c5f0-4914-80f7-ee35d727fa0f] GET /api/random accessed
+2026-03-25 16:45:14,920 INFO [2cc1ce4b-1102-48d6-8213-6e69163989e4] POST /api/predict accessed
+2026-03-25 16:45:20,434 INFO [75327493-1c2f-477f-af84-024458b3c279] GET /api/random accessed
+2026-03-25 16:45:21,384 INFO [15b4b24a-13f9-4569-b48c-8f9b1f12fba5] GET /api/random accessed
+2026-03-25 16:45:22,156 INFO [ea9c9333-5137-46ab-be98-e09f0b24dfe9] POST /api/predict accessed
+2026-03-25 16:45:23,829 INFO [42f0a87d-69c4-4744-98b8-06634dfd8f12] GET /api/random accessed
+2026-03-25 16:45:24,858 INFO [94fc2d49-2bcf-40d5-8034-b4e4ac5c3587] GET /api/random accessed
+2026-03-25 16:45:26,404 INFO [a6619f0b-693d-4036-b07a-9ab176e992a3] POST /api/predict accessed
+2026-03-25 16:45:27,570 INFO [33de801f-f01d-4769-a12a-2510549e741f] GET /api/random accessed
+2026-03-25 16:45:28,610 INFO [308ffd86-49ec-497d-bc95-725f2e27d3e1] GET /api/random accessed
+2026-03-25 16:45:29,281 INFO [ad458ed1-3ec6-4f33-a39b-4549c7a00374] GET /api/random accessed
+2026-03-25 16:45:30,250 INFO [f7c9f618-6fe8-4a29-a4ed-d4bcbdada14b] GET /api/random accessed
+2026-03-25 16:45:30,842 INFO [43a330ad-ce86-4d2e-8d78-13e0a1031f33] GET /api/random accessed
+2026-03-25 16:45:31,767 INFO [8607dd6f-017b-4c8e-a15d-4a9a1f9d59fa] GET /api/random accessed
+2026-03-25 16:45:32,939 INFO [8fedda13-73c2-496c-9f8b-c4311e4b9197] POST /api/predict accessed
+2026-03-25 16:45:38,334 INFO [cbd5b578-a37c-42a4-a68e-eba7e8b11c6d] GET /api/random accessed
+2026-03-25 16:45:39,226 INFO [5524753a-7641-4fe0-9860-06de4b8dd691] GET /api/random accessed
+2026-03-25 16:45:40,117 INFO [9f0e16ad-10bc-4049-83cd-0285c66948d0] GET /api/random accessed
+2026-03-25 16:45:40,690 INFO [ad6d7a7a-ac89-43b6-a7cd-aeffecbf3529] GET /api/random accessed
+2026-03-25 16:45:42,203 INFO [c116aa54-65c6-4f57-8db6-2544d5537996] POST /api/predict accessed
+2026-03-25 16:45:43,673 INFO [fc0cea09-c319-41ba-a6f9-83221d749701] GET /api/random accessed
+2026-03-25 16:45:45,353 INFO [ec291a45-0b83-4586-8929-38e8ace34d2b] POST /api/predict accessed
+2026-03-25 16:45:47,371 INFO [cfbe71c5-1e9c-42ab-b4e4-88a2956afacf] GET /batch accessed
+2026-03-25 16:45:59,494 INFO [fcf59da0-7778-4623-af75-d731399b6e41] POST /api/batch accessed
+2026-03-25 16:46:01,185 INFO [a0909e26-d485-425b-b92a-cb8f13baf016] POST /api/batch accessed
+2026-03-25 16:46:02,515 INFO [874fca50-ebc4-4929-9107-4b7f7b5b4047] POST /api/batch accessed
+2026-03-25 16:46:57,026 INFO [845d5c58-0a1e-4559-9cb2-9821e700a5a0] GET /batch accessed
+2026-03-25 16:47:11,921 INFO [70da057e-b50a-4581-8081-ae50ce6d97e4] GET /batch accessed
+2026-03-25 16:59:41,087 INFO [b2cf6599-0af5-4589-a9ea-1054895bf248] GET / accessed
+2026-03-25 16:59:54,976 INFO [11c332f4-5418-4140-8d9a-102a7a492d6d] GET /api/random accessed
+2026-03-25 17:00:00,348 INFO [ba259443-5448-45e4-8759-6a9a21b4dd9f] POST /api/predict accessed
+2026-03-25 17:00:04,055 INFO [a42c486e-b905-450f-b825-b3b3788fbdd0] GET /batch accessed
+2026-03-25 17:00:24,636 INFO [bfe4e4f9-94b0-441c-865b-272c6e0d42ae] POST /api/batch accessed
+2026-03-25 17:05:57,574 INFO [1fa37561-0d66-47d2-a1bb-3034409b8867] GET / accessed
+2026-03-25 17:06:04,196 INFO [a33a0207-db51-417d-9fc3-89c24133ac6c] GET /api/random accessed
+2026-03-25 17:06:06,742 INFO [6490081f-b006-4cf5-a538-5997a37ccb21] POST /api/predict accessed
+2026-03-25 17:06:10,042 INFO [fd228e77-9fb3-41fa-b24d-7ab25b646db1] GET /batch accessed
+2026-03-25 17:06:24,444 INFO [80376e81-1e96-493d-a7e3-3ab075331482] POST /api/batch accessed
+2026-03-25 17:13:38,070 INFO [7111876e-ec5d-4afb-be12-e5b623121093] GET / accessed
+2026-03-25 17:13:46,158 INFO [f6a80788-5659-406d-956f-c84aa6859806] GET /api/random accessed
+2026-03-25 17:13:48,045 INFO [5245318f-3c44-4874-ad35-c798da9830d2] POST /api/predict accessed
+2026-03-25 17:13:53,828 INFO [d06f88a9-d4fc-46d0-93e4-24736efb5569] GET /api/random accessed
+2026-03-25 17:13:57,015 INFO [b82c01b1-cd5d-4be3-9622-db7f5042b67a] POST /api/predict accessed
+2026-03-25 17:13:58,484 INFO [9e42802d-a00c-40bb-be9e-bfa6c4abea6d] GET /api/random accessed
+2026-03-25 17:13:59,858 INFO [f5718bf3-c7ee-4558-a3ba-27f5f2dcce02] POST /api/predict accessed
+2026-03-25 17:14:01,596 INFO [4bbf62c6-2b93-450a-924a-021f99021ed4] POST /api/predict accessed
+2026-03-25 17:14:02,671 INFO [fcb8aaa5-2035-48ee-9bb3-3bf00cefa40d] POST /api/predict accessed
+2026-03-25 17:14:05,754 INFO [565048e0-fce7-438c-b7c6-20119830d899] GET /batch accessed
+2026-03-25 17:14:12,780 INFO [1b180ffd-0f56-434d-a5d5-d90eac5af396] POST /api/batch accessed
+2026-03-25 17:24:16,025 INFO [5dd8500b-f29b-4b63-949a-a62241c30ebc] GET / accessed
+2026-03-25 17:24:21,518 INFO [c0cea16d-5f07-4c3a-9528-16bcff184f74] GET /api/random accessed
+2026-03-25 17:24:23,105 INFO [9f556d9b-f82c-4bcd-bee3-6b8ece57c167] POST /api/predict accessed
+2026-03-25 17:24:26,349 INFO [5188ccfb-4796-425d-9168-f83d955e01bd] GET /api/random accessed
+2026-03-25 17:24:27,869 INFO [dedb0220-7125-45bd-9f16-6531272d849f] POST /api/predict accessed
+2026-03-25 17:24:30,741 INFO [4bf05e98-32d3-4ed0-995b-982571de0ad1] GET /batch accessed
+2026-03-25 17:24:50,920 INFO [528e8032-fc46-406a-a05c-4c6d4eb59374] POST /api/batch accessed
+2026-03-25 17:31:11,711 INFO [b01997ef-941d-4074-a845-bb4efddb57c5] GET / accessed
+2026-03-25 17:31:18,725 INFO [5c8c6b21-e320-4568-8949-4c163186724f] GET /api/random accessed
+2026-03-25 17:31:22,949 INFO [b53558cb-c7e4-49f1-9af8-33b4327a894b] POST /api/predict accessed
+2026-03-25 17:31:28,383 INFO [6cd2377b-5f9e-45fd-8392-2e5ea0d9d436] GET /batch accessed
+2026-03-25 17:31:37,550 INFO [eb5bce1b-b337-4466-a3e3-a430da9a463d] POST /api/batch accessed
+2026-03-25 17:31:43,927 INFO [45293d22-3ec0-41ff-839f-95589cc1a32d] GET / accessed
+2026-03-25 17:34:46,442 INFO [58768b8e-67b8-43ab-9c7f-2fcef071dd84] GET / accessed
+2026-03-25 17:34:54,124 INFO [8e03b6a1-510c-487c-86e7-92c3900c5d05] GET /batch accessed
+2026-03-25 17:37:15,495 INFO [85f5af7d-d3a0-4f2b-bb8c-aa7dc682438a] GET / accessed
+2026-03-25 17:37:22,621 INFO [48748580-9343-458d-96b7-8ceb5569656c] GET /api/random accessed
+2026-03-25 17:37:25,649 INFO [52af44f7-c5ea-4894-a5ec-8be66a064496] POST /api/predict accessed
+2026-03-25 17:37:30,429 INFO [a8199cf1-c8e6-49d2-8d83-de8c8a8a3f2a] GET /api/random accessed
+2026-03-25 17:37:31,733 INFO [dfc27e4f-3fee-4df6-91a2-b91077e31917] POST /api/predict accessed
+2026-03-25 17:37:33,413 INFO [09752f7e-f898-4ce3-a10e-432f28d8b26b] GET /api/random accessed
+2026-03-25 17:37:34,307 INFO [14cd1930-21a2-4e35-98c4-e2a67f260d30] GET /api/random accessed
+2026-03-25 17:37:36,341 INFO [0b60a886-703d-47cb-8532-16b25344aa83] POST /api/predict accessed
+2026-03-25 17:37:38,106 INFO [8f2a470d-3807-4d2c-92a4-8c83b61dc13a] GET /api/random accessed
+2026-03-25 17:37:38,773 INFO [d25f9643-c081-4159-b9b2-7c05cce5f518] GET /api/random accessed
+2026-03-25 17:37:40,273 INFO [5aed7221-ab34-4ba3-94ae-eecae9a3e407] GET /api/random accessed
+2026-03-25 17:37:40,813 INFO [19fa8faf-a71f-4295-b034-df4adb4fae27] GET /api/random accessed
+2026-03-25 17:37:42,819 INFO [08fee279-d691-4480-aa0f-395606d278bb] POST /api/predict accessed
+2026-03-25 17:37:44,339 INFO [605dc7c1-f49a-4ade-a4dd-27f4a4a5cc42] GET /batch accessed
+2026-03-25 17:37:51,585 INFO [4b871ef0-3790-47c0-8efb-6e0c35297ed1] POST /api/batch accessed
+2026-03-25 17:38:38,035 INFO [6947fa9b-9cc8-4fbb-81dd-4c18b855a1c6] GET /batch accessed
+2026-03-25 17:38:40,707 INFO [967f179a-314e-4553-81f8-f13988589a78] GET / accessed
+2026-03-25 17:38:45,251 INFO [da66165c-eab8-4b5d-aee0-1a6c616d99c8] GET /api/random accessed
+2026-03-25 17:38:46,733 INFO [68697ec3-5713-4c82-b97e-3dd5bef1217b] GET /api/random accessed
+2026-03-25 17:38:48,205 INFO [7540f14e-5d7b-4a52-956d-5120a9761f8a] POST /api/predict accessed
+2026-03-25 17:38:49,876 INFO [2a789225-3f0e-4e48-ad30-eaa78e5177f0] GET /api/random accessed
+2026-03-25 17:38:52,188 INFO [cf96c5d5-e7ee-452b-955d-9bdcd4c9c074] POST /api/predict accessed
+2026-03-25 17:38:52,989 INFO [67a1e918-19e5-439c-a172-593888a3576f] GET /api/random accessed
+2026-03-25 17:38:54,539 INFO [8c9e53e7-3cbf-4628-bdb7-61f6857fc002] POST /api/predict accessed
+2026-03-25 17:38:57,037 INFO [c6ecaf89-775f-4e71-9403-e7e98b4a9eb0] POST /api/predict accessed
+2026-03-25 17:39:00,221 INFO [524b2b24-fc03-4d38-b6e3-8bedfffa23ae] GET /batch accessed
+2026-03-25 17:39:06,470 INFO [c2cf160f-66d5-4b5f-910a-e48f9b7c0d41] POST /api/batch accessed
+2026-03-25 17:55:05,394 INFO [29324d6a-019d-40b2-ad5d-2c3ba0aab2f5] GET / accessed
+2026-03-25 17:55:08,692 INFO [979a1662-298d-43e0-8949-565b615f5be4] GET /batch accessed
+2026-03-25 17:55:18,969 INFO [95e56d1b-4a32-44dd-9b8a-dceb3846f1d2] POST /api/batch accessed
+2026-03-25 17:56:26,832 INFO [7a253208-a14f-4543-ba3d-b3198bc1dc45] GET / accessed
+2026-03-25 17:56:28,615 INFO [e2320eb9-c7db-42c0-88bc-3417ec456d3a] GET /api/random accessed
+2026-03-25 17:56:29,949 INFO [f1e71371-b910-47ef-bd2f-b514f551190e] POST /api/predict accessed
+2026-03-25 17:56:31,446 INFO [8dab1739-7598-4700-bf6d-70cebb49807a] GET /api/random accessed
+2026-03-25 17:56:33,199 INFO [77de1e47-5c26-41f1-916c-99a0e368997d] POST /api/predict accessed
+2026-03-25 17:56:34,342 INFO [0d399a6e-458a-4301-ab25-389d309fb489] GET /api/random accessed
+2026-03-25 17:56:35,567 INFO [72c9980d-5dfb-46c1-ab58-6e76740b1483] POST /api/predict accessed
+2026-03-25 17:56:36,566 INFO [0379d1f1-f362-405f-9186-4f1d9cf8a0f6] GET /api/random accessed
+2026-03-25 17:56:37,700 INFO [329adc8e-fd5c-4118-be93-913c1e943fd8] POST /api/predict accessed
+2026-03-25 17:56:41,964 INFO [fd8837b4-373e-4a14-82e2-7d410cb3f14d] GET /batch accessed
+2026-03-25 17:56:59,415 INFO [fd912ed7-71b0-4d72-83d6-ba111e938134] POST /api/batch accessed
+2026-03-25 17:57:18,085 INFO [253de9c3-dc5a-4461-a77f-a978ef2ab014] GET /batch accessed
+2026-03-25 17:57:23,116 INFO [b207a27a-6ba9-42f7-b859-f0f9ddc3b6c9] POST /api/batch accessed
+2026-03-25 17:57:30,336 INFO [38d1a527-91fa-4924-a52a-84c8b6773197] GET /batch accessed
+2026-03-25 17:57:33,839 INFO [7db204eb-606f-44c6-85a1-db5def501f2d] POST /api/batch accessed
+2026-03-25 17:57:45,488 INFO [c8a7d2d6-5cea-4cc4-9e14-6822eaee538c] GET / accessed
+2026-03-25 17:57:47,077 INFO [9e1d3b00-dc36-4659-8e78-dc1fc00f48b3] GET /batch accessed
+2026-03-25 17:57:52,754 INFO [7f71e2c6-6a08-4f4c-a712-a076ceb0e62f] POST /api/batch accessed
+2026-03-25 17:58:22,976 INFO [2c87f6b5-df1b-459b-86fd-61a4ce2914c2] GET / accessed
+2026-03-25 17:58:24,420 INFO [325f8b8e-0699-4323-8319-291c3c2a15f8] GET /batch accessed
+2026-03-25 17:58:28,373 INFO [24c540fa-327f-46b9-8a69-2d5b3b0dc382] POST /api/batch accessed
+2026-03-25 17:59:21,025 INFO [055b6519-d6d1-4556-bc59-00a1ad98e520] GET / accessed
+2026-03-25 17:59:23,125 INFO [8f962c75-7603-4053-bf07-9eb22f264335] GET /batch accessed
+2026-03-25 17:59:27,228 INFO [d82f972c-97bc-44ec-889e-acc1ed0ffad5] POST /api/batch accessed
+2026-03-25 18:00:15,822 INFO [381a8363-bc3a-45d6-8710-e71f8bb5b691] GET /batch accessed
+2026-03-25 18:00:19,303 INFO [26ec436d-8358-4b6c-a0b8-6fa2d8452919] POST /api/batch accessed
+2026-03-25 18:00:38,798 INFO [526c6829-3d02-4643-bd46-1988dec5adb0] GET /batch accessed
+2026-03-25 18:00:41,815 INFO [2eb2edf2-feb5-4dee-ba20-ebed48c0d9c8] POST /api/batch accessed
+2026-03-25 18:01:27,732 INFO [dd220cea-5b33-449b-bbbb-b2901b0d9ca8] GET /batch accessed
+2026-03-25 18:01:30,752 INFO [3076b89b-fb9c-4630-80cf-3e1bcf82085e] POST /api/batch accessed
+2026-03-25 18:01:45,919 INFO [d579e5cc-f0bf-4c09-8ae0-54273f874ab7] GET /batch accessed
+2026-03-25 18:01:49,457 INFO [cf869287-299b-4d12-99cb-7d76952215d6] POST /api/batch accessed
+2026-03-25 18:02:23,531 INFO [e2b7bbb7-873b-468a-8233-12c29c738dfc] GET /batch accessed
+2026-03-25 18:02:26,983 INFO [3389c652-9971-47be-a977-d52ab173f7bb] POST /api/batch accessed
+2026-03-25 18:02:41,921 INFO [8408ab95-f783-4608-9dce-b72709c5fad1] GET /batch accessed
+2026-03-25 18:02:46,503 INFO [af50ab03-fa1d-4995-8e4d-b6a1724d8c26] POST /api/batch accessed
+2026-03-25 18:03:04,420 INFO [4fab3461-028a-4d64-9283-2d418327c874] GET /batch accessed
+2026-03-25 18:03:07,544 INFO [6916b992-3dc7-4b78-ba52-607e4589d8ee] POST /api/batch accessed
+2026-03-25 18:09:51,821 INFO [33a036aa-cb54-46b6-b885-68e8636d6c41] GET / accessed
+2026-03-25 18:09:53,612 INFO [2128c9ff-0034-4cde-bf10-2d2b20bf3444] GET / accessed
+2026-03-25 18:13:01,076 INFO [e054c9e4-2448-4809-863c-87c86bbeb9a7] GET / accessed
+2026-03-25 18:15:38,401 INFO [2fb9d1b5-a310-47ad-a8d5-43e57478a92a] GET / accessed
+2026-03-25 18:15:43,918 INFO [679c8495-8f55-4ef3-8cca-30670db42495] GET /batch accessed
+2026-03-25 18:19:38,358 INFO [20c7821c-c5c9-4c6c-a1fb-25e0339e49bd] GET /batch accessed
+2026-03-25 18:19:40,738 INFO [886cfccc-d2e9-4255-b861-7c1d76aa67f1] GET / accessed
+2026-03-25 18:19:50,574 INFO [453aa52c-be1f-4ba5-9e51-00db1f608391] GET /batch accessed
+2026-03-25 18:20:06,661 INFO [dccb0e2a-1b90-4788-823f-ca641f1e0f00] POST /api/batch accessed
+2026-03-25 18:20:15,561 INFO [0ea2f8ae-6ad0-4496-a5ee-ff37736090e8] GET / accessed
+2026-03-25 18:20:17,307 INFO [3361cdbd-c157-4ccd-b3c6-5ae5903f2754] GET /api/random accessed
+2026-03-25 18:20:18,089 INFO [1c807a64-0294-457d-bc10-51ae20d5890e] POST /api/predict accessed
+2026-03-25 18:20:22,767 INFO [219a75eb-8d74-4e03-bbf9-9b7e28861e7e] GET /api/random accessed
+2026-03-25 18:20:25,679 INFO [5c102b6a-6c2b-40e5-8d0d-11d51e1d4e3b] POST /api/predict accessed
+2026-03-26 12:06:09,439 INFO [1fea4074-02a8-4c2d-b89f-e7c55bcd9a12] GET / accessed
+2026-03-26 12:06:28,038 INFO [d659afca-6719-4dd9-9689-4c99490d07ab] GET /api/random accessed
+2026-03-26 12:06:28,038 INFO [d659afca-6719-4dd9-9689-4c99490d07ab] Random data generated
+2026-03-26 12:06:29,377 INFO [73c54644-a5be-47f8-8e0b-15bfa2723d8f] POST /api/predict accessed
+2026-03-26 12:06:29,409 INFO [73c54644-a5be-47f8-8e0b-15bfa2723d8f] Prediksi individu berhasil — risk_level=rendah p_stay=82.6
+2026-03-26 12:06:31,454 INFO [76d9e03b-1ae2-4db0-9621-97f3e95d9d91] GET /api/random accessed
+2026-03-26 12:06:31,454 INFO [76d9e03b-1ae2-4db0-9621-97f3e95d9d91] Random data generated
+2026-03-26 12:06:32,600 INFO [cf59922c-5633-4021-b565-9c223b93f062] POST /api/predict accessed
+2026-03-26 12:06:32,607 INFO [cf59922c-5633-4021-b565-9c223b93f062] Prediksi individu berhasil — risk_level=sedang p_stay=62.9
+2026-03-26 12:06:34,587 INFO [33a67b67-1447-40a3-a4a8-0b6cbea07852] GET /api/random accessed
+2026-03-26 12:06:34,587 INFO [33a67b67-1447-40a3-a4a8-0b6cbea07852] Random data generated
+2026-03-26 12:06:35,976 INFO [2189846d-1ce9-411c-9ace-b2705321103d] POST /api/predict accessed
+2026-03-26 12:06:35,980 INFO [2189846d-1ce9-411c-9ace-b2705321103d] Prediksi individu berhasil — risk_level=rendah p_stay=91.1
+2026-03-26 12:06:38,035 INFO [a7c6d42b-c988-47b5-9cfb-9cc964f4c6fb] GET /api/random accessed
+2026-03-26 12:06:38,035 INFO [a7c6d42b-c988-47b5-9cfb-9cc964f4c6fb] Random data generated
+2026-03-26 12:06:39,711 INFO [06c8f18c-2075-43df-8fbd-dc531b9e338c] POST /api/predict accessed
+2026-03-26 12:06:39,716 INFO [06c8f18c-2075-43df-8fbd-dc531b9e338c] Prediksi individu berhasil — risk_level=tinggi p_stay=0.0
+2026-03-26 12:06:41,837 INFO [5a3aa991-6c4f-4030-a1b7-46ba93a93cd3] GET /api/random accessed
+2026-03-26 12:06:41,837 INFO [5a3aa991-6c4f-4030-a1b7-46ba93a93cd3] Random data generated
+2026-03-26 12:06:43,264 INFO [d0e77edb-cd48-41bd-8b51-9e50933c3285] POST /api/predict accessed
+2026-03-26 12:06:43,268 INFO [d0e77edb-cd48-41bd-8b51-9e50933c3285] Prediksi individu berhasil — risk_level=tinggi p_stay=14.0
+2026-03-26 12:06:46,198 INFO [760597f6-b9ab-4b08-a2c1-780aa8c2887d] GET /api/random accessed
+2026-03-26 12:06:46,199 INFO [760597f6-b9ab-4b08-a2c1-780aa8c2887d] Random data generated
+2026-03-26 12:06:46,752 INFO [5ad9583f-22fd-488f-8310-2dfca7b3003e] GET /api/random accessed
+2026-03-26 12:06:46,752 INFO [5ad9583f-22fd-488f-8310-2dfca7b3003e] Random data generated
+2026-03-26 12:06:48,122 INFO [c2e1e39c-f098-4e45-9f7c-19b3b652ec16] POST /api/predict accessed
+2026-03-26 12:06:48,126 INFO [c2e1e39c-f098-4e45-9f7c-19b3b652ec16] Prediksi individu berhasil — risk_level=sedang p_stay=52.2
+2026-03-26 12:06:52,848 INFO [fab24c08-e5fc-4a19-ae29-68a6d6dc92da] GET /batch accessed
+2026-03-26 12:07:10,290 INFO [3fbf9d17-a339-4805-9aaf-788766ca1b50] POST /api/batch accessed
+2026-03-26 12:07:10,305 INFO [3fbf9d17-a339-4805-9aaf-788766ca1b50] Batch prediksi selesai — sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-26 12:07:15,125 INFO [bdbea729-9b83-4c94-ad95-084f2bea3859] GET / accessed
+2026-03-26 12:08:37,064 INFO [1c92d792-d0bc-46a9-b431-9ba090663d45] GET /batch accessed
+2026-03-26 12:08:40,190 INFO [70296d63-2058-4b57-8965-7044ca936476] GET / accessed
+2026-03-26 12:08:42,014 INFO [6a633bbd-a0d8-4395-bc6a-8fe85c640f32] GET /batch accessed
+2026-03-26 12:08:43,134 INFO [b6ccc263-d86f-491b-b63d-f90fb757563c] GET / accessed
+2026-03-26 12:08:56,281 INFO [85c46fdb-6ac2-4cb7-992c-9bb90d5719cc] GET /batch accessed
+2026-03-26 12:09:08,991 INFO [9a431a39-a67a-4d87-9ed4-a6a8f6be0ba7] GET / accessed
+2026-03-26 12:09:15,639 INFO [30561aae-0b1d-4b9b-a6c8-e6a1b6552625] GET /batch accessed
+2026-03-27 15:20:30,650 INFO [ba930d9f-580a-4337-b8be-1c899d6b1449] GET / accessed
+2026-03-27 15:20:33,807 INFO [98952770-f09c-4c08-9202-cd16c446569d] GET /api/random accessed
+2026-03-27 15:20:33,807 INFO [98952770-f09c-4c08-9202-cd16c446569d] Random data generated
+2026-03-27 15:20:50,557 INFO [8742ae62-8042-47a0-b1cb-aa9307880a14] GET /api/random accessed
+2026-03-27 15:20:50,557 INFO [8742ae62-8042-47a0-b1cb-aa9307880a14] Random data generated
+2026-03-27 15:20:52,697 INFO [823391f9-7186-4bb5-866a-5119cfc2550e] POST /api/predict accessed
+2026-03-27 15:20:52,731 INFO [823391f9-7186-4bb5-866a-5119cfc2550e] Prediksi individu berhasil — risk_level=tinggi p_stay=0.0
+2026-03-27 15:20:56,338 INFO [ad5f0974-f1bb-4e49-aa6c-46fe90310b08] GET /api/random accessed
+2026-03-27 15:20:56,338 INFO [ad5f0974-f1bb-4e49-aa6c-46fe90310b08] Random data generated
+2026-03-27 15:20:57,303 INFO [3b95ef11-d58b-47e9-9d87-a4f6eb6179db] POST /api/predict accessed
+2026-03-27 15:20:57,310 INFO [3b95ef11-d58b-47e9-9d87-a4f6eb6179db] Prediksi individu berhasil — risk_level=tinggi p_stay=0.0
+2026-03-27 15:21:00,133 INFO [6c254605-1b7e-474a-a59c-86c6e81fdc6f] GET /api/random accessed
+2026-03-27 15:21:00,134 INFO [6c254605-1b7e-474a-a59c-86c6e81fdc6f] Random data generated
+2026-03-27 15:21:01,672 INFO [ea884184-9983-4a6f-9ab7-782a2a339c82] POST /api/predict accessed
+2026-03-27 15:21:01,678 INFO [ea884184-9983-4a6f-9ab7-782a2a339c82] Prediksi individu berhasil — risk_level=tinggi p_stay=0.0
+2026-03-27 15:21:02,929 INFO [7c53129e-5d6d-41c5-8f6e-42de68d99474] GET /api/random accessed
+2026-03-27 15:21:02,929 INFO [7c53129e-5d6d-41c5-8f6e-42de68d99474] Random data generated
+2026-03-27 15:21:04,360 INFO [cd76f1e3-6224-4b9c-9d03-78124a778ca7] GET /api/random accessed
+2026-03-27 15:21:04,360 INFO [cd76f1e3-6224-4b9c-9d03-78124a778ca7] Random data generated
+2026-03-27 15:21:05,884 INFO [6299651d-5ee1-47ec-8506-6746c86ea188] POST /api/predict accessed
+2026-03-27 15:21:05,892 INFO [6299651d-5ee1-47ec-8506-6746c86ea188] Prediksi individu berhasil — risk_level=tinggi p_stay=0.0
+2026-03-27 15:21:07,167 INFO [ed1a6de0-5df6-45f2-9304-fb37ed97b9c9] GET /api/random accessed
+2026-03-27 15:21:07,167 INFO [ed1a6de0-5df6-45f2-9304-fb37ed97b9c9] Random data generated
+2026-03-27 15:21:08,538 INFO [1ff73d17-ff3e-4456-9bf7-b2d910866dd8] POST /api/predict accessed
+2026-03-27 15:21:08,543 INFO [1ff73d17-ff3e-4456-9bf7-b2d910866dd8] Prediksi individu berhasil — risk_level=rendah p_stay=98.8
+2026-03-27 15:21:22,944 INFO [a60388a9-f65e-493e-b66e-07696af9dd00] GET /batch accessed
+2026-03-27 15:21:45,463 INFO [698bb63a-d294-4297-b83e-9e09a348776d] POST /api/batch accessed
+2026-03-27 15:21:45,487 INFO [698bb63a-d294-4297-b83e-9e09a348776d] Batch prediksi selesai — sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-27 15:22:16,400 INFO [8f3919c9-aee3-4aa0-82d1-43cfa43a4404] GET / accessed
+2026-03-28 07:51:24,492 INFO [b1cf6c7e-79b3-4f0c-b6bd-b9b5bfbd5d90] GET / accessed
+2026-03-28 07:53:35,588 INFO [dea9b056-4731-4ccc-b54b-cfe988098876] GET /batch accessed
+2026-03-28 07:53:37,347 INFO [6f77f5a3-2fb9-48da-87dc-4b9bf1adf0e7] GET / accessed
+2026-03-28 07:53:38,371 INFO [b410492e-5fb7-4daa-b422-9491686554ef] GET /batch accessed
+2026-03-28 07:53:40,829 INFO [294f6e90-f278-4943-b0b7-633dac675414] GET / accessed
+2026-03-28 07:53:44,572 INFO [eddf53f3-4973-4627-943f-98aa70ff9031] GET /batch accessed
+2026-03-28 07:54:05,348 INFO [daef566f-50a1-4c83-ae76-a2a64ea3523b] GET / accessed
+2026-03-28 07:54:10,007 INFO [0c6933ce-ca00-44af-bd99-213a3ab02b7d] GET / accessed
+2026-03-28 07:54:13,281 INFO [7914d522-270e-4d18-8ac6-816143e0cb8f] GET /api/random accessed
+2026-03-28 07:54:13,281 INFO [7914d522-270e-4d18-8ac6-816143e0cb8f] Random data generated
+2026-03-28 07:54:14,833 INFO [487e4401-5bf5-4b81-a440-38bf7f2b8e5e] POST /api/predict accessed
+2026-03-28 07:54:14,870 INFO [487e4401-5bf5-4b81-a440-38bf7f2b8e5e] Prediksi individu berhasil — risk_level=tinggi p_stay=35.6
+2026-03-28 07:55:45,543 INFO [61dcb109-e710-448f-806f-0a2af4462c28] POST /api/predict accessed
+2026-03-28 07:55:45,551 INFO [61dcb109-e710-448f-806f-0a2af4462c28] Prediksi individu berhasil — risk_level=rendah p_stay=100.0
+2026-03-28 07:55:59,507 INFO [714d5e85-78f5-40e4-a99c-29f89674d2fb] GET / accessed
+2026-03-28 07:56:01,774 INFO [576003c4-2cf5-4b35-b8f7-a8b2592a96e4] GET /api/random accessed
+2026-03-28 07:56:01,774 INFO [576003c4-2cf5-4b35-b8f7-a8b2592a96e4] Random data generated
+2026-03-28 07:56:02,705 INFO [773c7e55-00c9-4882-8c85-4f295d135410] POST /api/predict accessed
+2026-03-28 07:56:02,712 INFO [773c7e55-00c9-4882-8c85-4f295d135410] Prediksi individu berhasil — risk_level=rendah p_stay=96.6
+2026-03-28 07:56:23,955 INFO [763ae845-3d97-43f5-bf16-c421a4797145] GET /batch accessed
+2026-03-28 07:56:25,787 INFO [4dafad98-6345-4ae0-a827-99ce2c9884c6] GET / accessed
+2026-03-28 07:56:28,099 INFO [368f3a11-9ad2-462a-bb74-3988d978e0c5] GET /batch accessed
+2026-03-28 07:57:07,502 INFO [faa66d34-c17a-47b6-9afe-f121eff42c7d] POST /api/batch accessed
+2026-03-28 07:57:07,525 INFO [faa66d34-c17a-47b6-9afe-f121eff42c7d] Batch prediksi selesai — sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-28 07:57:59,144 INFO [678272e7-498d-480c-809b-ae93842d0138] POST /api/batch accessed
+2026-03-28 07:57:59,152 INFO [678272e7-498d-480c-809b-ae93842d0138] Batch prediksi selesai — sukses=5 gagal=0 hash=406a841ad926a0384fe32db62e5fb298
+2026-03-28 07:58:01,960 INFO [5e3f9a6e-dff6-40d5-89bc-4235187bb3a4] POST /api/batch accessed
+2026-03-28 07:58:01,968 INFO [5e3f9a6e-dff6-40d5-89bc-4235187bb3a4] Batch prediksi selesai — sukses=5 gagal=0 hash=406a841ad926a0384fe32db62e5fb298
+2026-03-28 07:58:46,120 INFO [9087c067-ae0e-4766-95e5-9d27d766de77] POST /api/batch accessed
+2026-03-28 07:58:46,131 INFO [9087c067-ae0e-4766-95e5-9d27d766de77] Batch prediksi selesai — sukses=3 gagal=2 hash=5f48d51fe6a13e8c38a9d3e85d3dc89a
+2026-03-28 07:59:04,072 INFO [0eeb3c0f-9159-469f-b6ec-2f6c08a6beba] GET / accessed
+2026-03-28 08:02:45,671 INFO [092a0180-6872-43fd-ae4c-a3ebd7656862] POST /api/predict accessed
+2026-03-28 08:02:45,680 INFO [092a0180-6872-43fd-ae4c-a3ebd7656862] Prediksi individu berhasil — risk_level=rendah p_stay=99.7
+2026-03-28 08:02:51,960 INFO [1545a051-5062-465a-af2c-59a206762ed0] POST /api/predict accessed
+2026-03-28 08:02:51,965 INFO [1545a051-5062-465a-af2c-59a206762ed0] Prediksi individu berhasil — risk_level=rendah p_stay=98.4
+2026-03-28 08:02:56,415 INFO [1b8a6306-7349-44fe-9928-224aebf889bf] POST /api/predict accessed
+2026-03-28 08:02:56,419 INFO [1b8a6306-7349-44fe-9928-224aebf889bf] Prediksi individu berhasil — risk_level=rendah p_stay=92.5
+2026-03-28 08:02:59,766 INFO [0e0799df-6540-4327-b209-0d17781e4d4b] POST /api/predict accessed
+2026-03-28 08:02:59,770 INFO [0e0799df-6540-4327-b209-0d17781e4d4b] Prediksi individu berhasil — risk_level=rendah p_stay=71.4
+2026-03-28 08:03:12,160 INFO [3b7f3d77-b569-4aec-9950-a019b3c0ca21] POST /api/predict accessed
+2026-03-28 08:03:12,160 INFO [3b7f3d77-b569-4aec-9950-a019b3c0ca21] Prediksi individu berhasil — risk_level=rendah p_stay=92.5
+2026-03-28 08:03:15,190 INFO [c1d489e3-d9d0-405c-b8d2-914c0acf35f5] POST /api/predict accessed
+2026-03-28 08:03:15,191 INFO [c1d489e3-d9d0-405c-b8d2-914c0acf35f5] Prediksi individu berhasil — risk_level=rendah p_stay=71.4
+2026-03-28 08:03:18,223 INFO [66529266-573a-44fc-bbce-e6b311229e3d] POST /api/predict accessed
+2026-03-28 08:03:18,229 INFO [66529266-573a-44fc-bbce-e6b311229e3d] Prediksi individu berhasil — risk_level=sedang p_stay=66.8
+2026-03-28 09:43:50,260 INFO [eef6e6fc-e583-40a9-9219-ecebd6ec4914] GET / accessed
+2026-03-28 09:44:39,788 INFO [cb3ee4af-f141-4bd9-a6c0-44616ec722e2] GET / accessed
+2026-03-28 12:29:38,890 INFO [e104c112-7f9e-45af-9090-c18220531769] GET / accessed
+2026-03-28 12:29:51,456 INFO [53d12f57-5412-4cff-8b50-c4e99bf5874d] GET /api/random accessed
+2026-03-28 12:29:51,456 INFO [53d12f57-5412-4cff-8b50-c4e99bf5874d] Random data generated
+2026-03-28 12:29:57,488 INFO [f945b046-4fd5-4f62-b16a-184ff91f74f8] GET /api/random accessed
+2026-03-28 12:29:57,488 INFO [f945b046-4fd5-4f62-b16a-184ff91f74f8] Random data generated
+2026-03-28 12:30:18,529 INFO [e1859187-6445-48c1-8b96-60cd1fd9b52e] POST /api/predict accessed
+2026-03-28 12:30:18,565 INFO [e1859187-6445-48c1-8b96-60cd1fd9b52e] Prediksi individu berhasil, risk_level=rendah p_stay=99.1
+2026-03-28 12:30:35,674 INFO [8829c9a3-63c6-49e8-aab4-636c41a11fd7] POST /api/predict accessed
+2026-03-28 12:30:35,678 INFO [8829c9a3-63c6-49e8-aab4-636c41a11fd7] Prediksi individu berhasil, risk_level=rendah p_stay=82.1
+2026-03-28 12:30:44,917 INFO [2121c963-4499-4356-ae7f-0aa34f551447] POST /api/predict accessed
+2026-03-28 12:30:44,922 INFO [2121c963-4499-4356-ae7f-0aa34f551447] Prediksi individu berhasil, risk_level=tinggi p_stay=33.1
+2026-03-28 12:32:09,660 INFO [f4d61d84-5889-48e0-950c-688ba01aa93a] GET /batch accessed
+2026-03-28 12:32:35,398 INFO [e42c6263-7019-4361-9b3b-2680e3090da3] POST /api/batch accessed
+2026-03-28 12:32:35,418 INFO [e42c6263-7019-4361-9b3b-2680e3090da3] Batch prediksi selesai, sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-28 12:32:54,174 INFO [029970aa-f1ac-43f5-99be-038d59ac059a] POST /api/batch accessed
+2026-03-28 12:32:54,185 INFO [029970aa-f1ac-43f5-99be-038d59ac059a] Batch prediksi selesai, sukses=3 gagal=2 hash=5f48d51fe6a13e8c38a9d3e85d3dc89a
+2026-03-28 12:33:18,849 INFO [44e33a77-c093-446b-9e40-bbb4f900d7bd] GET / accessed
+2026-03-28 14:38:16,410 INFO [e83a9414-a424-4be4-aa32-2101b8066789] GET / accessed
+2026-03-28 14:38:26,842 INFO [ccd10cd9-4f1f-459d-8b92-f08d3d7b5402] GET /api/random accessed
+2026-03-28 14:38:26,842 INFO [ccd10cd9-4f1f-459d-8b92-f08d3d7b5402] Random data generated
+2026-03-28 14:38:30,559 INFO [06835021-2dba-45b3-8c21-cfb6aca97a2b] POST /api/predict accessed
+2026-03-28 14:38:30,600 INFO [06835021-2dba-45b3-8c21-cfb6aca97a2b] Prediksi individu berhasil, risk_level=tinggi p_stay=0.4
+2026-03-28 14:38:38,430 INFO [9d69511d-3a7e-4afb-a280-22bc7255e3db] GET /api/random accessed
+2026-03-28 14:38:38,430 INFO [9d69511d-3a7e-4afb-a280-22bc7255e3db] Random data generated
+2026-03-28 14:39:22,730 INFO [d7427de2-24c7-48d6-9a7f-dbab7197aab8] POST /api/predict accessed
+2026-03-28 14:39:22,735 INFO [d7427de2-24c7-48d6-9a7f-dbab7197aab8] Prediksi individu berhasil, risk_level=tinggi p_stay=34.9
+2026-03-28 14:39:28,272 INFO [5076d4ef-b926-4062-b80c-7cdbb13ceb89] POST /api/predict accessed
+2026-03-28 14:39:28,294 INFO [5076d4ef-b926-4062-b80c-7cdbb13ceb89] Prediksi individu berhasil, risk_level=rendah p_stay=72.5
+2026-03-28 14:39:34,817 INFO [7d0413d2-4b14-4d5f-9543-724dff05f423] POST /api/predict accessed
+2026-03-28 14:39:34,826 INFO [7d0413d2-4b14-4d5f-9543-724dff05f423] Prediksi individu berhasil, risk_level=rendah p_stay=92.9
+2026-03-28 14:39:41,024 INFO [d6e30295-f7ea-4840-b2fe-cc7f77817798] GET /batch accessed
+2026-03-28 14:40:00,734 INFO [63e1a66b-8ae2-4353-b6c9-700256177fc4] GET /batch accessed
+2026-03-28 14:40:09,330 INFO [f8ec317c-55db-4fa7-8c9c-dd68f3f6ffdb] POST /api/batch accessed
+2026-03-28 14:40:09,354 INFO [f8ec317c-55db-4fa7-8c9c-dd68f3f6ffdb] Batch prediksi selesai, sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-28 14:40:34,667 INFO [8d301f06-0fe3-4791-83bb-03a4cd75a7a7] POST /api/batch accessed
+2026-03-28 14:40:34,687 INFO [8d301f06-0fe3-4791-83bb-03a4cd75a7a7] Batch prediksi selesai, sukses=3 gagal=2 hash=5f48d51fe6a13e8c38a9d3e85d3dc89a
+2026-03-28 14:40:58,217 INFO [c82338e7-9728-4726-b514-0cd700d5f2fc] GET / accessed
+2026-03-28 14:41:05,072 INFO [b7dddab8-7a8e-45db-a4f2-0d3edf3bcf84] GET /api/random accessed
+2026-03-28 14:41:05,072 INFO [b7dddab8-7a8e-45db-a4f2-0d3edf3bcf84] Random data generated
+2026-03-28 14:41:05,773 INFO [b696cdfe-17b9-4d61-a9ab-929b185c8393] POST /api/predict accessed
+2026-03-28 14:41:05,784 INFO [b696cdfe-17b9-4d61-a9ab-929b185c8393] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-28 14:44:05,596 INFO [0d96ba33-b7b2-4064-8429-bbf0e5802080] GET / accessed
+2026-03-28 14:44:18,816 INFO [597cd391-f058-4447-bfd9-d56b855687dc] GET /api/random accessed
+2026-03-28 14:44:18,817 INFO [597cd391-f058-4447-bfd9-d56b855687dc] Random data generated
+2026-03-28 14:44:19,895 INFO [b7d31cd5-92ae-42d1-8730-ce0f6b4030d7] GET /api/random accessed
+2026-03-28 14:44:19,896 INFO [b7d31cd5-92ae-42d1-8730-ce0f6b4030d7] Random data generated
+2026-03-28 14:44:21,067 INFO [f662c54e-b3ca-4260-be47-27ef86893f0c] POST /api/predict accessed
+2026-03-28 14:44:21,077 INFO [f662c54e-b3ca-4260-be47-27ef86893f0c] Prediksi individu berhasil, risk_level=tinggi p_stay=3.9
+2026-03-28 14:47:31,573 INFO [f71874b7-0fc7-4ead-9133-3f82cdc91411] GET /batch accessed
+2026-03-28 14:47:48,081 INFO [0e453be8-39ce-4472-850c-967bbe45273d] POST /api/batch accessed
+2026-03-28 14:47:48,224 INFO [0e453be8-39ce-4472-850c-967bbe45273d] Batch prediksi selesai, sukses=3 gagal=2 hash=5f48d51fe6a13e8c38a9d3e85d3dc89a
+2026-03-28 14:47:56,809 INFO [1c80b326-41ae-4e03-b8d1-b339f7af34d0] GET / accessed
+2026-03-28 14:51:45,816 INFO [e77799f3-274c-44d8-8d17-08af6d1f66e9] GET /batch accessed
+2026-03-28 14:51:59,870 INFO [13cac9f1-cd09-44b7-b330-56b193d10c49] GET / accessed
+2026-03-28 17:29:08,592 INFO [63cde3ff-48b2-4634-8a7d-62d629622287] GET / accessed
+2026-03-28 17:29:20,003 INFO [b2e06366-9ab0-434d-a041-f171a03e93d9] GET /batch accessed
+2026-03-28 17:29:21,986 INFO [0778df1f-bcfd-48e5-a955-cea4ddc5f9e4] GET / accessed
+2026-03-28 17:29:23,573 INFO [dde4c93e-a25c-4df0-8664-11dbce71b328] GET /api/random accessed
+2026-03-28 17:29:23,573 INFO [dde4c93e-a25c-4df0-8664-11dbce71b328] Random data generated
+2026-03-28 17:29:27,026 INFO [1fff0760-900f-484f-bdc0-6e374ee8f603] GET /api/random accessed
+2026-03-28 17:29:27,026 INFO [1fff0760-900f-484f-bdc0-6e374ee8f603] Random data generated
+2026-03-28 17:29:33,292 INFO [43d1a474-a2c8-4c5e-80e9-6d6c2a543fa8] GET /api/random accessed
+2026-03-28 17:29:33,292 INFO [43d1a474-a2c8-4c5e-80e9-6d6c2a543fa8] Random data generated
+2026-03-28 17:29:35,404 INFO [c7d8e93a-2e4d-4812-abdf-725f172254f9] GET /api/random accessed
+2026-03-28 17:29:35,404 INFO [c7d8e93a-2e4d-4812-abdf-725f172254f9] Random data generated
+2026-03-28 17:29:36,199 INFO [3a805b38-f373-4111-96f3-c5c8ea18c8df] GET /api/random accessed
+2026-03-28 17:29:36,199 INFO [3a805b38-f373-4111-96f3-c5c8ea18c8df] Random data generated
+2026-03-28 17:29:37,063 INFO [bb16c0c2-3bf0-4f2c-ba86-20bf3632a852] GET /api/random accessed
+2026-03-28 17:29:37,063 INFO [bb16c0c2-3bf0-4f2c-ba86-20bf3632a852] Random data generated
+2026-03-28 17:29:37,631 INFO [f0350f99-63fa-46aa-abf1-3900ba22abda] GET /api/random accessed
+2026-03-28 17:29:37,631 INFO [f0350f99-63fa-46aa-abf1-3900ba22abda] Random data generated
+2026-03-28 17:29:38,520 INFO [beb3773e-46c7-4e8c-83bb-7dc58cd7311d] GET /api/random accessed
+2026-03-28 17:29:38,520 INFO [beb3773e-46c7-4e8c-83bb-7dc58cd7311d] Random data generated
+2026-03-28 17:29:38,934 INFO [682a6d85-1216-443d-ad89-1427d0699249] GET /api/random accessed
+2026-03-28 17:29:38,934 INFO [682a6d85-1216-443d-ad89-1427d0699249] Random data generated
+2026-03-28 17:29:39,790 INFO [63a7f675-53ec-4915-94af-1fc6ef55fa97] GET /api/random accessed
+2026-03-28 17:29:39,790 INFO [63a7f675-53ec-4915-94af-1fc6ef55fa97] Random data generated
+2026-03-28 17:29:40,276 INFO [654ea8b0-eda1-4854-a02b-7477b36865b2] GET /api/random accessed
+2026-03-28 17:29:40,276 INFO [654ea8b0-eda1-4854-a02b-7477b36865b2] Random data generated
+2026-03-28 17:29:43,045 INFO [c993ea11-0d80-4018-84bd-66d3bbe37ffb] POST /api/predict accessed
+2026-03-28 17:29:43,114 INFO [c993ea11-0d80-4018-84bd-66d3bbe37ffb] Prediksi individu berhasil, risk_level=tinggi p_stay=18.5
+2026-03-28 17:29:46,767 INFO [0c7c0f4c-b135-45cd-91ff-7faf6f551e63] GET / accessed
+2026-03-28 17:45:16,043 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 17:45:57,132 INFO [836bc45a-c120-4ed0-b546-91a9902d2688] GET / accessed
+2026-03-28 17:46:01,703 INFO [ba29b492-d6a3-4383-a893-6b9d5fc5d589] GET / accessed
+2026-03-28 17:46:05,155 INFO [db91030a-b876-4120-b4b2-da651e01ce05] GET / accessed
+2026-03-28 17:46:06,857 INFO [89bfb4f4-1cf5-4279-84ae-ade70aad2385] GET /api/random accessed
+2026-03-28 17:46:06,857 INFO [89bfb4f4-1cf5-4279-84ae-ade70aad2385] Random data generated
+2026-03-28 17:46:11,660 INFO [7753dbc1-3e15-49b7-9a3c-aa9bb19f9b19] GET /api/random accessed
+2026-03-28 17:46:11,660 INFO [7753dbc1-3e15-49b7-9a3c-aa9bb19f9b19] Random data generated
+2026-03-28 17:46:12,530 INFO [2d1e17e4-51e6-4f93-a5cb-3ac2cab95d93] GET /api/random accessed
+2026-03-28 17:46:12,531 INFO [2d1e17e4-51e6-4f93-a5cb-3ac2cab95d93] Random data generated
+2026-03-28 17:46:13,159 INFO [7314a6ee-df3a-44ed-897f-4a509c1674e4] GET /api/random accessed
+2026-03-28 17:46:13,159 INFO [7314a6ee-df3a-44ed-897f-4a509c1674e4] Random data generated
+2026-03-28 17:46:13,996 INFO [93115e14-babd-4e0b-be1d-be36716e75b0] GET /api/random accessed
+2026-03-28 17:46:13,996 INFO [93115e14-babd-4e0b-be1d-be36716e75b0] Random data generated
+2026-03-28 17:46:15,815 INFO [a540e79e-689b-4d41-9821-f638665f1abb] POST /api/predict accessed
+2026-03-28 17:46:15,843 INFO [a540e79e-689b-4d41-9821-f638665f1abb] Prediksi individu berhasil, risk_level=rendah p_stay=99.3
+2026-03-28 17:54:14,298 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 17:54:17,713 INFO [bfb418ed-843b-4477-abbb-90a6e730169e] GET / accessed
+2026-03-28 17:54:22,059 INFO [f840fc86-36a7-4261-9be0-b3fc996a9503] GET / accessed
+2026-03-28 17:54:24,555 INFO [32e05fe8-4595-4530-8e31-0f7b6e0d5d73] GET /batch accessed
+2026-03-28 17:54:38,635 INFO [5ec67ac1-25d1-45ef-a1f5-e2d8dd7078e6] POST /api/batch accessed
+2026-03-28 17:54:38,793 INFO [5ec67ac1-25d1-45ef-a1f5-e2d8dd7078e6] Batch prediksi selesai, sukses=5 gagal=0 hash=33ad18057b8cffee094b63042b6c404f
+2026-03-28 18:00:25,788 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 18:01:22,202 INFO [e340d4cf-289d-4dc7-a44d-7ffe9926dfa7] GET / accessed
+2026-03-28 18:01:24,591 INFO [5e2246fc-2ad2-4a0c-9412-5e52e4d3528c] GET /api/random accessed
+2026-03-28 18:01:24,591 INFO [5e2246fc-2ad2-4a0c-9412-5e52e4d3528c] Random data generated
+2026-03-28 18:01:26,451 INFO [8542a6a1-a65e-4c57-9bad-49b862891206] GET /api/random accessed
+2026-03-28 18:01:26,452 INFO [8542a6a1-a65e-4c57-9bad-49b862891206] Random data generated
+2026-03-28 18:01:27,628 INFO [89f15fe8-76b6-41a1-b6eb-bca889a94234] GET /api/random accessed
+2026-03-28 18:01:27,628 INFO [89f15fe8-76b6-41a1-b6eb-bca889a94234] Random data generated
+2026-03-28 18:01:29,147 INFO [aa03791f-50f6-4398-8599-3fabed085fec] GET /api/random accessed
+2026-03-28 18:01:29,147 INFO [aa03791f-50f6-4398-8599-3fabed085fec] Random data generated
+2026-03-28 18:01:30,013 INFO [eba4ab93-3c4b-43fa-973f-593d1e7045ba] GET /api/random accessed
+2026-03-28 18:01:30,013 INFO [eba4ab93-3c4b-43fa-973f-593d1e7045ba] Random data generated
+2026-03-28 18:01:34,229 INFO [7b663792-ba3c-48f8-a29e-6a44d370be99] POST /api/predict accessed
+2026-03-28 18:01:34,263 INFO [7b663792-ba3c-48f8-a29e-6a44d370be99] Prediksi individu berhasil, risk_level=rendah p_stay=99.6
+2026-03-28 18:01:41,132 INFO [df5f031d-5702-4baf-8742-be896810b3e2] GET /api/random accessed
+2026-03-28 18:01:41,133 INFO [df5f031d-5702-4baf-8742-be896810b3e2] Random data generated
+2026-03-28 18:01:42,643 INFO [ecd13bcc-12de-4dde-9927-523eb57e52a1] POST /api/predict accessed
+2026-03-28 18:01:42,677 INFO [ecd13bcc-12de-4dde-9927-523eb57e52a1] Prediksi individu berhasil, risk_level=tinggi p_stay=0.1
+2026-03-28 18:01:46,357 INFO [a056d12a-a0b4-4918-9b03-5d4f81add6bd] GET /api/random accessed
+2026-03-28 18:01:46,357 INFO [a056d12a-a0b4-4918-9b03-5d4f81add6bd] Random data generated
+2026-03-28 18:01:48,683 INFO [172477b8-e056-49f1-9de4-757f641b6b43] POST /api/predict accessed
+2026-03-28 18:01:48,715 INFO [172477b8-e056-49f1-9de4-757f641b6b43] Prediksi individu berhasil, risk_level=sedang p_stay=43.7
+2026-03-28 18:01:50,780 INFO [4456dcf9-db8e-452e-b3b7-2d478fc16d26] GET /api/random accessed
+2026-03-28 18:01:50,780 INFO [4456dcf9-db8e-452e-b3b7-2d478fc16d26] Random data generated
+2026-03-28 18:01:52,225 INFO [4b19a96d-4a37-4259-aa45-a947799cc0c9] POST /api/predict accessed
+2026-03-28 18:01:52,263 INFO [4b19a96d-4a37-4259-aa45-a947799cc0c9] Prediksi individu berhasil, risk_level=sedang p_stay=51.3
+2026-03-28 21:04:12,983 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:04:19,056 INFO [d1464e42-d730-43df-822e-6eb9cfce7a89] GET / accessed
+2026-03-28 21:04:22,587 INFO [53693666-81d2-499f-9d6e-8339668b1a2e] GET /api/random accessed
+2026-03-28 21:04:22,587 INFO [53693666-81d2-499f-9d6e-8339668b1a2e] Random data generated
+2026-03-28 21:04:26,502 INFO [6a603cb3-36e1-4913-a02e-e4c56f3b2d9d] POST /api/predict accessed
+2026-03-28 21:04:26,564 INFO [6a603cb3-36e1-4913-a02e-e4c56f3b2d9d] Prediksi individu berhasil, risk_level=tinggi p_stay=0.2
+2026-03-28 21:04:31,154 INFO [7680cef9-72d9-4873-8d5f-51a06ba9c694] GET /api/random accessed
+2026-03-28 21:04:31,155 INFO [7680cef9-72d9-4873-8d5f-51a06ba9c694] Random data generated
+2026-03-28 21:04:32,200 INFO [9375b5b1-d9bd-476b-a5e9-8b933efa90b9] POST /api/predict accessed
+2026-03-28 21:04:32,231 INFO [9375b5b1-d9bd-476b-a5e9-8b933efa90b9] Prediksi individu berhasil, risk_level=tinggi p_stay=9.1
+2026-03-28 21:04:34,137 INFO [78259576-6221-4329-bffc-447a5eeedd44] GET /api/random accessed
+2026-03-28 21:04:34,137 INFO [78259576-6221-4329-bffc-447a5eeedd44] Random data generated
+2026-03-28 21:04:35,414 INFO [3edabd3e-301d-4c1e-96c4-c5eb5f805dcd] POST /api/predict accessed
+2026-03-28 21:04:35,438 INFO [3edabd3e-301d-4c1e-96c4-c5eb5f805dcd] Prediksi individu berhasil, risk_level=rendah p_stay=97.7
+2026-03-28 21:04:37,319 INFO [e761ff1a-9165-4bcc-bc37-456af00bf45d] GET /api/random accessed
+2026-03-28 21:04:37,320 INFO [e761ff1a-9165-4bcc-bc37-456af00bf45d] Random data generated
+2026-03-28 21:04:38,350 INFO [8f15c438-12cf-44d6-b2c0-3f4403a44935] POST /api/predict accessed
+2026-03-28 21:04:38,383 INFO [8f15c438-12cf-44d6-b2c0-3f4403a44935] Prediksi individu berhasil, risk_level=sedang p_stay=60.2
+2026-03-28 21:04:40,241 INFO [2aa24348-a384-4ce4-8abc-9f8ab3168235] GET /batch accessed
+2026-03-28 21:04:43,475 INFO [522876ca-c4dd-43c1-bdb1-a7cf640b2d2b] GET / accessed
+2026-03-28 21:04:47,563 INFO [2590dd2e-cc80-4459-b417-ad56d6ec48f3] GET / accessed
+2026-03-28 21:06:11,662 INFO [2247b49c-ac3b-40cc-b59d-17d2bb01c879] GET / accessed
+2026-03-28 21:06:17,045 INFO [2d05b427-5679-4f27-8d80-5c322ff65d4b] GET /batch accessed
+2026-03-28 21:10:46,529 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:10:49,748 INFO [d506835a-1eae-474d-a43b-00b0dee9b641] GET / accessed
+2026-03-28 21:12:16,167 INFO [a4667cf4-a2ba-4b99-9942-d6a0f6e1b3d3] GET / accessed
+2026-03-28 21:13:58,890 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:13:59,079 INFO [a1f4bc53-7e5b-4093-8ebc-c7f791efc101] GET / accessed
+2026-03-28 21:32:58,330 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:33:04,634 INFO [cccece0b-f86f-417c-9ad4-d1957fbdf45a] GET / accessed
+2026-03-28 21:33:06,686 INFO [3e82b939-4bc8-4ff6-9690-f53694adc953] GET /batch accessed
+2026-03-28 21:33:08,252 INFO [71e52323-235a-4829-9ff4-7c6d02f540a5] GET / accessed
+2026-03-28 21:33:09,351 INFO [5ce7b5a0-9f0b-4d1f-9435-58496710f166] GET /api/random accessed
+2026-03-28 21:33:09,352 INFO [5ce7b5a0-9f0b-4d1f-9435-58496710f166] Random data generated
+2026-03-28 21:33:11,672 INFO [309bfbca-a125-43e2-b40c-d09541efce72] GET /api/random accessed
+2026-03-28 21:33:11,672 INFO [309bfbca-a125-43e2-b40c-d09541efce72] Random data generated
+2026-03-28 21:33:19,982 INFO [32139a47-ca72-419e-91aa-0219595880ca] GET /api/random accessed
+2026-03-28 21:33:19,982 INFO [32139a47-ca72-419e-91aa-0219595880ca] Random data generated
+2026-03-28 21:33:22,606 INFO [7df1f46d-51da-494e-b01d-34a508f81e79] POST /api/predict accessed
+2026-03-28 21:33:22,642 INFO [7df1f46d-51da-494e-b01d-34a508f81e79] Prediksi individu berhasil, risk_level=tinggi p_stay=19.9
+2026-03-28 21:33:24,365 INFO [de72dfa3-4603-4f9d-af8d-c04fd543e87a] GET /api/random accessed
+2026-03-28 21:33:24,366 INFO [de72dfa3-4603-4f9d-af8d-c04fd543e87a] Random data generated
+2026-03-28 21:33:26,136 INFO [e18e5860-d67b-429b-aba6-286f94c730ab] GET /api/random accessed
+2026-03-28 21:33:26,137 INFO [e18e5860-d67b-429b-aba6-286f94c730ab] Random data generated
+2026-03-28 21:33:28,262 INFO [d5ea5027-1b9c-450e-89b3-824fed9abc0a] POST /api/predict accessed
+2026-03-28 21:33:28,266 INFO [d5ea5027-1b9c-450e-89b3-824fed9abc0a] Prediksi individu berhasil, risk_level=rendah p_stay=99.6
+2026-03-28 21:33:30,289 INFO [9effcfc9-dba0-47a8-863b-d9296d43d10d] GET /api/random accessed
+2026-03-28 21:33:30,289 INFO [9effcfc9-dba0-47a8-863b-d9296d43d10d] Random data generated
+2026-03-28 21:33:32,376 INFO [30cda161-6394-4f4c-bd72-56b39278eedb] GET /api/random accessed
+2026-03-28 21:33:32,376 INFO [30cda161-6394-4f4c-bd72-56b39278eedb] Random data generated
+2026-03-28 21:33:34,040 INFO [08914b29-418e-44f9-85fe-e608b97360d1] POST /api/predict accessed
+2026-03-28 21:33:34,044 INFO [08914b29-418e-44f9-85fe-e608b97360d1] Prediksi individu berhasil, risk_level=rendah p_stay=95.1
+2026-03-28 21:33:35,710 INFO [a97e0b9e-adfc-401c-affb-71f59490a16a] GET /api/random accessed
+2026-03-28 21:33:35,710 INFO [a97e0b9e-adfc-401c-affb-71f59490a16a] Random data generated
+2026-03-28 21:33:38,040 INFO [1fa6dee8-f8d5-48d0-b117-f19a651a02b2] POST /api/predict accessed
+2026-03-28 21:33:38,044 INFO [1fa6dee8-f8d5-48d0-b117-f19a651a02b2] Prediksi individu berhasil, risk_level=tinggi p_stay=33.8
+2026-03-28 21:33:39,724 INFO [46aff998-d915-4fd9-b7c3-44311ecd0635] GET /batch accessed
+2026-03-28 21:33:56,553 INFO [435d2e2c-2fda-4764-8d0d-932918d8067c] POST /api/batch accessed
+2026-03-28 21:33:56,675 INFO [435d2e2c-2fda-4764-8d0d-932918d8067c] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 21:36:49,549 INFO [dd2d1696-d3e1-4814-8e81-d297b87e6bc8] GET / accessed
+2026-03-28 21:36:56,660 INFO [6c5109cd-7947-49a7-8f10-33561b365403] GET /batch accessed
+2026-03-28 21:50:14,443 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:50:16,329 INFO [879bac6f-1cd3-46aa-9259-5b8cc40fe1a5] GET / accessed
+2026-03-28 21:50:21,550 INFO [54fc9dcc-2338-42db-9221-91ea3ba2c19d] GET /batch accessed
+2026-03-28 21:59:32,075 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 21:59:34,318 INFO [559f1a21-42da-4475-a59b-724875c349ab] GET / accessed
+2026-03-28 21:59:37,518 INFO [1415cf4f-1218-450f-adbd-d87ee28fa4c9] GET /batch accessed
+2026-03-28 21:59:39,414 INFO [ee40f432-2932-4a3f-9c8f-495f95e5df65] GET / accessed
+2026-03-28 21:59:40,488 INFO [9f10e8c9-c4e3-4f03-9ce3-b337047d07db] GET /api/random accessed
+2026-03-28 21:59:40,488 INFO [9f10e8c9-c4e3-4f03-9ce3-b337047d07db] Random data generated
+2026-03-28 21:59:41,983 INFO [f66984dd-6fd1-4675-9654-2afefbf745cb] POST /api/predict accessed
+2026-03-28 21:59:42,021 INFO [f66984dd-6fd1-4675-9654-2afefbf745cb] Prediksi individu berhasil, risk_level=tinggi p_stay=0.1
+2026-03-28 21:59:49,823 INFO [c3552754-13a0-495c-b862-98664c34f484] GET /api/random accessed
+2026-03-28 21:59:49,823 INFO [c3552754-13a0-495c-b862-98664c34f484] Random data generated
+2026-03-28 21:59:51,180 INFO [aa1728d8-e7d4-420c-b406-4e06803c7105] POST /api/predict accessed
+2026-03-28 21:59:51,184 INFO [aa1728d8-e7d4-420c-b406-4e06803c7105] Prediksi individu berhasil, risk_level=rendah p_stay=99.9
+2026-03-28 21:59:53,422 INFO [680b153e-0bc2-4205-9d0b-2d489fdd40cd] GET /batch accessed
+2026-03-28 22:00:01,749 INFO [9ba677f1-2509-4a6f-b58d-6809ba5faa1f] GET / accessed
+2026-03-28 22:00:07,015 INFO [70f536ec-dab1-4d9d-add0-56a1fe6cab36] GET /batch accessed
+2026-03-28 22:00:07,949 INFO [6f871ce2-9c29-47b6-965c-c08739b8a8e0] GET / accessed
+2026-03-28 22:08:22,314 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:08:26,378 INFO [edbaf0f7-a99c-46c5-9609-43e895f99274] GET / accessed
+2026-03-28 22:08:32,088 INFO [63a6bf2d-7553-4d5a-ab05-439353196db6] GET /api/random accessed
+2026-03-28 22:08:32,088 INFO [63a6bf2d-7553-4d5a-ab05-439353196db6] Random data generated
+2026-03-28 22:08:33,919 INFO [2f164463-e080-41ed-a798-2eada9d4ac3a] POST /api/predict accessed
+2026-03-28 22:08:33,928 INFO [2f164463-e080-41ed-a798-2eada9d4ac3a] Prediksi individu berhasil, risk_level=rendah p_stay=89.4
+2026-03-28 22:08:36,205 INFO [d6ce2d99-0c25-41a3-8100-accdfc811787] GET /batch accessed
+2026-03-28 22:08:42,311 INFO [37a685e5-b9d6-4e2f-8791-a3d873b2f7ed] POST /api/batch accessed
+2026-03-28 22:08:42,425 INFO [37a685e5-b9d6-4e2f-8791-a3d873b2f7ed] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 22:11:40,464 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:21:46,249 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:21:48,425 INFO [976a21b1-4a37-4945-8787-42ec21024fa5] GET / accessed
+2026-03-28 22:22:45,977 INFO [ae0ce3f7-0e43-4011-aae2-c38368fafa0c] GET /batch accessed
+2026-03-28 22:22:47,493 INFO [4547110c-c8c1-4336-b14f-01c70ffed77b] GET / accessed
+2026-03-28 22:22:48,432 INFO [37d16618-fa94-4a13-aed8-bd6de779745e] GET /api/random accessed
+2026-03-28 22:22:48,432 INFO [37d16618-fa94-4a13-aed8-bd6de779745e] Random data generated
+2026-03-28 22:22:50,577 INFO [fe7f0649-0aa5-491f-a6ba-90781642d6c3] POST /api/predict accessed
+2026-03-28 22:22:50,612 INFO [fe7f0649-0aa5-491f-a6ba-90781642d6c3] Prediksi individu berhasil, risk_level=tinggi p_stay=27.2
+2026-03-28 22:22:53,135 INFO [9ed1d595-3c69-49f0-bc4b-0403387f0e3c] GET /api/random accessed
+2026-03-28 22:22:53,135 INFO [9ed1d595-3c69-49f0-bc4b-0403387f0e3c] Random data generated
+2026-03-28 22:22:54,561 INFO [b60ce367-fa87-4049-b1dc-4cb9f9d75c4d] POST /api/predict accessed
+2026-03-28 22:22:54,566 INFO [b60ce367-fa87-4049-b1dc-4cb9f9d75c4d] Prediksi individu berhasil, risk_level=tinggi p_stay=4.1
+2026-03-28 22:22:56,087 INFO [0077885f-6b5e-4db1-b953-7e89caff88e4] GET /api/random accessed
+2026-03-28 22:22:56,087 INFO [0077885f-6b5e-4db1-b953-7e89caff88e4] Random data generated
+2026-03-28 22:22:57,476 INFO [fbc8e6b1-54fa-4521-9268-bd0cf824eb71] POST /api/predict accessed
+2026-03-28 22:22:57,481 INFO [fbc8e6b1-54fa-4521-9268-bd0cf824eb71] Prediksi individu berhasil, risk_level=tinggi p_stay=0.4
+2026-03-28 22:22:58,880 INFO [86a6c7e6-336b-4fb4-8925-ef02e9f0ac86] GET /api/random accessed
+2026-03-28 22:22:58,880 INFO [86a6c7e6-336b-4fb4-8925-ef02e9f0ac86] Random data generated
+2026-03-28 22:23:00,177 INFO [3765b6df-be48-45e3-8d4b-e1e47534d6dd] POST /api/predict accessed
+2026-03-28 22:23:00,182 INFO [3765b6df-be48-45e3-8d4b-e1e47534d6dd] Prediksi individu berhasil, risk_level=tinggi p_stay=1.2
+2026-03-28 22:23:02,503 INFO [41c96d05-23b0-4b7a-b552-6ff51a9e6434] GET /api/random accessed
+2026-03-28 22:23:02,503 INFO [41c96d05-23b0-4b7a-b552-6ff51a9e6434] Random data generated
+2026-03-28 22:23:04,294 INFO [932695a7-bf89-4820-8a30-188dcb65dc22] GET /api/random accessed
+2026-03-28 22:23:04,294 INFO [932695a7-bf89-4820-8a30-188dcb65dc22] Random data generated
+2026-03-28 22:23:05,232 INFO [4921f56d-79cc-4a21-bca3-55dd7243b46e] POST /api/predict accessed
+2026-03-28 22:23:05,236 INFO [4921f56d-79cc-4a21-bca3-55dd7243b46e] Prediksi individu berhasil, risk_level=rendah p_stay=95.0
+2026-03-28 22:23:07,384 INFO [e957af69-a379-4820-b9bd-c970b0b516f2] GET /batch accessed
+2026-03-28 22:23:10,930 INFO [72d52634-3634-46c3-bdc5-33592d713800] POST /api/batch accessed
+2026-03-28 22:23:11,046 INFO [72d52634-3634-46c3-bdc5-33592d713800] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 22:23:38,869 INFO [03f91195-f6f1-46c7-95b0-064e999c6f46] GET / accessed
+2026-03-28 22:40:09,102 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:40:11,692 INFO [ad6e4885-518f-4289-991f-a4d8ff6c7cf3] GET / accessed
+2026-03-28 22:40:27,096 INFO [d9d0006f-f647-4c2a-890e-46e843a297ab] GET /api/random accessed
+2026-03-28 22:40:27,096 INFO [d9d0006f-f647-4c2a-890e-46e843a297ab] Random data generated
+2026-03-28 22:40:30,262 INFO [cb4d512e-92b9-4095-ac2c-9b4e7e83580f] GET /api/random accessed
+2026-03-28 22:40:30,263 INFO [cb4d512e-92b9-4095-ac2c-9b4e7e83580f] Random data generated
+2026-03-28 22:40:30,807 INFO [806e4acd-2b92-44d2-9801-4f47d71e18be] GET /api/random accessed
+2026-03-28 22:40:30,807 INFO [806e4acd-2b92-44d2-9801-4f47d71e18be] Random data generated
+2026-03-28 22:40:32,602 INFO [98eca8b0-61f0-4a42-a78c-d0b9175dca09] POST /api/predict accessed
+2026-03-28 22:40:32,609 INFO [98eca8b0-61f0-4a42-a78c-d0b9175dca09] Prediksi individu berhasil, risk_level=tinggi p_stay=29.4
+2026-03-28 22:40:34,776 INFO [38f95998-ffa6-48ae-be0a-df38b90eca59] GET /api/random accessed
+2026-03-28 22:40:34,776 INFO [38f95998-ffa6-48ae-be0a-df38b90eca59] Random data generated
+2026-03-28 22:40:35,614 INFO [b6b34cc4-0b2b-4ced-bd3a-bfd16dc39af6] GET /api/random accessed
+2026-03-28 22:40:35,614 INFO [b6b34cc4-0b2b-4ced-bd3a-bfd16dc39af6] Random data generated
+2026-03-28 22:40:36,658 INFO [0e4354db-8eb5-4ea4-88ae-54b0361160c6] POST /api/predict accessed
+2026-03-28 22:40:36,663 INFO [0e4354db-8eb5-4ea4-88ae-54b0361160c6] Prediksi individu berhasil, risk_level=rendah p_stay=93.6
+2026-03-28 22:40:42,016 INFO [ac2dcece-eec5-4cf5-a4d9-cb4c61f4fa38] GET /batch accessed
+2026-03-28 22:40:49,658 INFO [f521e63b-bb81-4d97-ab75-348646374e80] POST /api/batch accessed
+2026-03-28 22:40:49,753 INFO [f521e63b-bb81-4d97-ab75-348646374e80] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 22:41:05,541 INFO [473c86f1-91cf-4f80-9803-63eeafeeb7a8] GET / accessed
+2026-03-28 22:47:27,181 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:47:29,951 INFO [44cbda02-5c7a-4eba-a57e-1332bf9447df] GET / accessed
+2026-03-28 22:47:48,433 INFO [289effb5-4b7e-4a0a-ac34-fa18fd9fa229] GET /api/random accessed
+2026-03-28 22:47:48,433 INFO [289effb5-4b7e-4a0a-ac34-fa18fd9fa229] Random data generated
+2026-03-28 22:47:50,408 INFO [eee92658-b7b1-487c-8c35-98cf7b8ad198] POST /api/predict accessed
+2026-03-28 22:47:50,416 INFO [eee92658-b7b1-487c-8c35-98cf7b8ad198] Prediksi individu berhasil, risk_level=rendah p_stay=95.9
+2026-03-28 22:48:22,632 INFO [574ad5f8-7625-43a0-8320-f85e83e630d6] GET /api/random accessed
+2026-03-28 22:48:22,632 INFO [574ad5f8-7625-43a0-8320-f85e83e630d6] Random data generated
+2026-03-28 22:48:24,538 INFO [2e7e5f57-5f66-44c7-841b-f10a1142cbe7] POST /api/predict accessed
+2026-03-28 22:48:24,543 INFO [2e7e5f57-5f66-44c7-841b-f10a1142cbe7] Prediksi individu berhasil, risk_level=tinggi p_stay=22.3
+2026-03-28 22:48:26,801 INFO [311cdc06-896e-4693-ad2d-9dedc9d965d5] GET /api/random accessed
+2026-03-28 22:48:26,802 INFO [311cdc06-896e-4693-ad2d-9dedc9d965d5] Random data generated
+2026-03-28 22:48:27,775 INFO [f94af405-77a0-4692-b724-13501bd1b4a5] GET /api/random accessed
+2026-03-28 22:48:27,776 INFO [f94af405-77a0-4692-b724-13501bd1b4a5] Random data generated
+2026-03-28 22:48:28,576 INFO [b78383c1-6f27-4fb4-97cb-306397f1b2ea] GET /api/random accessed
+2026-03-28 22:48:28,576 INFO [b78383c1-6f27-4fb4-97cb-306397f1b2ea] Random data generated
+2026-03-28 22:48:30,398 INFO [d9823dfd-2030-4777-bd75-98a00c8d0174] POST /api/predict accessed
+2026-03-28 22:48:30,403 INFO [d9823dfd-2030-4777-bd75-98a00c8d0174] Prediksi individu berhasil, risk_level=tinggi p_stay=0.5
+2026-03-28 22:48:32,111 INFO [9e2cd57e-4797-4a97-bc89-e6da8f38070f] GET /api/random accessed
+2026-03-28 22:48:32,112 INFO [9e2cd57e-4797-4a97-bc89-e6da8f38070f] Random data generated
+2026-03-28 22:48:34,018 INFO [94782e81-c571-4f9e-a79c-2e25925f9407] POST /api/predict accessed
+2026-03-28 22:48:34,022 INFO [94782e81-c571-4f9e-a79c-2e25925f9407] Prediksi individu berhasil, risk_level=rendah p_stay=98.6
+2026-03-28 22:48:36,582 INFO [0c809954-9ece-4491-a68f-782e78898ad0] GET /batch accessed
+2026-03-28 22:49:08,065 INFO [4c4a8111-e439-426a-b5f0-220e09dc7a64] POST /api/batch accessed
+2026-03-28 22:49:08,160 INFO [4c4a8111-e439-426a-b5f0-220e09dc7a64] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 22:51:07,494 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:51:40,341 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 22:51:47,414 INFO [2291b167-3455-4e84-b2aa-45b277d99d1c] GET /batch accessed
+2026-03-28 22:51:51,478 INFO [ec274e0b-c0a8-41e3-95aa-9e534b98e27e] GET /batch accessed
+2026-03-28 22:51:53,141 INFO [ae2579b2-f8a7-4169-8ddf-b3511a9a23f6] GET / accessed
+2026-03-28 23:31:03,888 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 23:31:07,277 INFO [53be0767-31cc-417e-89e0-b499d8d22ca1] GET / accessed
+2026-03-28 23:31:10,178 INFO [f3fbda17-b4a1-41f4-ae46-c52c3fafde29] GET /api/random accessed
+2026-03-28 23:31:10,179 INFO [f3fbda17-b4a1-41f4-ae46-c52c3fafde29] Random data generated
+2026-03-28 23:31:11,970 INFO [a4f52a06-bd6b-4ecb-a479-4344f43d07fd] POST /api/predict accessed
+2026-03-28 23:31:11,977 INFO [a4f52a06-bd6b-4ecb-a479-4344f43d07fd] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-28 23:31:13,897 INFO [13c2b182-7873-4dda-b53f-33eb5cec21e1] GET /batch accessed
+2026-03-28 23:31:21,202 INFO [4fdb629d-7ce0-466c-8152-c566d050d5d4] POST /api/batch accessed
+2026-03-28 23:31:21,295 INFO [4fdb629d-7ce0-466c-8152-c566d050d5d4] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 23:31:31,351 INFO [3a6d72a0-28ee-4b98-b059-2c2c4fb47f4c] GET /batch accessed
+2026-03-28 23:31:37,230 INFO [dfc861f6-8bf6-4901-bfb4-d4ddfe119e8c] GET /batch accessed
+2026-03-28 23:31:49,495 INFO [d955cd1c-ba8b-4c66-9865-e1e1017a467e] GET /batch accessed
+2026-03-28 23:45:55,809 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 23:46:00,098 INFO [7c64bc28-15ec-45ed-a2bf-cc2f8e0849e4] GET / accessed
+2026-03-28 23:46:34,667 INFO [e9fbdaa1-5194-4349-ba81-d5ffe4734fee] GET /api/random accessed
+2026-03-28 23:46:34,667 INFO [e9fbdaa1-5194-4349-ba81-d5ffe4734fee] Random data generated
+2026-03-28 23:46:36,486 INFO [ceb1d28f-1012-44b2-bda9-839a6c2a58b9] POST /api/predict accessed
+2026-03-28 23:46:36,493 INFO [ceb1d28f-1012-44b2-bda9-839a6c2a58b9] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-28 23:46:38,576 INFO [b394a3aa-d4f3-46b4-8ef7-cc0ff8553289] GET /api/random accessed
+2026-03-28 23:46:38,576 INFO [b394a3aa-d4f3-46b4-8ef7-cc0ff8553289] Random data generated
+2026-03-28 23:46:40,175 INFO [c2f95b7e-8a7f-4cb7-b8f7-6022949df991] POST /api/predict accessed
+2026-03-28 23:46:40,180 INFO [c2f95b7e-8a7f-4cb7-b8f7-6022949df991] Prediksi individu berhasil, risk_level=tinggi p_stay=1.3
+2026-03-28 23:46:41,298 INFO [00ad6c73-ba78-4347-9fdf-c0ffd78f761a] GET /api/random accessed
+2026-03-28 23:46:41,298 INFO [00ad6c73-ba78-4347-9fdf-c0ffd78f761a] Random data generated
+2026-03-28 23:46:43,242 INFO [090c5180-df94-4ac4-9f4a-458b87828735] POST /api/predict accessed
+2026-03-28 23:46:43,246 INFO [090c5180-df94-4ac4-9f4a-458b87828735] Prediksi individu berhasil, risk_level=tinggi p_stay=27.6
+2026-03-28 23:46:44,841 INFO [5dbf106a-eb08-409c-9cf1-686561a67653] GET /api/random accessed
+2026-03-28 23:46:44,841 INFO [5dbf106a-eb08-409c-9cf1-686561a67653] Random data generated
+2026-03-28 23:46:48,089 INFO [ad0c87d2-b6b3-40fa-a588-5dce7104ca29] POST /api/predict accessed
+2026-03-28 23:46:48,093 INFO [ad0c87d2-b6b3-40fa-a588-5dce7104ca29] Prediksi individu berhasil, risk_level=rendah p_stay=92.5
+2026-03-28 23:46:51,888 INFO [1ea16eb3-f61a-441c-bc0b-e9a3b373639f] GET /batch accessed
+2026-03-28 23:46:59,858 INFO [423734a8-6349-48c8-8bdf-a9a3a152b146] POST /api/batch accessed
+2026-03-28 23:46:59,950 INFO [423734a8-6349-48c8-8bdf-a9a3a152b146] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-03-28 23:47:07,777 INFO [4701c198-dc61-4b3e-9aff-4ad7c5f0289d] GET / accessed
+2026-03-28 23:48:11,474 INFO [38fb7628-95e7-40ef-acd5-cea959c67fc0] GET / accessed
+2026-03-28 23:48:16,599 INFO [9c28225e-bf9e-45fd-8b9c-af0235f25bc2] GET /batch accessed
+2026-03-28 23:54:36,579 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-28 23:54:39,576 INFO [9afeea8b-7309-4366-8f35-41e137f4fac6] GET / accessed
+2026-03-28 23:54:41,171 INFO [2007cc0f-fded-410d-9de7-4d6f9d88d535] GET /batch accessed
+2026-03-29 00:03:03,371 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 00:03:05,471 INFO [0a2dfee1-38d6-40d1-a264-a9cdbec75de4] GET / accessed
+2026-03-29 00:03:23,040 INFO [3ae2d065-9834-4bcd-b85f-67ba65d48220] GET /batch accessed
+2026-03-29 00:03:25,465 INFO [97cf7934-3ab6-4b5e-b55e-950d3aa7d90e] GET / accessed
+2026-03-29 00:03:37,277 INFO [7bb78243-fd02-4559-9eb3-2146f8d61be4] GET / accessed
+2026-03-29 00:03:39,506 INFO [c6040752-fc9d-43f5-815e-51c5458bf361] GET /api/random accessed
+2026-03-29 00:03:39,506 INFO [c6040752-fc9d-43f5-815e-51c5458bf361] Random data generated
+2026-03-29 00:03:41,797 INFO [c57caa46-b003-41ab-b9fa-34745fd368ea] GET /api/random accessed
+2026-03-29 00:03:41,797 INFO [c57caa46-b003-41ab-b9fa-34745fd368ea] Random data generated
+2026-03-29 00:03:43,297 INFO [ed0c2f5e-5802-434f-8cf7-33d45e8467cf] GET /api/random accessed
+2026-03-29 00:03:43,297 INFO [ed0c2f5e-5802-434f-8cf7-33d45e8467cf] Random data generated
+2026-03-29 00:03:44,966 INFO [d4a8c04c-c364-496e-81fb-c23e2c9f67fb] POST /api/predict accessed
+2026-03-29 00:03:44,973 INFO [d4a8c04c-c364-496e-81fb-c23e2c9f67fb] Prediksi individu berhasil, risk_level=sedang p_stay=58.7
+2026-03-29 00:03:51,026 INFO [56c3e78b-69a6-4b94-81dc-0d3ea739b312] GET /batch accessed
+2026-03-29 00:03:52,415 INFO [6b579fca-bf9d-4f22-9ef4-1cd73e14799f] GET / accessed
+2026-03-29 00:03:53,737 INFO [9f447584-10ec-4ade-ae61-307ea69a6854] GET /api/random accessed
+2026-03-29 00:03:53,737 INFO [9f447584-10ec-4ade-ae61-307ea69a6854] Random data generated
+2026-03-29 00:03:55,998 INFO [a43a68d7-2270-4168-92a5-acedbcb6b7f7] GET /api/random accessed
+2026-03-29 00:03:55,998 INFO [a43a68d7-2270-4168-92a5-acedbcb6b7f7] Random data generated
+2026-03-29 00:03:59,603 INFO [2fd832f1-19cc-41f4-bcd2-705d201c9975] POST /api/predict accessed
+2026-03-29 00:03:59,627 INFO [2fd832f1-19cc-41f4-bcd2-705d201c9975] Prediksi individu berhasil, risk_level=tinggi p_stay=10.3
+2026-03-29 00:04:01,798 INFO [638f2c4f-979e-4741-a06a-e1d88995376d] GET /batch accessed
+2026-03-29 00:04:13,768 INFO [72d07891-0e11-4f04-bd44-e3418853eee4] GET / accessed
+2026-03-29 00:04:15,639 INFO [2964203e-0b15-4adf-9d24-2d19f69f6b95] GET /api/random accessed
+2026-03-29 00:04:15,640 INFO [2964203e-0b15-4adf-9d24-2d19f69f6b95] Random data generated
+2026-03-29 00:04:17,362 INFO [8ecaef72-d963-4833-8aab-450622ada125] POST /api/predict accessed
+2026-03-29 00:04:17,369 INFO [8ecaef72-d963-4833-8aab-450622ada125] Prediksi individu berhasil, risk_level=tinggi p_stay=0.1
+2026-03-29 00:04:21,847 INFO [c409dd4b-cac3-49fe-ad88-d824d437d2ff] GET / accessed
+2026-03-29 00:04:26,353 INFO [90c2e3da-a50b-4401-b6ab-6c720bbf64f3] GET /api/random accessed
+2026-03-29 00:04:26,353 INFO [90c2e3da-a50b-4401-b6ab-6c720bbf64f3] Random data generated
+2026-03-29 00:04:28,019 INFO [2d163c15-369b-4da5-9368-72da39a89e8c] GET /api/random accessed
+2026-03-29 00:04:28,019 INFO [2d163c15-369b-4da5-9368-72da39a89e8c] Random data generated
+2026-03-29 00:04:29,444 INFO [84d4ed0f-eb37-42d7-a6ba-7252e674261f] GET /api/random accessed
+2026-03-29 00:04:29,444 INFO [84d4ed0f-eb37-42d7-a6ba-7252e674261f] Random data generated
+2026-03-29 00:04:31,159 INFO [c388f1da-8cc8-44cc-97ff-3387e19ac897] GET /api/random accessed
+2026-03-29 00:04:31,159 INFO [c388f1da-8cc8-44cc-97ff-3387e19ac897] Random data generated
+2026-03-29 00:04:35,258 INFO [fa198d9e-8b6e-491d-b2c9-1252ecc94e8c] POST /api/predict accessed
+2026-03-29 00:04:35,279 INFO [fa198d9e-8b6e-491d-b2c9-1252ecc94e8c] Prediksi individu berhasil, risk_level=tinggi p_stay=24.2
+2026-03-29 00:04:40,864 INFO [b57392ca-99a8-4961-a18d-c647ac1b7777] GET / accessed
+2026-03-29 00:04:43,233 INFO [3fa89186-397a-4c86-84ca-1cde9535ce05] GET /api/random accessed
+2026-03-29 00:04:43,233 INFO [3fa89186-397a-4c86-84ca-1cde9535ce05] Random data generated
+2026-03-29 00:04:45,376 INFO [dddb872f-3754-4d0c-8ddf-35e254504804] GET /api/random accessed
+2026-03-29 00:04:45,376 INFO [dddb872f-3754-4d0c-8ddf-35e254504804] Random data generated
+2026-03-29 00:04:47,409 INFO [5c3a05dd-263b-40a1-9f61-8eb37e05afd8] GET /api/random accessed
+2026-03-29 00:04:47,409 INFO [5c3a05dd-263b-40a1-9f61-8eb37e05afd8] Random data generated
+2026-03-29 00:04:50,127 INFO [53c1e6bb-d926-4df0-b5ef-0c4489d85333] GET /api/random accessed
+2026-03-29 00:04:50,127 INFO [53c1e6bb-d926-4df0-b5ef-0c4489d85333] Random data generated
+2026-03-29 00:04:51,650 INFO [935952ff-3f17-44eb-b9e5-316173f4eb60] GET /api/random accessed
+2026-03-29 00:04:51,650 INFO [935952ff-3f17-44eb-b9e5-316173f4eb60] Random data generated
+2026-03-29 00:04:57,082 INFO [24b52ff1-7002-4851-bde1-62676ed7b460] POST /api/predict accessed
+2026-03-29 00:04:57,102 INFO [24b52ff1-7002-4851-bde1-62676ed7b460] Prediksi individu berhasil, risk_level=tinggi p_stay=10.5
+2026-03-29 00:11:33,701 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 00:11:36,743 INFO [3350d990-6c8f-436f-b893-e3ba710712d9] GET / accessed
+2026-03-29 00:11:39,305 INFO [1497d12d-d6b0-4367-b0c3-b742ec02c8fd] GET /batch accessed
+2026-03-29 00:18:51,478 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 00:18:55,803 INFO [a495ffbf-3f55-4c09-a045-9c22988a9769] GET / accessed
+2026-03-29 00:19:42,117 INFO [36ea69bb-364b-4495-9950-2709b950a922] GET /batch accessed
+2026-03-29 00:19:49,008 INFO [ce43da28-5487-4507-a9ce-e64de78bdb1c] GET / accessed
+2026-03-29 00:22:07,731 INFO [7d835eef-e2bf-41dc-8575-83f3c07bcdf9] GET / accessed
+2026-03-29 00:24:39,232 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 00:24:41,174 INFO [31100915-2557-4431-86e6-768b49142563] GET / accessed
+2026-03-29 00:25:38,913 INFO [b0760c1d-9152-44d6-a667-74c56436fa73] GET /batch accessed
+2026-03-29 06:38:09,473 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 06:38:10,490 INFO [3bc3814d-2ae1-446a-baef-bf94c0a0ca57] GET / accessed
+2026-03-29 06:38:20,565 INFO [3e44631b-9f47-4d35-ac0c-34094b28b9fc] GET / accessed
+2026-03-29 06:38:21,457 INFO [7616a2cb-a58c-40ac-a504-ae8498ba90e0] GET /batch accessed
+2026-03-29 06:38:36,131 INFO [13b0dc3f-b14b-4d41-beaa-a038f1a27eaa] POST /api/batch accessed
+2026-03-29 06:38:40,365 INFO [13b0dc3f-b14b-4d41-beaa-a038f1a27eaa] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-03-29 06:39:41,437 INFO [80ce1c2d-b25a-402f-997e-23b48af5407a] GET / accessed
+2026-03-29 06:41:26,325 INFO [6537ae00-6bdd-42a4-9a58-93f3bd7dece4] GET /batch accessed
+2026-03-29 07:15:39,608 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 07:15:41,734 INFO [fa337cb0-211e-4584-8280-85295e7d9933] GET / accessed
+2026-03-29 07:15:44,791 INFO [487bf8cd-26f3-4f80-9377-0e5b3abc40d2] GET /batch accessed
+2026-03-29 07:17:14,854 INFO [a2b952d7-703a-4a0c-ad1d-d1a2de3381b8] GET /batch accessed
+2026-03-29 07:17:17,191 INFO [91cd0bba-b474-40d8-bf26-a712da7b55ef] GET / accessed
+2026-03-29 07:17:18,230 INFO [a404a1eb-01fc-4fa3-bc80-88d702b83377] GET /batch accessed
+2026-03-29 07:17:27,894 INFO [d01fe08b-4761-4b64-b89d-574acd8c2431] GET /batch accessed
+2026-03-29 08:09:40,040 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 08:09:56,390 INFO [f90befc4-be4f-46eb-97b4-48be92d33130] GET / accessed
+2026-03-29 08:14:39,506 INFO [1a21fbf8-d3f8-4da4-9ea0-2c2792b3499c] GET /batch accessed
+2026-03-29 08:14:40,792 INFO [96bb87df-671a-4e59-990d-e60251b23ba6] GET / accessed
+2026-03-29 09:00:06,372 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 09:00:12,774 INFO [3eb14f0f-ae02-4d05-b431-cf75b8664b34] GET / accessed
+2026-03-29 09:00:17,007 INFO [05e29195-05b0-46c0-9d02-ec240e2c0354] GET /batch accessed
+2026-03-29 09:00:47,225 INFO [4c27470c-3dd2-4211-8763-c052cecedc5c] GET /batch accessed
+2026-03-29 09:00:55,383 INFO [a8a89619-b9f3-4089-a135-1232f938db5e] GET / accessed
+2026-03-29 09:00:56,501 INFO [3ca0c014-d13a-41bc-ae55-a90f31c65aff] GET /api/random accessed
+2026-03-29 09:00:56,501 INFO [3ca0c014-d13a-41bc-ae55-a90f31c65aff] Random data generated
+2026-03-29 09:00:58,912 INFO [c73bf7e4-fc67-4b59-8f62-de8c844e7290] POST /api/predict accessed
+2026-03-29 09:00:58,950 INFO [c73bf7e4-fc67-4b59-8f62-de8c844e7290] Prediksi individu berhasil, risk_level=tinggi p_stay=21.5
+2026-03-29 09:01:06,360 INFO [28cefeee-c1cc-4b2c-9bf2-ac7b037f22c3] GET /batch accessed
+2026-03-29 09:01:32,697 INFO [c9e8a29f-43af-481c-a8b4-18cc9652b0b4] GET /batch accessed
+2026-03-29 09:01:34,102 INFO [f5219cdc-01a9-4612-a1b0-3702da88e595] GET / accessed
+2026-03-29 09:01:36,539 INFO [7f57ef02-e757-4fb6-88b3-fe1b82ae3001] GET /api/random accessed
+2026-03-29 09:01:36,539 INFO [7f57ef02-e757-4fb6-88b3-fe1b82ae3001] Random data generated
+2026-03-29 09:02:00,900 INFO [12b3f3f2-38e9-4b27-902a-1e645ab38199] POST /api/predict accessed
+2026-03-29 09:02:00,905 INFO [12b3f3f2-38e9-4b27-902a-1e645ab38199] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-29 09:02:06,265 INFO [648d9ea4-3c2e-43b6-ba9e-8bb2c5d02fc5] GET /batch accessed
+2026-03-29 09:03:26,301 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 09:04:08,401 INFO [-] Career advice module initialized
+2026-03-29 09:04:36,996 INFO [8322df79-9ea7-4c5c-9036-9a174b776646] GET / accessed
+2026-03-29 09:04:39,718 INFO [8c820a02-d465-4881-b124-ccf8a1c47f94] GET /api/random accessed
+2026-03-29 09:04:39,718 INFO [8c820a02-d465-4881-b124-ccf8a1c47f94] Random data generated
+2026-03-29 09:04:43,246 INFO [6b3107e8-692c-4a2c-adbb-b21e32570952] POST /api/predict accessed
+2026-03-29 09:04:43,284 INFO [6b3107e8-692c-4a2c-adbb-b21e32570952] Prediksi individu berhasil, risk_level=rendah p_stay=91.2
+2026-03-29 09:04:53,318 INFO [c21a3ab4-0e5d-46e9-bc43-2cbcbaf173fd] POST /api/predict accessed
+2026-03-29 09:04:53,319 INFO [c21a3ab4-0e5d-46e9-bc43-2cbcbaf173fd] Prediksi individu berhasil, risk_level=rendah p_stay=91.2
+2026-03-29 09:05:13,060 INFO [f9ec5e45-ccc1-4d2c-b8db-efea1b5c7d84] GET /batch accessed
+2026-03-29 09:05:14,564 INFO [2640be52-83fb-488c-b2c8-14c3e5d23501] GET /batch accessed
+2026-03-29 09:05:24,429 INFO [4fcac3ef-c866-47d2-a300-9cfae3b180cc] GET / accessed
+2026-03-29 09:05:33,533 INFO [8c089f86-fcd8-4bfb-9c3f-c3da234b1b9d] GET /api/random accessed
+2026-03-29 09:05:33,534 INFO [8c089f86-fcd8-4bfb-9c3f-c3da234b1b9d] Random data generated
+2026-03-29 09:05:36,965 INFO [fb7df303-f676-443f-b5f5-a8c154ac175a] POST /api/predict accessed
+2026-03-29 09:05:36,970 INFO [fb7df303-f676-443f-b5f5-a8c154ac175a] Prediksi individu berhasil, risk_level=tinggi p_stay=11.5
+2026-03-29 09:05:46,334 INFO [0156a6bc-a247-4ea3-9cfb-1f211a450735] POST /api/predict accessed
+2026-03-29 09:05:46,339 INFO [0156a6bc-a247-4ea3-9cfb-1f211a450735] Prediksi individu berhasil, risk_level=tinggi p_stay=18.4
+2026-03-29 09:05:49,313 INFO [98c75d7e-d669-4c2d-86cf-bfcfc4f4af98] POST /api/predict accessed
+2026-03-29 09:05:49,319 INFO [98c75d7e-d669-4c2d-86cf-bfcfc4f4af98] Prediksi individu berhasil, risk_level=tinggi p_stay=7.0
+2026-03-29 09:06:17,624 INFO [4eb0e411-43d6-4c8a-bd81-b36771778a7c] GET /batch accessed
+2026-03-29 09:06:25,280 INFO [e8c3d536-1362-4540-a027-15ad9f346018] POST /api/batch accessed
+2026-03-29 09:06:29,509 INFO [e8c3d536-1362-4540-a027-15ad9f346018] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-03-29 09:06:56,049 INFO [b748f97f-bad9-4bfa-8b28-96e2e97d62b8] GET /batch accessed
+2026-03-29 09:19:54,252 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 09:28:19,826 INFO [59e7b3da-dc53-4756-81f4-acbca4c992f1] GET / accessed
+2026-03-29 09:28:22,571 INFO [5fa9d4df-43ac-4aab-808d-cfe8883a68f7] GET /batch accessed
+2026-03-29 09:28:31,220 INFO [a3082bbb-1aad-47a7-9942-00aefb75c58b] GET / accessed
+2026-03-29 09:28:33,478 INFO [2be47a79-cf2d-42d3-87fe-ba4617f03e20] GET /api/random accessed
+2026-03-29 09:28:33,478 INFO [2be47a79-cf2d-42d3-87fe-ba4617f03e20] Random data generated
+2026-03-29 09:28:35,141 INFO [42d30142-c67b-4ef1-b907-2ca5ce5a18d8] POST /api/predict accessed
+2026-03-29 09:28:37,394 INFO [42d30142-c67b-4ef1-b907-2ca5ce5a18d8] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-29 09:28:49,394 INFO [6a9d4aab-075a-44eb-9c5d-8b3f0b4bcbe5] GET /batch accessed
+2026-03-29 09:28:51,979 INFO [6e9dae4b-c1cb-45e6-875c-bd55a5ffecc8] GET /batch accessed
+2026-03-29 16:11:42,409 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-29 16:11:54,340 INFO [1b9efede-50a8-4c7b-bbb7-226bb5ca5cfc] GET / accessed
+2026-03-29 16:11:56,521 INFO [23f4ee84-6375-4df5-a8de-67f207d0af04] GET /batch accessed
+2026-03-29 16:14:10,921 INFO [87982bf8-ce3d-4e0e-bc6a-515a1d9cbfaf] GET /batch accessed
+2026-03-29 16:14:18,777 INFO [a2a30da8-9678-4d64-9c28-ff687cf5e3c8] POST /api/batch accessed
+2026-03-29 16:14:23,037 INFO [a2a30da8-9678-4d64-9c28-ff687cf5e3c8] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-03-29 16:14:34,546 INFO [96fbd234-8c1c-4acd-802d-4f22446c47c8] GET / accessed
+2026-03-29 16:14:36,844 INFO [3877ebf4-27fb-4c9b-af3b-7db06b7d3aeb] GET /api/random accessed
+2026-03-29 16:14:36,845 INFO [3877ebf4-27fb-4c9b-af3b-7db06b7d3aeb] Random data generated
+2026-03-29 16:14:38,156 INFO [af96f8a0-fc05-459c-a772-433de432fb1b] POST /api/predict accessed
+2026-03-29 16:14:40,833 INFO [af96f8a0-fc05-459c-a772-433de432fb1b] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-03-31 09:38:25,609 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-03-31 09:38:32,776 INFO [2e82b7de-0caf-4749-98ae-3e39d5850518] GET / accessed
+2026-03-31 09:39:42,129 INFO [1dab5f91-f173-487b-bf1f-8ada6e6c9dc0] GET /batch accessed
+2026-04-02 21:12:47,731 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-02 21:13:25,731 INFO [7aef28cf-8e24-4613-a377-f6a5b76c7cb3] GET / accessed
+2026-04-02 21:13:29,124 INFO [9412f38c-db22-428b-b921-fed7cd22e3d0] GET /api/random accessed
+2026-04-02 21:13:29,124 INFO [9412f38c-db22-428b-b921-fed7cd22e3d0] Random data generated
+2026-04-02 21:13:31,528 INFO [60a69da1-27ce-4ee8-a064-9d9cf26f07b8] POST /api/predict accessed
+2026-04-02 21:13:35,528 INFO [60a69da1-27ce-4ee8-a064-9d9cf26f07b8] Prediksi individu berhasil, risk_level=tinggi p_stay=1.9
+2026-04-02 21:13:43,155 INFO [3cc0b999-f842-4add-9ec8-b7e0bfe9c044] POST /api/predict accessed
+2026-04-02 21:13:45,299 INFO [3cc0b999-f842-4add-9ec8-b7e0bfe9c044] Prediksi individu berhasil, risk_level=rendah p_stay=91.9
+2026-04-02 21:13:49,558 INFO [0d78cb56-3067-4280-9639-dd27874fb560] GET /batch accessed
+2026-04-02 21:14:19,552 INFO [36414300-f8cc-4edd-aa9a-597d0b669664] POST /api/batch accessed
+2026-04-02 21:14:19,707 INFO [36414300-f8cc-4edd-aa9a-597d0b669664] Batch prediksi selesai, sukses=5 gagal=0 hash=5bd6862a59b76288a811d74b8979e35806112cfee2f49752edc0c1aa3eac9fb5
+2026-04-04 03:18:19,989 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 03:27:02,026 INFO [a85fe503-ef48-43ce-b6d8-1ba403184d0a] GET / accessed
+2026-04-04 03:27:04,976 INFO [72659177-4aa2-4ea0-9bfc-2fd6442d1d13] GET /batch accessed
+2026-04-04 04:06:11,398 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 04:06:35,155 INFO [7c79de68-b0f9-4f16-9e36-7e5c5a2acc79] GET / accessed
+2026-04-04 04:06:37,693 INFO [a529ff99-d7df-40b9-8207-0e0f14f043d8] GET /batch accessed
+2026-04-04 04:11:46,605 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 04:11:56,818 INFO [aeadfba8-fb0f-4170-b494-9a0f9c25d50f] GET /batch accessed
+2026-04-04 04:13:35,319 INFO [b608ea0e-ceda-4398-beec-f78604744b07] POST /api/batch accessed
+2026-04-04 04:13:39,383 INFO [b608ea0e-ceda-4398-beec-f78604744b07] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-04-04 04:16:22,919 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 04:21:37,087 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 04:21:37,090 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 04:21:45,347 INFO [5f8170cf-c888-4ba2-b04f-643b62b21c8c] GET /batch accessed
+2026-04-04 04:21:56,629 INFO [387d425c-2a31-4249-b316-4fb1da374720] GET / accessed
+2026-04-04 13:27:04,660 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 13:27:04,664 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 13:27:11,012 INFO [544f5439-5881-4cce-9319-12f36bcf986d] GET / accessed
+2026-04-04 13:27:16,478 INFO [75828f8e-0e82-45de-906c-9a4a494d4a1c] GET /batch accessed
+2026-04-04 13:28:00,522 INFO [744c358e-e71f-4bef-8a47-944fe5a67fa1] GET / accessed
+2026-04-04 13:28:02,347 INFO [1b3b02c9-1128-4864-b19d-97ab1e6cceb5] GET /api/random accessed
+2026-04-04 13:28:02,347 INFO [1b3b02c9-1128-4864-b19d-97ab1e6cceb5] Random data generated
+2026-04-04 13:28:09,870 INFO [7708bc48-3aa8-4a05-98e2-84222650e92e] POST /api/predict accessed
+2026-04-04 13:28:16,717 INFO [7708bc48-3aa8-4a05-98e2-84222650e92e] Prediksi individu berhasil, risk_level=tinggi p_stay=32.2
+2026-04-04 13:28:39,719 INFO [4b8da22b-d63f-46ad-9b1a-af288c4a6b0d] GET /batch accessed
+2026-04-04 13:28:45,778 INFO [fc18de82-3a78-4b65-b4ef-cfe7a9b1060f] GET /batch accessed
+2026-04-04 13:28:52,986 INFO [ce129dcc-15e2-4c02-b3cf-b044ec564559] GET /batch accessed
+2026-04-04 13:29:03,272 INFO [be041e58-c23e-4dc3-b5ff-05b1bc59e1cd] POST /api/batch accessed
+2026-04-04 13:29:07,478 INFO [be041e58-c23e-4dc3-b5ff-05b1bc59e1cd] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-04-04 13:53:17,569 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 13:53:17,575 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 13:53:28,542 INFO [0728c965-fa5b-4cd5-932b-ed84a6acd5af] GET / accessed
+2026-04-04 13:53:30,258 INFO [7dac5e4a-ec80-4b38-801e-3e25ad55535a] GET / accessed
+2026-04-04 13:53:32,095 INFO [5c52dcce-ceb0-465c-aad4-697025825674] GET / accessed
+2026-04-04 13:53:33,910 INFO [2c956eaa-5047-4f9a-843f-e7e0882380c7] GET /batch accessed
+2026-04-04 14:25:53,725 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 14:25:53,730 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 14:25:57,411 INFO [a2d50697-769e-4c3a-a9ec-979952267b59] GET / accessed
+2026-04-04 14:26:02,373 INFO [13d4db25-2cf1-4580-9e81-0efea7b1e626] GET /batch accessed
+2026-04-04 14:26:09,884 INFO [339648cf-fb65-4d37-9808-8720e452f803] GET /batch accessed
+2026-04-04 14:26:12,555 INFO [8b4e36d3-c3e4-4a68-908b-c34821b0e938] GET /batch accessed
+2026-04-04 14:26:33,830 INFO [fc5fd17a-bacf-4921-94a9-c4fc06a797bc] GET /batch accessed
+2026-04-04 14:27:36,819 INFO [3abbd05d-2726-4442-a649-c6fe01f8a33a] POST /api/batch accessed
+2026-04-04 14:27:41,240 INFO [3abbd05d-2726-4442-a649-c6fe01f8a33a] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-04-04 14:47:04,739 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 14:47:04,744 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 14:47:29,001 INFO [77b4ea0b-144e-4690-89d7-f8ba525c2528] GET / accessed
+2026-04-04 14:47:30,323 INFO [d66e7c50-6846-4630-aac7-e4d67abb67e5] GET /batch accessed
+2026-04-04 14:47:42,901 INFO [f9c1b079-21c3-4557-a5c1-c77bd2518e25] GET / accessed
+2026-04-04 14:47:46,039 INFO [5bdf349b-514b-4462-b4ba-6ea3aac7afc3] GET / accessed
+2026-04-04 14:47:51,809 INFO [803f79cf-ab56-4ec6-a88b-128a8e7990d1] GET /api/random accessed
+2026-04-04 14:47:51,809 INFO [803f79cf-ab56-4ec6-a88b-128a8e7990d1] Random data generated
+2026-04-04 14:47:54,319 INFO [e5fbf744-4a68-48ac-a455-9b83e8b58b0a] GET /api/random accessed
+2026-04-04 14:47:54,319 INFO [e5fbf744-4a68-48ac-a455-9b83e8b58b0a] Random data generated
+2026-04-04 14:47:55,785 INFO [5c4f0336-b079-461b-bd21-0ec42ad692ef] POST /api/predict accessed
+2026-04-04 14:48:01,771 INFO [5c4f0336-b079-461b-bd21-0ec42ad692ef] Prediksi individu berhasil, risk_level=tinggi p_stay=1.7
+2026-04-04 14:48:08,769 INFO [bdcaae86-b78c-47be-8568-4a23513a03ed] GET /batch accessed
+2026-04-04 16:09:40,294 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 16:09:40,301 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 16:12:19,452 INFO [b778a006-8fda-45cb-a0a7-83dd9a61352b] GET / accessed
+2026-04-04 20:07:21,571 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-04 20:07:21,576 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-04 20:07:24,486 INFO [f912c1de-be7a-4756-af66-c02f9f6ac2dd] GET / accessed
+2026-04-04 20:07:28,820 INFO [506e6dbe-41ad-4ca4-9563-c06a591a2592] GET /batch accessed
+2026-04-05 01:31:52,692 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 01:31:52,701 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-05 01:32:18,544 INFO [6d90ac50-2deb-4041-a7ec-50a7d7914f06] GET / accessed
+2026-04-05 01:32:27,494 INFO [a7f22b71-88d7-4439-bba4-744ba5b7d2f0] GET /api/random accessed
+2026-04-05 01:32:27,494 INFO [a7f22b71-88d7-4439-bba4-744ba5b7d2f0] Random data generated
+2026-04-05 01:32:29,318 INFO [357fc041-aec8-474e-8ea6-82c04d79edd4] POST /api/predict accessed
+2026-04-05 01:32:35,428 INFO [357fc041-aec8-474e-8ea6-82c04d79edd4] Prediksi individu berhasil, risk_level=rendah p_stay=97.7
+2026-04-05 01:32:46,612 INFO [7f04ef2b-7a4c-499f-a824-7d85025b6c6e] GET /batch accessed
+2026-04-05 01:33:26,997 INFO [efc41abf-d218-4472-9b58-875ebc390e11] GET /batch accessed
+2026-04-05 01:33:27,933 INFO [635f39b8-2f83-4508-8d40-56ff2966fe49] GET / accessed
+2026-04-05 01:33:29,381 INFO [6b44bfd1-1fb3-4027-876d-b1bb424efb12] GET / accessed
+2026-04-05 02:39:21,318 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 02:39:21,326 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-05 02:39:39,026 INFO [60319782-5f03-43ab-8732-73f53c761bdc] GET /batch accessed
+2026-04-05 02:40:17,060 INFO [c4980ede-d135-4f9e-a0a5-45282f913c41] GET /batch accessed
+2026-04-05 02:40:40,733 INFO [f6450726-e6ff-4ffd-a866-2821d5364abf] GET /batch accessed
+2026-04-05 02:40:41,862 INFO [09dc3f66-d410-4f21-a3d9-5b8ad86665c1] GET / accessed
+2026-04-05 12:08:07,885 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 12:08:07,896 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-05 12:08:12,424 INFO [353547ad-e3aa-425f-8698-379c21aaf48e] GET / accessed
+2026-04-05 12:08:39,386 INFO [83cee5e0-60f0-46e5-a72b-573a4a8484c7] GET /api/random accessed
+2026-04-05 12:08:39,386 INFO [83cee5e0-60f0-46e5-a72b-573a4a8484c7] Random data generated
+2026-04-05 12:08:41,419 INFO [24d8bfdc-cbc3-4709-be73-bba96aa6d1b4] POST /api/predict accessed
+2026-04-05 12:08:48,534 INFO [24d8bfdc-cbc3-4709-be73-bba96aa6d1b4] Prediksi individu berhasil, risk_level=tinggi p_stay=10.4
+2026-04-05 12:08:59,525 INFO [82cbf395-fce3-4d80-bcd1-92ab291a336e] GET /batch accessed
+2026-04-05 21:43:01,174 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 21:43:01,236 INFO [-] Career advice module initialized (fallback rule-based ready)
+2026-04-05 21:43:59,207 INFO [86d93eb7-89ed-4cbc-8caf-478579736be4] GET / accessed
+2026-04-05 21:44:02,864 INFO [2735cc86-f73e-427b-8be3-49aa706e16bc] GET /api/random accessed
+2026-04-05 21:44:02,864 INFO [2735cc86-f73e-427b-8be3-49aa706e16bc] Random data generated
+2026-04-05 21:44:05,206 INFO [6bdbd0b5-2bcb-4838-94cf-d24aa08e8e41] POST /api/predict accessed
+2026-04-05 21:44:35,115 INFO [6bdbd0b5-2bcb-4838-94cf-d24aa08e8e41] Prediksi individu berhasil, risk_level=rendah p_stay=89.0
+2026-04-05 21:48:53,021 INFO [4f7c17e3-836b-4783-be1b-7d733f2a31a5] GET /batch accessed
+2026-04-05 21:49:13,427 INFO [26432c4f-c2a6-4028-a942-c6e66c6c2af9] POST /api/batch accessed
+2026-04-05 21:49:13,978 INFO [26432c4f-c2a6-4028-a942-c6e66c6c2af9] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-04-05 21:52:25,748 INFO [db422503-7e1d-444f-b5f5-61d4af35b54a] GET / accessed
+2026-04-05 21:52:27,271 INFO [11e79c9c-2889-403b-a446-af8637c02b96] GET /batch accessed
+2026-04-05 21:52:28,718 INFO [ec39f51e-d899-4d85-a8b0-51cab828c706] GET / accessed
+2026-04-05 22:19:52,738 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 22:19:52,749 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-05 22:20:24,194 INFO [ed049a4e-d30a-40ee-8a40-a361c9911f21] GET / accessed
+2026-04-05 22:20:29,070 INFO [a69ff23b-3893-4f47-8145-b9c0ee2d2a5f] GET /api/random accessed
+2026-04-05 22:20:29,070 INFO [a69ff23b-3893-4f47-8145-b9c0ee2d2a5f] Random data generated
+2026-04-05 22:20:31,061 INFO [ba4ad713-2a5e-45fc-a69e-5cc72c54b98b] POST /api/predict accessed
+2026-04-05 22:20:32,019 ERROR [ba4ad713-2a5e-45fc-a69e-5cc72c54b98b] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-05 22:20:36,228 INFO [ba4ad713-2a5e-45fc-a69e-5cc72c54b98b] Prediksi individu berhasil, risk_level=rendah p_stay=99.9
+2026-04-05 22:46:27,144 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-05 22:46:27,154 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-05 22:46:37,284 INFO [704da8cc-946f-4566-a31c-2df89787f787] GET / accessed
+2026-04-05 22:46:47,769 INFO [cd45a5f8-f043-428c-a0f3-4e328f35ad4c] GET /api/random accessed
+2026-04-05 22:46:47,769 INFO [cd45a5f8-f043-428c-a0f3-4e328f35ad4c] Random data generated
+2026-04-05 22:46:54,935 INFO [0290f5b2-7945-42ae-ae79-bcb92b54e4e0] GET /api/random accessed
+2026-04-05 22:46:54,935 INFO [0290f5b2-7945-42ae-ae79-bcb92b54e4e0] Random data generated
+2026-04-05 22:46:57,071 INFO [e7b0e9ca-fc93-4370-b3d3-8248ae3b2458] GET /api/random accessed
+2026-04-05 22:46:57,071 INFO [e7b0e9ca-fc93-4370-b3d3-8248ae3b2458] Random data generated
+2026-04-05 22:46:59,464 INFO [33cada25-5c09-4abf-bed3-e8a37c85bdf0] GET /api/random accessed
+2026-04-05 22:46:59,465 INFO [33cada25-5c09-4abf-bed3-e8a37c85bdf0] Random data generated
+2026-04-05 22:46:59,972 INFO [f53c059b-99fb-4b6a-ac7a-de0e7a77c2d2] GET /api/random accessed
+2026-04-05 22:46:59,972 INFO [f53c059b-99fb-4b6a-ac7a-de0e7a77c2d2] Random data generated
+2026-04-05 22:47:00,851 INFO [9f935e52-be7e-4da6-8b1a-ca5a7b7b8295] GET /api/random accessed
+2026-04-05 22:47:00,852 INFO [9f935e52-be7e-4da6-8b1a-ca5a7b7b8295] Random data generated
+2026-04-05 22:47:01,582 INFO [79890e79-e2b9-43d6-a765-a506ec280517] GET /api/random accessed
+2026-04-05 22:47:01,582 INFO [79890e79-e2b9-43d6-a765-a506ec280517] Random data generated
+2026-04-05 22:47:02,512 INFO [9fb680bc-63cb-4b34-8254-ea5f16175770] GET /api/random accessed
+2026-04-05 22:47:02,513 INFO [9fb680bc-63cb-4b34-8254-ea5f16175770] Random data generated
+2026-04-05 22:47:03,621 INFO [3727fe29-79b2-491f-b8a1-abd421e6d088] GET /api/random accessed
+2026-04-05 22:47:03,621 INFO [3727fe29-79b2-491f-b8a1-abd421e6d088] Random data generated
+2026-04-05 22:47:04,432 INFO [fd65df9a-7c01-4fcb-9206-c341772cbff5] GET /api/random accessed
+2026-04-05 22:47:04,432 INFO [fd65df9a-7c01-4fcb-9206-c341772cbff5] Random data generated
+2026-04-05 22:47:04,950 INFO [4131930d-c591-4b49-99c4-0ff8d2920578] GET /api/random accessed
+2026-04-05 22:47:04,951 INFO [4131930d-c591-4b49-99c4-0ff8d2920578] Random data generated
+2026-04-05 22:47:05,951 INFO [9e688f33-2d68-4444-8c72-0094e846ef67] GET /api/random accessed
+2026-04-05 22:47:05,951 INFO [9e688f33-2d68-4444-8c72-0094e846ef67] Random data generated
+2026-04-05 22:47:06,455 INFO [cd82cc02-5328-4c51-b2c8-6cf74b2c566f] GET /api/random accessed
+2026-04-05 22:47:06,455 INFO [cd82cc02-5328-4c51-b2c8-6cf74b2c566f] Random data generated
+2026-04-05 22:47:07,369 INFO [609f3dd6-624d-490f-9717-038b1733bd45] GET /api/random accessed
+2026-04-05 22:47:07,369 INFO [609f3dd6-624d-490f-9717-038b1733bd45] Random data generated
+2026-04-05 22:47:07,940 INFO [c7f379f1-4fd3-4e50-8a18-0ee4827f4994] GET /api/random accessed
+2026-04-05 22:47:07,940 INFO [c7f379f1-4fd3-4e50-8a18-0ee4827f4994] Random data generated
+2026-04-05 22:47:08,910 INFO [cae7ff15-9748-46d3-bd3b-8ee8b7c270e1] GET /api/random accessed
+2026-04-05 22:47:08,910 INFO [cae7ff15-9748-46d3-bd3b-8ee8b7c270e1] Random data generated
+2026-04-05 22:47:09,366 INFO [88c1b727-059f-4cd4-9db7-ff049c0eefa2] GET /api/random accessed
+2026-04-05 22:47:09,366 INFO [88c1b727-059f-4cd4-9db7-ff049c0eefa2] Random data generated
+2026-04-05 22:47:10,412 INFO [bd13276a-239e-4485-92ae-57666e7c1735] GET /api/random accessed
+2026-04-05 22:47:10,412 INFO [bd13276a-239e-4485-92ae-57666e7c1735] Random data generated
+2026-04-05 22:47:11,270 INFO [a089db94-53af-4cbf-a373-0a9b6ad0ac24] GET /api/random accessed
+2026-04-05 22:47:11,271 INFO [a089db94-53af-4cbf-a373-0a9b6ad0ac24] Random data generated
+2026-04-05 22:47:12,218 INFO [f10c1e9e-1ec5-438b-955a-59cbac5d5eb2] GET /api/random accessed
+2026-04-05 22:47:12,218 INFO [f10c1e9e-1ec5-438b-955a-59cbac5d5eb2] Random data generated
+2026-04-05 22:47:12,605 INFO [6fcf6983-c215-4906-8399-a7b6d93928c7] GET /api/random accessed
+2026-04-05 22:47:12,605 INFO [6fcf6983-c215-4906-8399-a7b6d93928c7] Random data generated
+2026-04-05 22:47:13,569 INFO [dfa05356-3b71-49d3-a4c9-dd09e68dfa80] GET /api/random accessed
+2026-04-05 22:47:13,569 INFO [dfa05356-3b71-49d3-a4c9-dd09e68dfa80] Random data generated
+2026-04-05 22:47:15,743 INFO [7c2d6435-f0c5-45ef-90d8-099fa877b4ec] POST /api/predict accessed
+2026-04-05 22:47:16,084 ERROR [7c2d6435-f0c5-45ef-90d8-099fa877b4ec] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-05 22:47:18,610 INFO [7c2d6435-f0c5-45ef-90d8-099fa877b4ec] Prediksi individu berhasil, risk_level=tinggi p_stay=2.2
+2026-04-05 22:47:41,118 INFO [e5b758b7-66fa-44c1-8c14-d51fc3a6e2ab] GET / accessed
+2026-04-05 22:47:43,584 INFO [cf748248-c199-47be-9a98-edbbbf5b6b35] GET /api/random accessed
+2026-04-05 22:47:43,584 INFO [cf748248-c199-47be-9a98-edbbbf5b6b35] Random data generated
+2026-04-05 22:47:49,430 INFO [c0cd77c4-1c21-4bfc-8bf9-95a923cdac5a] GET /api/random accessed
+2026-04-05 22:47:49,430 INFO [c0cd77c4-1c21-4bfc-8bf9-95a923cdac5a] Random data generated
+2026-04-05 22:48:17,162 INFO [c281faf4-3aa2-4c51-858c-ed6fce841d15] POST /api/predict accessed
+2026-04-05 22:48:17,171 ERROR [c281faf4-3aa2-4c51-858c-ed6fce841d15] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-05 22:48:17,207 INFO [c281faf4-3aa2-4c51-858c-ed6fce841d15] Prediksi individu berhasil, risk_level=rendah p_stay=94.2
+2026-04-05 22:48:29,491 INFO [2f2860c9-1b0c-482d-9938-8453b378aa1c] GET / accessed
+2026-04-06 09:32:01,610 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 09:32:01,626 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 09:32:10,084 INFO [cea7ba96-8518-4953-9be8-71b4298a870e] GET / accessed
+2026-04-06 09:32:14,336 INFO [b1163c3b-79f8-46ab-a103-0fea750e46c1] GET /api/random accessed
+2026-04-06 09:32:14,336 INFO [b1163c3b-79f8-46ab-a103-0fea750e46c1] Random data generated
+2026-04-06 09:32:16,303 INFO [32d4fa1b-3add-4ddd-b621-105d90e47b32] GET /api/random accessed
+2026-04-06 09:32:16,303 INFO [32d4fa1b-3add-4ddd-b621-105d90e47b32] Random data generated
+2026-04-06 09:32:19,000 INFO [a8a5d5b6-b2db-448a-9191-b5b05023cf38] POST /api/predict accessed
+2026-04-06 09:32:19,949 ERROR [a8a5d5b6-b2db-448a-9191-b5b05023cf38] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:32:24,159 INFO [a8a5d5b6-b2db-448a-9191-b5b05023cf38] Prediksi individu berhasil, risk_level=rendah p_stay=99.4
+2026-04-06 09:32:39,835 INFO [8e2afb0c-7537-4ddc-9d4f-fd96ff356087] GET /batch accessed
+2026-04-06 09:32:42,192 INFO [d68f3fd2-8018-4bb0-bf7e-cc65ca4657c6] GET / accessed
+2026-04-06 09:34:40,457 INFO [65048a6e-dd2d-42e9-83c7-d80c457f64a3] GET / accessed
+2026-04-06 09:36:26,514 INFO [b2bc21cf-a6af-43e7-b127-f787f20aa9ee] GET /api/random accessed
+2026-04-06 09:36:26,514 INFO [b2bc21cf-a6af-43e7-b127-f787f20aa9ee] Random data generated
+2026-04-06 09:36:35,712 INFO [53c1d8a7-d68d-4c9b-adc1-b7ff91c4f721] POST /api/predict accessed
+2026-04-06 09:36:35,720 ERROR [53c1d8a7-d68d-4c9b-adc1-b7ff91c4f721] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:36:35,741 INFO [53c1d8a7-d68d-4c9b-adc1-b7ff91c4f721] Prediksi individu berhasil, risk_level=sedang p_stay=49.0
+2026-04-06 09:37:08,533 INFO [c6a6ccc7-622b-4b5d-b968-49b9e1c5d597] POST /api/predict accessed
+2026-04-06 09:37:08,542 ERROR [c6a6ccc7-622b-4b5d-b968-49b9e1c5d597] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:37:08,563 INFO [c6a6ccc7-622b-4b5d-b968-49b9e1c5d597] Prediksi individu berhasil, risk_level=sedang p_stay=49.0
+2026-04-06 09:37:26,390 INFO [7102f1a8-1e01-42af-8a6e-3640c46529fa] GET / accessed
+2026-04-06 09:37:32,235 INFO [8abd538b-6e15-4118-8443-6e148a50b160] GET /batch accessed
+2026-04-06 09:37:36,585 INFO [4bb33fe2-785a-4c4f-87b6-62363d6688d2] GET / accessed
+2026-04-06 09:37:45,236 INFO [be7f2b1c-4742-4849-b9e7-2eaf967a9aaf] GET /api/random accessed
+2026-04-06 09:37:45,236 INFO [be7f2b1c-4742-4849-b9e7-2eaf967a9aaf] Random data generated
+2026-04-06 09:37:46,715 INFO [954d55cf-aa79-4190-b241-c725c529e30e] GET /api/random accessed
+2026-04-06 09:37:46,715 INFO [954d55cf-aa79-4190-b241-c725c529e30e] Random data generated
+2026-04-06 09:37:50,751 INFO [8de0c004-990b-4046-ae61-81bfa821111e] GET /api/random accessed
+2026-04-06 09:37:50,751 INFO [8de0c004-990b-4046-ae61-81bfa821111e] Random data generated
+2026-04-06 09:37:53,202 INFO [d6a8469e-8061-4dcd-b2aa-e2b43ee4d4cc] GET /api/random accessed
+2026-04-06 09:37:53,202 INFO [d6a8469e-8061-4dcd-b2aa-e2b43ee4d4cc] Random data generated
+2026-04-06 09:38:14,286 INFO [335f9b67-992c-4ca7-b014-2a24b4ab5cfe] POST /api/predict accessed
+2026-04-06 09:38:14,291 ERROR [335f9b67-992c-4ca7-b014-2a24b4ab5cfe] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:38:14,307 INFO [335f9b67-992c-4ca7-b014-2a24b4ab5cfe] Prediksi individu berhasil, risk_level=rendah p_stay=99.9
+2026-04-06 09:39:10,904 INFO [bce4d75d-0dfd-4236-84da-f781107d49d6] GET / accessed
+2026-04-06 09:39:23,455 INFO [33e5ab4f-b72e-4fb8-ac42-bcc4a2b282eb] GET /api/random accessed
+2026-04-06 09:39:23,456 INFO [33e5ab4f-b72e-4fb8-ac42-bcc4a2b282eb] Random data generated
+2026-04-06 09:39:25,273 INFO [8abaa61b-ebdf-4878-9eaa-e0ece695df68] POST /api/predict accessed
+2026-04-06 09:39:25,278 ERROR [8abaa61b-ebdf-4878-9eaa-e0ece695df68] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:39:25,305 INFO [8abaa61b-ebdf-4878-9eaa-e0ece695df68] Prediksi individu berhasil, risk_level=tinggi p_stay=0.1
+2026-04-06 09:44:04,657 INFO [7e05ecbe-cdd2-4aa4-983d-316d7cf7187f] GET /batch accessed
+2026-04-06 09:44:31,875 INFO [a53152b8-8a03-4d1c-86a8-0f5b59c06e67] POST /api/batch accessed
+2026-04-06 09:44:31,967 INFO [a53152b8-8a03-4d1c-86a8-0f5b59c06e67] Batch prediksi selesai, sukses=5 gagal=0 hash=4fe45fa9e3a16fc1193b5b396f48a7700652efbd84b0aca853e129099e7d7add
+2026-04-06 09:46:51,158 INFO [e2075594-4e8e-4b3f-bb6d-4c67ca8d2d96] GET / accessed
+2026-04-06 09:47:36,784 INFO [dcce8963-6fb5-4efb-9cdc-eec241ca2ea8] GET /api/random accessed
+2026-04-06 09:47:36,785 INFO [dcce8963-6fb5-4efb-9cdc-eec241ca2ea8] Random data generated
+2026-04-06 09:47:39,977 INFO [eb5db225-da7b-4984-bc4c-0e788cd8c9b9] GET /api/random accessed
+2026-04-06 09:47:39,978 INFO [eb5db225-da7b-4984-bc4c-0e788cd8c9b9] Random data generated
+2026-04-06 09:47:42,819 INFO [205257bd-5ab1-4119-8401-6712965c0c85] GET /api/random accessed
+2026-04-06 09:47:42,820 INFO [205257bd-5ab1-4119-8401-6712965c0c85] Random data generated
+2026-04-06 09:47:44,710 INFO [a50c80e3-4a29-4225-902a-c160c0fea460] GET /api/random accessed
+2026-04-06 09:47:44,710 INFO [a50c80e3-4a29-4225-902a-c160c0fea460] Random data generated
+2026-04-06 09:47:48,037 INFO [fdea1cbf-fb00-48ed-9d25-534bcdae8985] GET /api/random accessed
+2026-04-06 09:47:48,037 INFO [fdea1cbf-fb00-48ed-9d25-534bcdae8985] Random data generated
+2026-04-06 09:47:58,390 INFO [d9fbe1a7-c7da-4fa9-8301-430a163d5580] POST /api/predict accessed
+2026-04-06 09:47:58,405 ERROR [d9fbe1a7-c7da-4fa9-8301-430a163d5580] Career advice generation failed: name 'get_advice' is not defined
+Traceback (most recent call last):
+  File "D:\FAQIIH\1 KULIAH\2 ORGANISASI\GDGOC\NEW\1\app.py", line 519, in predict
+    advice = get_advice(payload)
+             ^^^^^^^^^^
+NameError: name 'get_advice' is not defined
+2026-04-06 09:47:58,444 INFO [d9fbe1a7-c7da-4fa9-8301-430a163d5580] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-04-06 09:48:47,050 WARNING [-] Gagal login untuk username: faqihw dari IP: 127.0.0.1
+2026-04-06 11:48:14,134 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 11:48:14,146 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 11:48:17,126 INFO [0b851e8c-2ec9-4874-b179-78afa3adf6ba] GET / accessed
+2026-04-06 11:48:26,994 INFO [775793c8-1a74-4ab5-a30d-7cb2c8790c63] GET /api/random accessed
+2026-04-06 11:48:26,995 INFO [775793c8-1a74-4ab5-a30d-7cb2c8790c63] Random data generated
+2026-04-06 11:48:29,278 INFO [780c0c98-ed6e-4cb4-ab1a-6aa1f50b2a6d] POST /api/predict accessed
+2026-04-06 11:48:37,063 INFO [780c0c98-ed6e-4cb4-ab1a-6aa1f50b2a6d] Prediksi individu berhasil, risk_level=tinggi p_stay=10.1
+2026-04-06 11:48:49,714 INFO [f8f2a328-97b0-40ae-b202-ad875f54a345] GET /batch accessed
+2026-04-06 11:49:15,964 INFO [f844f204-69ce-4354-a4dd-f704bcae2526] GET / accessed
+2026-04-06 12:05:13,773 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 12:05:13,784 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 12:05:16,239 INFO [e1e1fada-8b79-4e76-ad67-6252c2a912cc] GET / accessed
+2026-04-06 12:05:22,474 INFO [47618b7d-a25d-4fa4-90bf-e0f5f7b463dc] GET /batch accessed
+2026-04-06 12:05:24,325 INFO [158a1a09-3232-44db-bdf9-ba0b72fb5372] GET / accessed
+2026-04-06 12:05:25,128 INFO [2d2cfc6b-44ff-4e94-9d02-7adcd7b951bc] GET /api/random accessed
+2026-04-06 12:05:25,128 INFO [2d2cfc6b-44ff-4e94-9d02-7adcd7b951bc] Random data generated
+2026-04-06 12:05:26,687 INFO [402b2fd0-4d31-4f6b-ada4-7e1dc6811b8c] POST /api/predict accessed
+2026-04-06 12:05:32,303 INFO [402b2fd0-4d31-4f6b-ada4-7e1dc6811b8c] Prediksi individu berhasil, risk_level=rendah p_stay=99.4
+2026-04-06 13:42:23,276 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 13:42:23,290 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 13:42:39,055 INFO [a3cb13e2-ae2a-4fa1-bf77-1c825f17b9ac] GET / accessed
+2026-04-06 13:42:43,370 INFO [de633259-9de3-4d68-be96-6c73a63c128c] GET /api/random accessed
+2026-04-06 13:42:43,370 INFO [de633259-9de3-4d68-be96-6c73a63c128c] Random data generated
+2026-04-06 13:42:44,797 INFO [6d1fcdeb-19a1-4df0-9043-68b3f7e37311] POST /api/predict accessed
+2026-04-06 13:42:51,631 INFO [6d1fcdeb-19a1-4df0-9043-68b3f7e37311] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-04-06 13:43:02,828 INFO [70b51031-9266-4e3c-bfb8-b16d2c6dc396] GET /batch accessed
+2026-04-06 14:07:06,932 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:07:06,946 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:07:07,133 INFO [b7fe02ef-74c7-452f-85a4-33c016ead200] GET / accessed
+2026-04-06 14:07:10,764 WARNING [-] Gagal login untuk username: faqih dari IP: 127.0.0.1
+2026-04-06 14:07:12,871 WARNING [-] Gagal login untuk username: faqih dari IP: 127.0.0.1
+2026-04-06 14:07:32,397 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-04-06 14:07:40,039 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-04-06 14:08:56,847 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:08:56,861 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:13:28,264 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:13:28,274 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:15:16,446 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:15:16,457 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:18:35,414 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:18:35,424 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:18:39,585 INFO [326df882-d6f5-43b0-b0e5-66064cb28974] GET / accessed
+2026-04-06 14:18:40,537 INFO [6b1f5e22-af1e-4654-b357-da2ea80d3ae7] GET / accessed
+2026-04-06 14:20:05,896 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 14:20:05,905 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 14:20:09,464 INFO [6d4cd941-a0e2-4cca-85a2-9f740dbf6e7f] GET / accessed
+2026-04-06 14:20:11,366 INFO [38f635d3-f629-4f25-99f4-cb6df43f2076] GET / accessed
+2026-04-06 14:20:12,780 INFO [480ee03f-97c5-4067-842e-aa8d461a0d8e] GET /batch accessed
+2026-04-06 14:21:42,769 INFO [e5d9ce43-f63c-4626-ba81-0799889cbbbb] GET / accessed
+2026-04-06 14:22:15,072 INFO [b416c5e1-f4e9-4c5f-ad68-302cf59774a5] GET / accessed
+2026-04-06 15:21:06,798 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-04-06 15:21:06,809 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-04-06 15:21:06,897 INFO [ce6ef332-8901-4614-85ca-311bae3f8caf] GET / accessed
+2026-04-06 15:21:49,720 INFO [4e66bd65-025e-4ab5-87be-7053c4d2209c] GET /api/random accessed
+2026-04-06 15:21:49,720 INFO [4e66bd65-025e-4ab5-87be-7053c4d2209c] Random data generated
+2026-04-06 15:22:45,925 INFO [62cde77f-a628-4204-95e5-5ca65bcd590b] GET /batch accessed
+2026-05-05 04:01:43,195 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-05 04:01:43,291 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-05 04:02:18,573 INFO [b63ba33b-d502-4430-83b7-efb716e95ce7] GET / accessed
+2026-05-05 04:02:29,932 INFO [d378484b-1301-4913-8813-ae1af33c9355] GET /batch accessed
+2026-05-05 04:02:31,180 INFO [1a1ab221-b578-4814-9379-6952f607339d] GET / accessed
+2026-05-05 04:03:06,319 INFO [ec08d83b-4c36-4929-9ef0-ba3278b08d7b] POST /api/predict accessed
+2026-05-05 04:03:12,811 INFO [ec08d83b-4c36-4929-9ef0-ba3278b08d7b] Prediksi individu berhasil, risk_level=tinggi p_stay=2.0
+2026-05-05 04:03:17,701 INFO [c74ee87d-cdf9-456b-b65a-85661a9e3368] POST /api/predict accessed
+2026-05-05 04:03:19,330 INFO [c74ee87d-cdf9-456b-b65a-85661a9e3368] Prediksi individu berhasil, risk_level=tinggi p_stay=8.9
+2026-05-05 04:03:23,671 INFO [6eeb049d-12c8-47a2-b79f-1d815ec404a5] POST /api/predict accessed
+2026-05-05 04:03:25,307 INFO [6eeb049d-12c8-47a2-b79f-1d815ec404a5] Prediksi individu berhasil, risk_level=sedang p_stay=32.6
+2026-05-05 04:03:28,539 INFO [45eb124d-e48b-4aaa-b464-121937b7d1bd] POST /api/predict accessed
+2026-05-05 04:03:30,283 INFO [45eb124d-e48b-4aaa-b464-121937b7d1bd] Prediksi individu berhasil, risk_level=rendah p_stay=70.5
+2026-05-06 07:55:31,298 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-06 07:55:31,309 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-06 07:55:31,485 INFO [fcdc2a33-8b78-481b-bf34-f01deae7e184] GET / accessed
+2026-05-06 07:55:48,640 INFO [0b231633-eb3c-44d4-a04b-43d8a12cedba] GET /api/random accessed
+2026-05-06 07:55:48,640 INFO [0b231633-eb3c-44d4-a04b-43d8a12cedba] Random data generated
+2026-05-06 07:55:50,788 INFO [17ce53a0-efd0-4ef5-bf5e-99739362ceb7] POST /api/predict accessed
+2026-05-06 07:55:57,760 INFO [17ce53a0-efd0-4ef5-bf5e-99739362ceb7] Prediksi individu berhasil, risk_level=tinggi p_stay=2.8
+2026-05-06 07:56:19,595 INFO [02068b32-96a8-415b-a8ad-5a73fdaca6c2] GET /batch accessed
+2026-05-06 07:56:38,218 INFO [1183f0e0-3b27-4775-a1ef-982f54a5369e] POST /api/batch accessed
+2026-05-06 07:56:38,278 INFO [1183f0e0-3b27-4775-a1ef-982f54a5369e] Batch prediksi selesai, sukses=252 gagal=3 hash=c2bdcc2e991f0c73c681d42d62c209079a658d58796a9e5e776fe6f92986cf1f
+2026-05-06 07:56:47,756 INFO [fac14dab-3686-4ef5-8bf5-faf58ab12905] GET /batch accessed
+2026-05-06 07:58:25,877 INFO [e72c10c0-a063-47ba-b967-4d582e2874c9] GET /batch accessed
+2026-05-06 07:58:26,557 INFO [9475e6fb-93df-4c38-a104-c3fbdf227a48] GET / accessed
+2026-05-06 07:58:27,946 INFO [facee690-4a23-4c05-b61f-26a8a26d5b55] GET /api/random accessed
+2026-05-06 07:58:27,946 INFO [facee690-4a23-4c05-b61f-26a8a26d5b55] Random data generated
+2026-05-18 09:05:46,607 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-18 09:05:46,618 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-18 09:07:16,308 INFO [5d1fe21a-e59e-4685-a06f-d7ce20615401] GET / accessed
+2026-05-18 09:08:17,583 INFO [ad20e732-f389-4f5a-a6ab-426e254e2a5f] POST /api/predict accessed
+2026-05-18 09:08:24,561 INFO [ad20e732-f389-4f5a-a6ab-426e254e2a5f] Prediksi individu berhasil, risk_level=rendah p_stay=87.2
+2026-05-18 09:08:46,802 INFO [8093bf06-e971-4434-985e-2e307cc446a4] POST /api/predict accessed
+2026-05-18 09:08:48,539 INFO [8093bf06-e971-4434-985e-2e307cc446a4] Prediksi individu berhasil, risk_level=tinggi p_stay=5.4
+2026-05-18 09:10:30,864 INFO [f43b16a7-e891-436c-89c5-48c238f0f884] GET /batch accessed
+2026-05-18 09:26:13,638 INFO [fe90441c-04d0-4ca8-b1ad-554670d26b72] GET / accessed
