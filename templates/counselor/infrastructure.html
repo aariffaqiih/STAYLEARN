@@ -20,7 +20,7 @@
 <div id="infra-content" class="hidden">
 
   {# Overall summary #}
-  <div class="batch-guide-row" style="margin-bottom:1.5rem;" id="infra-kpi-row"></div>
+  <div class="infra-kpi-row" style="margin-bottom:1.5rem;" id="infra-kpi-row"></div>
 
   {# Radar chart + table #}
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem;">
@@ -104,6 +104,88 @@
   </div>
 
 </div>
+
+<style>
+/* ── KPI row: grid 4 kolom ── */
+.infra-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+/* ── Setiap card: flex row, lingkaran kiri, teks kanan ── */
+.infra-kpi-card {
+  background: var(--color-surface, #fff);
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: var(--radius-lg, 0.75rem);
+  padding: 0.875rem 1rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 0;
+}
+
+/* ── Lingkaran ── */
+.infra-kpi-circle {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* ── Teks kanan ── */
+.infra-kpi-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.infra-kpi-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text, #1e293b);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.infra-kpi-sub {
+  font-size: 0.7rem;
+  color: var(--color-text-muted, #94a3b8);
+  margin-top: 0.15rem;
+  line-height: 1.2;
+}
+
+/* ── Tablet ≤ 900px: 2 kolom ── */
+@media (max-width: 900px) {
+  .infra-kpi-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ── Mobile ≤ 500px: 1 kolom ── */
+@media (max-width: 500px) {
+  .infra-kpi-row {
+    grid-template-columns: 1fr;
+  }
+  .infra-kpi-circle {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    font-size: 0.85rem;
+  }
+}
+</style>
+
 {% endblock %}
 
 {% block counselor_scripts %}
@@ -112,18 +194,18 @@
   "use strict";
   var radarChart = null;
   var FACILITIES = [
-    {key:"electricity", label:"Listrik"},
-    {key:"clean_water", label:"Air Bersih"},
-    {key:"sanitation", label:"Sanitasi"},
-    {key:"separate_wc", label:"Toilet Terpisah"},
-    {key:"computers", label:"Komputer"},
-    {key:"internet", label:"Internet"},
-    {key:"disability_access", label:"Disabilitas"},
-    {key:"safe_environment", label:"Lingkungan Aman"},
+    {key:"electricity",       label:"Listrik",          sub:"Ketersediaan listrik"},
+    {key:"clean_water",       label:"Air Bersih",        sub:"Ketersediaan air bersih"},
+    {key:"sanitation",        label:"Sanitasi",          sub:"Sanitasi memadai"},
+    {key:"separate_wc",       label:"Toilet Terpisah",   sub:"Toilet terpisah gender"},
+    {key:"computers",         label:"Komputer",          sub:"Komputer untuk belajar"},
+    {key:"internet",          label:"Internet",          sub:"Ketersediaan internet"},
+    {key:"disability_access", label:"Disabilitas",       sub:"Fasilitas aksesibilitas"},
+    {key:"safe_environment",  label:"Lingkungan Aman",   sub:"Lingkungan inklusif"},
   ];
 
   function esc(s){ return String(s||"").replace(/[&<>]/g,function(m){return m==="&"?"&amp;":m==="<"?"&lt;":"&gt;";}); }
-  function pct(v){ return v!==null&&v!==undefined ? Math.round(v*100)+"%": "—"; }
+  function pct(v){ return v!==null&&v!==undefined ? Math.round(v*100)+"%" : "—"; }
   function getCsrf(){ var m=document.querySelector('meta[name="csrf-token"]'); return m?m.getAttribute("content"):""; }
 
   function load() {
@@ -144,16 +226,24 @@
     document.getElementById("infra-loading").classList.add("hidden");
     document.getElementById("infra-content").classList.remove("hidden");
 
-    // KPI row
+    // KPI row — 4 fasilitas pertama, layout lingkaran kiri + teks kanan
     var ov = d.overall || {};
     var kpiRow = document.getElementById("infra-kpi-row");
-    var kpis = FACILITIES.slice(0,4);
+    var kpis = FACILITIES.slice(0, 4);
     kpiRow.innerHTML = kpis.map(function(f){
       var v = ov[f.key];
-      var color = v===null?"#94A3B8":v>=0.8?"var(--color-success)":v>=0.5?"var(--color-warning)":"var(--color-danger)";
-      return "<div class='guide-card' style='flex:1;text-align:center;'>" +
-        "<div class='guide-step' style='background:"+color+";font-size:1.3rem;'>"+pct(v)+"</div>" +
-        "<div class='guide-title'>"+f.label+"</div></div>";
+      var color = v === null || v === undefined
+        ? "#94A3B8"
+        : v >= 0.8 ? "var(--color-success)"
+        : v >= 0.5 ? "var(--color-warning)"
+        : "var(--color-danger)";
+      return "<div class='infra-kpi-card'>" +
+        "<div class='infra-kpi-circle' style='background:" + color + ";'>" + pct(v) + "</div>" +
+        "<div class='infra-kpi-text'>" +
+          "<p class='infra-kpi-label'>" + esc(f.label) + "</p>" +
+          "<p class='infra-kpi-sub'>" + esc(f.sub) + "</p>" +
+        "</div>" +
+        "</div>";
     }).join("");
 
     // Radar chart
@@ -161,15 +251,20 @@
     if(radarChart) radarChart.destroy();
     radarChart = new Chart(document.getElementById("infra-radar"),{
       type:"radar",
-      data:{labels:FACILITIES.map(function(f){return f.label;}),datasets:[{
-        label:"Ketersediaan (%)",data:overall,
-        backgroundColor:"rgba(59,130,246,0.2)",borderColor:"#3B82F6",
-        pointBackgroundColor:"#3B82F6",borderWidth:2,pointRadius:4
-      }]},
-      options:{responsive:true,maintainAspectRatio:false,
+      data:{
+        labels:FACILITIES.map(function(f){return f.label;}),
+        datasets:[{
+          label:"Ketersediaan (%)", data:overall,
+          backgroundColor:"rgba(59,130,246,0.2)", borderColor:"#3B82F6",
+          pointBackgroundColor:"#3B82F6", borderWidth:2, pointRadius:4
+        }]
+      },
+      options:{
+        responsive:true, maintainAspectRatio:false,
         scales:{r:{min:0,max:100,ticks:{stepSize:25,font:{size:10}},
           pointLabels:{font:{size:10}}}},
-        plugins:{legend:{display:false}}}
+        plugins:{legend:{display:false}}
+      }
     });
 
     // Campus table
@@ -179,9 +274,14 @@
       tbody.innerHTML = "<tr><td colspan='7' style='text-align:center;color:var(--color-text-muted);padding:2rem;'>Belum ada laporan. Tambahkan laporan pertama di bawah.</td></tr>";
     } else {
       tbody.innerHTML = campuses.map(function(c){
-        function cell(v){ var color=v>=0.8?"#10B981":v>=0.5?"#F59E0B":"#EF4444"; return "<td class='numeric' style='color:"+color+";font-weight:600;'>"+pct(v)+"</td>"; }
-        return "<tr><td><strong>"+esc(c.campus)+"</strong></td><td class='numeric'>"+c.total_reports+"</td>"+
-          cell(c.electricity)+cell(c.internet)+cell(c.computers)+cell(c.disability_access)+cell(c.safe_environment)+"</tr>";
+        function cell(v){
+          var color = v>=0.8 ? "#10B981" : v>=0.5 ? "#F59E0B" : "#EF4444";
+          return "<td class='numeric' style='color:"+color+";font-weight:600;'>"+pct(v)+"</td>";
+        }
+        return "<tr><td><strong>"+esc(c.campus)+"</strong></td>" +
+          "<td class='numeric'>"+c.total_reports+"</td>" +
+          cell(c.electricity)+cell(c.internet)+cell(c.computers)+
+          cell(c.disability_access)+cell(c.safe_environment)+"</tr>";
       }).join("");
     }
   }
@@ -191,10 +291,13 @@
     var campus = document.getElementById("infra-campus").value.trim();
     var fb = document.getElementById("infra-submit-feedback");
     if(!campus){
-      fb.textContent="Nama kampus wajib diisi."; fb.style.background="#FEE2E2"; fb.style.color="#991B1B"; fb.style.display="block"; return;
+      fb.textContent="Nama kampus wajib diisi.";
+      fb.style.background="#FEE2E2"; fb.style.color="#991B1B"; fb.style.display="block";
+      return;
     }
     var payload = {
-      campus:campus, faculty:document.getElementById("infra-faculty").value.trim()||null,
+      campus:campus,
+      faculty:document.getElementById("infra-faculty").value.trim()||null,
       electricity:document.getElementById("infra-electricity").checked,
       clean_water:document.getElementById("infra-water").checked,
       sanitation:document.getElementById("infra-sanitation").checked,
@@ -206,16 +309,17 @@
       notes:document.getElementById("infra-notes").value.trim()||null,
     };
     fetch("/konselor/api/infrastructure",{
-      method:"POST",credentials:"same-origin",
+      method:"POST", credentials:"same-origin",
       headers:{"Content-Type":"application/json","X-CSRFToken":getCsrf()},
       body:JSON.stringify(payload)
     }).then(function(r){return r.json();}).then(function(j){
       if(j.status==="success"){
-        fb.textContent="Laporan berhasil dikirim! (ID: "+j.report_id+")"; fb.style.background="#D1FAE5"; fb.style.color="#065F46";
-        fb.style.display="block";
+        fb.textContent="Laporan berhasil dikirim! (ID: "+j.report_id+")";
+        fb.style.background="#D1FAE5"; fb.style.color="#065F46"; fb.style.display="block";
         setTimeout(load,1000);
       } else {
-        fb.textContent=j.message||"Gagal."; fb.style.background="#FEE2E2"; fb.style.color="#991B1B"; fb.style.display="block";
+        fb.textContent=j.message||"Gagal.";
+        fb.style.background="#FEE2E2"; fb.style.color="#991B1B"; fb.style.display="block";
       }
     });
   });

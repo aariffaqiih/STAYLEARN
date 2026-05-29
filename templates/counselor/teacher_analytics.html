@@ -26,31 +26,44 @@
 <div id="ta-content" class="hidden">
 
   {# ── KPI Cards ── #}
-  <div class="batch-guide-row" style="margin-bottom:1.5rem;">
-    <div class="guide-card" style="flex:1; text-align:center;">
-      <div class="guide-step" style="background:var(--color-primary); font-size:1.5rem;" id="ta-avg-rating">—</div>
+  <div class="ta-summary-grid">
+
+    <div class="guide-card ta-summary-card">
+      <div class="guide-step ta-summary-icon"
+           style="background:var(--color-primary);"
+           id="ta-avg-rating">—</div>
       <div class="guide-title">Rata-rata Rating Pengajaran</div>
       <div class="guide-desc">dari skala 1–10</div>
     </div>
-    <div class="guide-card" style="flex:1; text-align:center;">
-      <div class="guide-step" style="background:var(--color-danger); font-size:1.5rem;" id="ta-low-count">—</div>
+
+    <div class="guide-card ta-summary-card">
+      <div class="guide-step ta-summary-icon"
+           style="background:var(--color-danger);"
+           id="ta-low-count">—</div>
       <div class="guide-title">Rating ≤ 4 (Butuh Perhatian)</div>
       <div class="guide-desc">Mahasiswa dengan penilaian rendah</div>
     </div>
-    <div class="guide-card" style="flex:1; text-align:center;">
-      <div class="guide-step" style="background:var(--color-warning); font-size:1.25rem;" id="ta-high-risk-avg">—</div>
+
+    <div class="guide-card ta-summary-card">
+      <div class="guide-step ta-summary-icon"
+           style="background:var(--color-warning);"
+           id="ta-high-risk-avg">—</div>
       <div class="guide-title">Avg Rating (Risiko Tinggi)</div>
       <div class="guide-desc">vs mahasiswa risiko rendah/sedang</div>
     </div>
-    <div class="guide-card" style="flex:1; text-align:center;">
-      <div class="guide-step" style="background:var(--color-success); font-size:1.25rem;" id="ta-total-data">—</div>
+
+    <div class="guide-card ta-summary-card">
+      <div class="guide-step ta-summary-icon"
+           style="background:var(--color-success);"
+           id="ta-total-data">—</div>
       <div class="guide-title">Total Data Poin</div>
       <div class="guide-desc">Prediksi yang dianalisis</div>
     </div>
+
   </div>
 
   {# ── Dua kolom ── #}
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.5rem;">
+  <div class="ta-two-col">
 
     <div class="card">
       <div class="card-header">
@@ -65,10 +78,8 @@
       <div class="card-header">
         <h2 class="card-title">Rekomendasi Pengembangan Dosen (SDG 4.c)</h2>
       </div>
-      <div style="padding:1rem;" id="ta-recs">
-      </div>
-      <div style="padding:0 1rem 1rem; font-size:0.825rem; color:var(--color-text-muted);" id="ta-compliance">
-      </div>
+      <div style="padding:1rem;" id="ta-recs"></div>
+      <div style="padding:0 1rem 1rem; font-size:0.825rem; color:var(--color-text-muted);" id="ta-compliance"></div>
     </div>
 
   </div>
@@ -78,8 +89,7 @@
     <div class="card-header">
       <h2 class="card-title">Korelasi: Kualitas Pengajaran vs Risiko Dropout</h2>
     </div>
-    <div style="padding:1rem; font-size:0.9rem; line-height:1.8;" id="ta-correlation">
-    </div>
+    <div style="padding:1rem; font-size:0.9rem; line-height:1.8;" id="ta-correlation"></div>
   </div>
 
   {# ── Mahasiswa dengan penilaian rendah ── #}
@@ -106,7 +116,118 @@
     </div>
     <div style="padding:0.75rem 1rem; font-size:0.8rem; color:var(--color-text-muted);" id="ta-ts"></div>
   </div>
+
 </div>
+
+<style>
+/* ── Wrapper ── */
+#ta-content {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ── Summary grid ── */
+.ta-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.ta-summary-card {
+  padding: 1rem 0.75rem !important;
+  text-align: center;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.ta-summary-icon {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto 0.75rem auto;
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  line-height: 1.1;
+  color: white;
+  white-space: nowrap;
+  overflow: visible !important;
+}
+
+.ta-summary-card .guide-title {
+  font-size: 0.72rem;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+}
+
+.ta-summary-card .guide-desc {
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--color-text-muted);
+}
+
+/* ── Dua kolom ── */
+.ta-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Tabel ── */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── Tablet ≤ 900px ── */
+@media (max-width: 900px) {
+  .ta-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .ta-two-col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── Mobile ≤ 600px ── */
+@media (max-width: 600px) {
+  .ta-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem;
+  }
+  .ta-summary-icon {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 0.66rem !important;
+  }
+  .ta-summary-card .guide-title {
+    font-size: 0.62rem !important;
+  }
+  .ta-summary-card .guide-desc {
+    font-size: 0.58rem !important;
+  }
+}
+
+/* ── Mobile kecil ≤ 400px ── */
+@media (max-width: 400px) {
+  .ta-summary-icon {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 0.6rem !important;
+  }
+  .ta-summary-card .guide-title {
+    font-size: 0.58rem !important;
+  }
+  .ta-summary-card .guide-desc {
+    font-size: 0.55rem !important;
+  }
+}
+</style>
 
 {% endblock %}
 
@@ -186,8 +307,9 @@
         "<p>Rata-rata rating pengajaran mahasiswa <strong>risiko tinggi: " + hr + "/10</strong>" +
         " vs <strong>risiko rendah/sedang: " + lr + "/10</strong>.</p>" +
         "<p>Selisih " + diff + " poin — " +
-        (parseFloat(diff) > 1 ? "<strong style='color:#EF4444;'>mahasiswa berisiko tinggi menilai pengajaran lebih rendah secara signifikan.</strong> Pertimbangkan peningkatan mutu pengajaran sebagai intervensi." :
-        "perbedaan tidak signifikan.") + "</p>";
+        (parseFloat(diff) > 1
+          ? "<strong style='color:#EF4444;'>mahasiswa berisiko tinggi menilai pengajaran lebih rendah secara signifikan.</strong> Pertimbangkan peningkatan mutu pengajaran sebagai intervensi."
+          : "perbedaan tidak signifikan.") + "</p>";
     } else {
       corrEl.innerHTML = "<p style='color:var(--color-text-muted);'>Belum ada cukup data untuk analisis korelasi.</p>";
     }

@@ -21,36 +21,47 @@
   <p id="eq-error-msg">Gagal memuat data.</p>
   <button class="btn btn-outline btn-sm" id="eq-retry">Coba Lagi</button>
 </div>
+
 <div id="eq-content" class="hidden">
 
   {# Alerts #}
   <div id="eq-alerts" style="margin-bottom:1.5rem;"></div>
 
   {# Parity Index Cards #}
-  <div class="batch-guide-row" style="margin-bottom:1.5rem;">
-    <div class="guide-card" style="flex:1;text-align:center;">
-      <div class="guide-step" id="eq-pi-gender" style="font-size:1.4rem;">—</div>
+  <div class="eq-summary-grid">
+
+    <div class="guide-card eq-summary-card">
+      <div class="guide-step eq-summary-icon" id="eq-pi-gender">—</div>
       <div class="guide-title">Parity Index Gender</div>
       <div class="guide-desc">Target: 0.97–1.03 (P/L dropout ratio)</div>
     </div>
-    <div class="guide-card" style="flex:1;text-align:center;">
-      <div class="guide-step" id="eq-pi-disab" style="font-size:1.4rem;">—</div>
+
+    <div class="guide-card eq-summary-card">
+      <div class="guide-step eq-summary-icon" id="eq-pi-disab">—</div>
       <div class="guide-title">Parity Index Disabilitas</div>
       <div class="guide-desc">Target: 0.90–1.10</div>
     </div>
-    <div class="guide-card" style="flex:1;text-align:center;">
-      <div class="guide-step" id="eq-gender-data" style="background:var(--color-primary);">—</div>
+
+    <div class="guide-card eq-summary-card">
+      <div class="guide-step eq-summary-icon"
+           style="background:var(--color-primary);"
+           id="eq-gender-data">—</div>
       <div class="guide-title">Mahasiswa dengan Data Gender</div>
       <div class="guide-desc">dari total mahasiswa</div>
     </div>
-    <div class="guide-card" style="flex:1;text-align:center;">
-      <div class="guide-step" id="eq-total" style="background:var(--color-success);">—</div>
+
+    <div class="guide-card eq-summary-card">
+      <div class="guide-step eq-summary-icon"
+           style="background:var(--color-success);"
+           id="eq-total">—</div>
       <div class="guide-title">Total Mahasiswa Dianalisis</div>
+      <div class="guide-desc">&nbsp;</div>
     </div>
+
   </div>
 
   {# Charts row #}
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem;">
+  <div class="eq-two-col">
     <div class="card">
       <div class="card-header"><h2 class="card-title">Risiko Dropout per Gender</h2></div>
       <div style="padding:1rem;position:relative;height:220px;"><canvas id="eq-chart-gender"></canvas></div>
@@ -89,7 +100,9 @@
       <div id="eq-update-feedback" style="display:none;padding:0.75rem;border-radius:var(--radius-md);margin-bottom:1rem;font-size:0.875rem;"></div>
       <div class="form-group">
         <label class="form-label">Student ID</label>
-        <input type="number" id="eq-student-id" class="form-control" placeholder="ID mahasiswa (dari URL halaman detail)" style="width:180px;"/>
+        <input type="number" id="eq-student-id" class="form-control"
+               placeholder="ID mahasiswa (dari URL halaman detail)"
+               style="width:180px;"/>
       </div>
       <div class="form-group">
         <label class="form-label">Gender</label>
@@ -113,30 +126,147 @@
       <button class="btn btn-primary btn-sm" id="eq-update-btn">Simpan Data Equity</button>
     </div>
   </div>
+
 </div>
 
+<style>
+/* ── Wrapper ── */
+#eq-content {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ── Summary grid ── */
+.eq-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.eq-summary-card {
+  padding: 1rem 0.75rem !important;
+  text-align: center;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.eq-summary-icon {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 auto 0.75rem auto;
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  line-height: 1.1;
+  color: white;
+  white-space: nowrap;
+  overflow: visible !important;
+  background: #94A3B8;
+}
+
+.eq-summary-card .guide-title {
+  font-size: 0.72rem;
+  line-height: 1.3;
+  margin-bottom: 0.25rem;
+}
+
+.eq-summary-card .guide-desc {
+  font-size: 0.68rem;
+  line-height: 1.35;
+  color: var(--color-text-muted);
+}
+
+/* ── Dua kolom ── */
+.eq-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Tabel ── */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── Tablet ≤ 900px ── */
+@media (max-width: 900px) {
+  .eq-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .eq-two-col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ── Mobile ≤ 600px ── */
+@media (max-width: 600px) {
+  .eq-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem;
+  }
+  .eq-summary-icon {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 0.66rem !important;
+  }
+  .eq-summary-card .guide-title {
+    font-size: 0.62rem !important;
+  }
+  .eq-summary-card .guide-desc {
+    font-size: 0.58rem !important;
+  }
+}
+
+/* ── Mobile kecil ≤ 400px ── */
+@media (max-width: 400px) {
+  .eq-summary-icon {
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 0.6rem !important;
+  }
+  .eq-summary-card .guide-title {
+    font-size: 0.58rem !important;
+  }
+  .eq-summary-card .guide-desc {
+    font-size: 0.55rem !important;
+  }
+}
+</style>
+
 {% endblock %}
+
 {% block counselor_scripts %}
 <script nonce="{{ csp_nonce }}">
 (function () {
   "use strict";
   var charts = {};
 
-  function esc(s) { return String(s||"").replace(/[&<>]/g,function(m){return m==="&"?"&amp;":m==="<"?"&lt;":"&gt;"; }); }
-  function el(id){ return document.getElementById(id); }
+  function esc(s) {
+    return String(s||"").replace(/[&<>]/g, function(m) {
+      return m==="&" ? "&amp;" : m==="<" ? "&lt;" : "&gt;";
+    });
+  }
+  function el(id) { return document.getElementById(id); }
 
   function load() {
     el("eq-loading").classList.remove("hidden");
     el("eq-error").classList.add("hidden");
     el("eq-content").classList.add("hidden");
-    fetch("/konselor/api/equity-extended",{credentials:"same-origin"})
-      .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
-      .then(function(j){
-        if(j.status!=="success")throw new Error(j.message);
+    fetch("/konselor/api/equity-extended", { credentials: "same-origin" })
+      .then(function(r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j) {
+        if (j.status !== "success") throw new Error(j.message);
         render(j.data);
       })
-      .catch(function(e){
-        el("eq-error-msg").textContent="Gagal: "+e.message;
+      .catch(function(e) {
+        el("eq-error-msg").textContent = "Gagal: " + e.message;
         el("eq-loading").classList.add("hidden");
         el("eq-error").classList.remove("hidden");
       });
@@ -145,109 +275,158 @@
   function render(d) {
     // Alerts
     var alertsEl = el("eq-alerts");
-    alertsEl.innerHTML = (d.alerts||[]).map(function(a){
-      var bg = a.severity==="warning" ? "var(--color-warning-light)" : "var(--color-danger-light)";
-      var border = a.severity==="warning" ? "var(--color-warning)" : "var(--color-danger)";
+    alertsEl.innerHTML = (d.alerts||[]).map(function(a) {
+      var bg     = a.severity==="warning" ? "var(--color-warning-light)" : "var(--color-danger-light)";
+      var border = a.severity==="warning" ? "var(--color-warning)"       : "var(--color-danger)";
       return "<div style='background:"+bg+";border-left:4px solid "+border+";border-radius:var(--radius-md);padding:0.875rem 1rem;margin-bottom:0.5rem;font-size:0.875rem;'>⚠️ "+esc(a.message)+"</div>";
     }).join("") || "";
 
     // Parity indices
-    var pi = d.parity_indices || {};
+    var pi  = d.parity_indices || {};
     var gpi = pi.gender;
-    if(gpi){
+    if (gpi) {
       var gpiEl = el("eq-pi-gender");
       gpiEl.textContent = gpi.value;
-      gpiEl.style.background = (gpi.value>=0.97&&gpi.value<=1.03) ? "var(--color-success)" : "var(--color-warning)";
-    } else { el("eq-pi-gender").textContent = "N/A"; el("eq-pi-gender").style.background="#94A3B8"; }
+      gpiEl.style.background = (gpi.value >= 0.97 && gpi.value <= 1.03)
+        ? "var(--color-success)" : "var(--color-warning)";
+    } else {
+      el("eq-pi-gender").textContent = "N/A";
+      el("eq-pi-gender").style.background = "#94A3B8";
+    }
+
     var dpi = pi.disability;
-    if(dpi){
+    if (dpi) {
       var dpiEl = el("eq-pi-disab");
       dpiEl.textContent = dpi.value;
-      dpiEl.style.background = (dpi.value>=0.9&&dpi.value<=1.1) ? "var(--color-success)" : "var(--color-warning)";
-    } else { el("eq-pi-disab").textContent = "N/A"; el("eq-pi-disab").style.background="#94A3B8"; }
+      dpiEl.style.background = (dpi.value >= 0.9 && dpi.value <= 1.1)
+        ? "var(--color-success)" : "var(--color-warning)";
+    } else {
+      el("eq-pi-disab").textContent = "N/A";
+      el("eq-pi-disab").style.background = "#94A3B8";
+    }
 
     el("eq-gender-data").textContent = d.total_with_gender_data + " / " + d.total_students;
     el("eq-total").textContent = d.total_students;
 
     // Gender chart
-    var gData = d.gender || {};
+    var gData   = d.gender || {};
     var gLabels = Object.keys(gData);
-    var gVals = gLabels.map(function(k){ return Math.round(gData[k].avg_p_dropout*100*10)/10; });
-    if(charts.gender) charts.gender.destroy();
-    charts.gender = new Chart(el("eq-chart-gender"),{
-      type:"bar", data:{labels:gLabels,datasets:[{
-        label:"Avg risiko dropout (%)", data:gVals,
-        backgroundColor:["#3B82F6","#EC4899","#94A3B8"], borderRadius:4
-      }]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,max:100}}}
+    var gVals   = gLabels.map(function(k) { return Math.round(gData[k].avg_p_dropout * 100 * 10) / 10; });
+    if (charts.gender) charts.gender.destroy();
+    charts.gender = new Chart(el("eq-chart-gender"), {
+      type: "bar",
+      data: {
+        labels: gLabels,
+        datasets: [{
+          label: "Avg risiko dropout (%)", data: gVals,
+          backgroundColor: ["#3B82F6","#EC4899","#94A3B8"], borderRadius: 4
+        }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: { y: { beginAtZero: true, max: 100 } }
+      }
     });
 
     // Vulnerability chart
-    var vLabels=[], vVals=[];
-    var dims = [["disability",d.disability],["indigenous",d.indigenous],["conflict",d.conflict]];
-    dims.forEach(function(pair){
-      var label=pair[0], agg=pair[1]||{};
-      Object.keys(agg).forEach(function(k){
-        vLabels.push(k.substring(0,20));
-        vVals.push(Math.round(agg[k].avg_p_dropout*100*10)/10);
+    var vLabels = [], vVals = [];
+    var dims = [["disability", d.disability], ["indigenous", d.indigenous], ["conflict", d.conflict]];
+    dims.forEach(function(pair) {
+      var label = pair[0], agg = pair[1] || {};
+      Object.keys(agg).forEach(function(k) {
+        vLabels.push(k.substring(0, 20));
+        vVals.push(Math.round(agg[k].avg_p_dropout * 100 * 10) / 10);
       });
     });
-    if(charts.vuln) charts.vuln.destroy();
-    charts.vuln = new Chart(el("eq-chart-vuln"),{
-      type:"bar", data:{labels:vLabels,datasets:[{
-        label:"Avg risiko dropout (%)", data:vVals,
-        backgroundColor:"#7C3AED", borderRadius:4
-      }]},
-      options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
-        scales:{y:{beginAtZero:true,max:100},x:{ticks:{font:{size:10}}}}}
+    if (charts.vuln) charts.vuln.destroy();
+    charts.vuln = new Chart(el("eq-chart-vuln"), {
+      type: "bar",
+      data: {
+        labels: vLabels,
+        datasets: [{
+          label: "Avg risiko dropout (%)", data: vVals,
+          backgroundColor: "#7C3AED", borderRadius: 4
+        }]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: { y: { beginAtZero: true, max: 100 }, x: { ticks: { font: { size: 10 } } } }
+      }
     });
 
     // Detail table
     var tbody = el("eq-detail-tbody");
-    var rows = [];
-    function addRows(dimName, agg){
-      Object.keys(agg||{}).forEach(function(k){
-        var v=agg[k];
-        rows.push("<tr><td>"+esc(dimName)+"</td><td>"+esc(k)+"</td><td class='numeric'>"+v.count+"</td>"+
-          "<td class='numeric'>"+(v.avg_p_dropout*100).toFixed(1)+"%</td>"+
-          "<td class='numeric'>"+v.high_risk_pct+"%</td></tr>");
+    var rows  = [];
+    function addRows(dimName, agg) {
+      Object.keys(agg||{}).forEach(function(k) {
+        var v = agg[k];
+        rows.push(
+          "<tr><td>" + esc(dimName) + "</td><td>" + esc(k) + "</td>" +
+          "<td class='numeric'>" + v.count + "</td>" +
+          "<td class='numeric'>" + (v.avg_p_dropout * 100).toFixed(1) + "%</td>" +
+          "<td class='numeric'>" + v.high_risk_pct + "%</td></tr>"
+        );
       });
     }
-    addRows("Gender",d.gender);addRows("Disabilitas",d.disability);
-    addRows("Adat",d.indigenous);addRows("Konflik",d.conflict);
-    tbody.innerHTML = rows.join("") || "<tr><td colspan='5' style='text-align:center;color:var(--color-text-muted);'>Belum ada data equity. Update data mahasiswa di bawah.</td></tr>";
+    addRows("Gender", d.gender);
+    addRows("Disabilitas", d.disability);
+    addRows("Adat", d.indigenous);
+    addRows("Konflik", d.conflict);
+    tbody.innerHTML = rows.join("") ||
+      "<tr><td colspan='5' style='text-align:center;color:var(--color-text-muted);'>Belum ada data equity. Update data mahasiswa di bawah.</td></tr>";
 
-    el("eq-ts").textContent = "Diperbarui: "+(d.computed_at||"—");
+    el("eq-ts").textContent = "Diperbarui: " + (d.computed_at || "—");
     el("eq-loading").classList.add("hidden");
     el("eq-content").classList.remove("hidden");
   }
 
   // Update student equity
-  el("eq-update-btn").addEventListener("click",function(){
+  el("eq-update-btn").addEventListener("click", function() {
     var sid = parseInt(el("eq-student-id").value);
-    var fb = el("eq-update-feedback");
-    if(!sid||isNaN(sid)){
-      fb.textContent="Student ID tidak valid."; fb.style.background="#FEE2E2"; fb.style.color="#991B1B"; fb.style.display="block"; return;
+    var fb  = el("eq-update-feedback");
+    if (!sid || isNaN(sid)) {
+      fb.textContent = "Student ID tidak valid.";
+      fb.style.background = "#FEE2E2";
+      fb.style.color = "#991B1B";
+      fb.style.display = "block";
+      return;
     }
-    var gender = el("eq-gender").value || null;
-    var payload = { disability_status: el("eq-disability").checked, indigenous: el("eq-indigenous").checked, conflict_affected: el("eq-conflict").checked };
-    if(gender) payload.gender = gender;
-    fetch("/konselor/api/students/"+sid+"/equity",{
-      method:"PATCH", credentials:"same-origin",
-      headers:{"Content-Type":"application/json","X-CSRFToken":document.querySelector('meta[name="csrf-token"]').getAttribute("content")},
-      body:JSON.stringify(payload)
-    }).then(function(r){return r.json();}).then(function(j){
-      if(j.status==="success"){
-        fb.textContent="Data equity berhasil disimpan!"; fb.style.background="#D1FAE5"; fb.style.color="#065F46";
+    var gender  = el("eq-gender").value || null;
+    var payload = {
+      disability_status: el("eq-disability").checked,
+      indigenous:        el("eq-indigenous").checked,
+      conflict_affected: el("eq-conflict").checked
+    };
+    if (gender) payload.gender = gender;
+
+    fetch("/konselor/api/students/" + sid + "/equity", {
+      method: "PATCH",
+      credentials: "same-origin",
+      headers: {
+        "Content-Type": "application/json",
+        "X-CSRFToken": document.querySelector('meta[name="csrf-token"]').getAttribute("content")
+      },
+      body: JSON.stringify(payload)
+    })
+    .then(function(r) { return r.json(); })
+    .then(function(j) {
+      if (j.status === "success") {
+        fb.textContent      = "Data equity berhasil disimpan!";
+        fb.style.background = "#D1FAE5";
+        fb.style.color      = "#065F46";
       } else {
-        fb.textContent=j.message||"Gagal."; fb.style.background="#FEE2E2"; fb.style.color="#991B1B";
+        fb.textContent      = j.message || "Gagal.";
+        fb.style.background = "#FEE2E2";
+        fb.style.color      = "#991B1B";
       }
-      fb.style.display="block";
+      fb.style.display = "block";
     });
   });
 
-  el("eq-retry").addEventListener("click",load);
-  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",load);
+  el("eq-retry").addEventListener("click", load);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", load);
   else load();
 })();
 </script>

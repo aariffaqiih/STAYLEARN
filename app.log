@@ -1421,3 +1421,501 @@ NameError: name 'get_advice' is not defined
 2026-05-18 09:08:48,539 INFO [8093bf06-e971-4434-985e-2e307cc446a4] Prediksi individu berhasil, risk_level=tinggi p_stay=5.4
 2026-05-18 09:10:30,864 INFO [f43b16a7-e891-436c-89c5-48c238f0f884] GET /batch accessed
 2026-05-18 09:26:13,638 INFO [fe90441c-04d0-4ca8-b1ad-554670d26b72] GET / accessed
+2026-05-23 23:50:17,901 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-23 23:50:17,936 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-23 23:50:38,651 INFO [bad98af4-3f7b-48ff-9fe9-1dbf9e4a628e] GET / accessed
+2026-05-23 23:52:53,958 INFO [bb2ede60-15b3-4b48-80ab-72f9981ec84d] POST /api/predict accessed
+2026-05-23 23:52:56,610 ERROR [bb2ede60-15b3-4b48-80ab-72f9981ec84d] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:53:04,709 INFO [dc950eef-6b5a-4469-a859-c14fff7a9c85] POST /api/predict accessed
+2026-05-23 23:53:04,714 ERROR [dc950eef-6b5a-4469-a859-c14fff7a9c85] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:53:05,625 INFO [e3a3e52d-72b3-450b-94e3-b7468096b553] POST /api/predict accessed
+2026-05-23 23:53:05,634 ERROR [e3a3e52d-72b3-450b-94e3-b7468096b553] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:53:06,355 INFO [13bd32e2-14ff-4c7f-a1b9-45ecd8276085] POST /api/predict accessed
+2026-05-23 23:53:06,363 ERROR [13bd32e2-14ff-4c7f-a1b9-45ecd8276085] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:53:09,072 INFO [0665d5aa-f7a1-496f-87fb-9b88586bbb8c] POST /api/predict accessed
+2026-05-23 23:53:09,080 ERROR [0665d5aa-f7a1-496f-87fb-9b88586bbb8c] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:53:29,148 INFO [2c7492a9-e844-4336-b3c2-f62a165e5ffb] POST /api/predict accessed
+2026-05-23 23:53:29,159 ERROR [2c7492a9-e844-4336-b3c2-f62a165e5ffb] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.8.0 kompatibel.
+2026-05-23 23:58:51,531 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-23 23:58:51,547 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-23 23:58:59,551 INFO [1794e189-75fa-4db8-8b49-3fe2243ec708] GET / accessed
+2026-05-23 23:59:09,970 INFO [8e03e7d7-b3be-4876-9fc7-ec3d49e545e2] GET /api/random accessed
+2026-05-23 23:59:09,970 INFO [8e03e7d7-b3be-4876-9fc7-ec3d49e545e2] Random data generated
+2026-05-23 23:59:12,827 INFO [01cdc7f6-a1f9-4a1d-a685-2a8d13516c61] POST /api/predict accessed
+2026-05-23 23:59:13,187 ERROR [01cdc7f6-a1f9-4a1d-a685-2a8d13516c61] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+2026-05-23 23:59:14,978 INFO [9aa817e1-080d-4b51-a41b-ca1ed14e5a35] POST /api/predict accessed
+2026-05-23 23:59:14,986 ERROR [9aa817e1-080d-4b51-a41b-ca1ed14e5a35] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+2026-05-24 00:00:26,502 INFO [3dadc1be-9de5-4736-a299-474a5f926241] POST /api/predict accessed
+2026-05-24 00:00:26,647 ERROR [3dadc1be-9de5-4736-a299-474a5f926241] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+2026-05-24 00:00:39,975 INFO [c4317df6-210d-435f-a003-01faedd5c484] POST /api/predict accessed
+2026-05-24 00:00:39,979 ERROR [c4317df6-210d-435f-a003-01faedd5c484] Kesalahan tak terduga pada prediksi individu: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+Traceback (most recent call last):
+  File "D:\STAYLEARN\predictor.py", line 223, in model
+    self._model = joblib.load(self._model_path)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 749, in load
+    obj = _unpickle(
+          ^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\numpy_pickle.py", line 626, in _unpickle
+    obj = unpickler.load()
+          ^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1255, in load
+    dispatch[key[0]](self)
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1580, in load_stack_global
+    self.append(self.find_class(module, name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 1623, in find_class
+    return _getattribute(sys.modules[module], name)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\AppData\Local\Programs\Python\Python312\Lib\pickle.py", line 326, in _getattribute
+    raise AttributeError("Can't get attribute {!r} on {!r}"
+AttributeError: Can't get attribute '_RemainderColsList' on <module 'sklearn.compose._column_transformer' from 'C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\sklearn\\compose\\_column_transformer.py'>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\STAYLEARN\app.py", line 497, in predict
+    result = predictor.predict_single(payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 314, in predict_single
+    proba = self.model.predict_proba(df)[0]
+            ^^^^^^^^^^
+  File "D:\STAYLEARN\predictor.py", line 227, in model
+    raise RuntimeError(
+RuntimeError: Gagal memuat model. Pastikan scikit-learn versi 1.4.2 kompatibel.
+2026-05-24 00:09:36,563 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-24 00:09:36,578 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-24 00:09:39,559 INFO [8b8831a5-bd39-4f57-9f92-52c9b9bd8ff2] GET / accessed
+2026-05-24 00:09:59,480 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-24 00:09:59,495 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-24 00:10:11,868 INFO [8af507a2-383c-4173-8262-43940a221c4e] GET / accessed
+2026-05-24 00:10:14,812 INFO [da838ca1-8292-4416-ba90-8eaf5b95199c] GET /api/random accessed
+2026-05-24 00:10:14,812 INFO [da838ca1-8292-4416-ba90-8eaf5b95199c] Random data generated
+2026-05-24 00:10:17,280 INFO [66f4da82-bf7e-47c5-9d93-0fcc0fc2a77f] POST /api/predict accessed
+2026-05-24 00:10:21,350 INFO [66f4da82-bf7e-47c5-9d93-0fcc0fc2a77f] Prediksi individu berhasil, risk_level=tinggi p_stay=0.0
+2026-05-24 00:10:29,262 INFO [aa2bc897-63ff-4174-ba6d-97e7152e7c4f] GET /batch accessed
+2026-05-24 00:11:07,864 INFO [75aa9633-179a-4d6c-a0c2-461793b14cd1] GET /batch accessed
+2026-05-24 00:11:40,186 INFO [d9cbbff6-e614-4339-b318-27a48a89818f] POST /api/batch accessed
+2026-05-24 00:11:40,220 INFO [d9cbbff6-e614-4339-b318-27a48a89818f] Batch prediksi selesai, sukses=5 gagal=0 hash=9ba487a71cd42b39f3a21551914c13307a97ef0464bd7a8b91ce148c02565b81
+2026-05-24 00:11:51,349 INFO [7430a79c-5ba0-4e4c-be38-5e4b7ce2e293] GET / accessed
+2026-05-24 00:11:53,141 INFO [53c0f3cc-7b90-4fb1-bf4c-3b7696d514c3] GET /api/random accessed
+2026-05-24 00:11:53,141 INFO [53c0f3cc-7b90-4fb1-bf4c-3b7696d514c3] Random data generated
+2026-05-24 00:15:00,835 INFO [433968a8-233d-4156-9f6b-465f2215786f] GET /batch accessed
+2026-05-24 00:15:01,901 INFO [bd8bab39-91e6-46d0-8d47-6a29f7d1dc76] GET / accessed
+2026-05-24 00:15:05,255 INFO [c6ad38ee-d98a-4bfc-a4fa-00179933658f] GET /batch accessed
+2026-05-26 07:06:03,690 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-26 07:06:03,722 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-26 07:06:18,645 INFO [5315771f-c559-4d35-a5fa-17b36fdaa7f2] GET / accessed
+2026-05-26 07:06:30,953 INFO [216ef449-1302-46d9-a4be-1e11a1bc17bf] GET /batch accessed
+2026-05-26 07:08:54,686 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-27 21:26:25,030 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-27 21:26:25,055 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-27 21:26:30,418 INFO [cebbb33d-0075-4a79-9c68-5a149f25fbe5] GET / accessed
+2026-05-27 21:26:37,618 INFO [9e729691-268f-4bfd-904e-122cebe8a207] GET /api/random accessed
+2026-05-27 21:26:37,619 INFO [9e729691-268f-4bfd-904e-122cebe8a207] Random data generated
+2026-05-27 21:26:43,015 INFO [f7d5068a-1c32-4412-a65b-09361f78b830] POST /api/predict accessed
+2026-05-27 21:26:53,286 INFO [f7d5068a-1c32-4412-a65b-09361f78b830] Prediksi individu berhasil, risk_level=rendah p_stay=97.3
+2026-05-27 21:27:08,814 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-27 21:28:02,099 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-27 21:28:16,402 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-27 21:28:29,460 WARNING [-] Gagal login untuk username: admin.umum dari IP: 127.0.0.1
+2026-05-27 21:28:37,074 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-28 13:52:36,277 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-28 13:52:36,301 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-28 14:00:46,713 INFO [ae5fa592-befa-451a-b7c0-6d4fcfa49c49] GET / accessed
+2026-05-29 14:08:03,442 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:08:03,460 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:08:13,186 INFO [fc9e96c5-0e29-419c-b112-7c8e7514f1e7] GET / accessed
+2026-05-29 14:08:17,882 INFO [ef702c59-2e73-4f93-acb9-1b70d5293d38] GET /batch accessed
+2026-05-29 14:09:44,316 INFO [eced17c0-1216-4716-a41e-7589a0d1046b] GET / accessed
+2026-05-29 14:11:36,833 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:11:36,864 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:11:49,399 INFO [0ec88a4a-4401-49dd-929b-5d374ba5d1ab] GET / accessed
+2026-05-29 14:15:50,624 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:15:50,644 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:15:58,217 INFO [82affead-0844-405f-a561-b8f27d09417d] GET / accessed
+2026-05-29 14:17:09,043 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:17:09,054 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:17:15,229 INFO [4358ca91-bdf5-4fe0-ba4a-7b68f7c8892a] GET / accessed
+2026-05-29 14:19:33,301 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:19:33,316 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:19:38,918 INFO [30e33830-1e4f-4bff-aacb-ba9ae3b1f08b] GET / accessed
+2026-05-29 14:21:40,529 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:21:40,543 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:21:45,497 INFO [832c0fcf-b288-4d2b-bd7b-d55fe06e9588] GET / accessed
+2026-05-29 14:26:48,130 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:26:48,144 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:26:53,716 INFO [1ca109f1-1796-46e8-b293-627b2ba12a6f] GET / accessed
+2026-05-29 14:27:40,993 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:27:41,006 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:30:39,970 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:30:39,982 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:33:08,596 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:33:08,608 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:36:23,676 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:36:23,689 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:37:35,621 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:37:35,633 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:40:23,811 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:40:23,825 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:44:02,597 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:44:02,615 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:44:53,972 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:44:53,985 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:50:06,042 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:50:06,054 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:52:48,024 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:52:48,037 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:52:57,771 WARNING [-] Gagal login untuk username: admin dari IP: 127.0.0.1
+2026-05-29 14:55:49,002 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:55:49,022 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:57:32,424 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:57:32,440 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 14:58:45,151 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 14:58:45,164 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:02:13,042 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:02:13,053 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:03:26,219 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:03:26,233 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:07:12,346 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:07:12,362 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:10:17,558 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:10:17,573 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:18:07,220 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:18:07,266 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:26:06,539 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:26:06,550 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:26:23,269 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:26:23,283 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:26:42,392 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:26:42,406 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:27:02,407 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:27:02,421 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:27:29,472 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:27:29,487 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:30:09,003 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:30:09,015 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:36:07,259 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:36:07,276 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:38:09,974 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:38:09,986 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:38:33,432 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:38:33,445 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:39:01,627 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:39:01,640 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:40:51,365 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:40:51,379 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:41:06,454 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:41:06,465 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:43:40,157 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:43:40,172 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:45:46,276 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:45:46,289 INFO [-] AI Engine initialized (Groq/HF backends)
+2026-05-29 15:48:03,523 INFO [-] Database berhasil diinisialisasi dan diverifikasi
+2026-05-29 15:48:03,537 INFO [-] AI Engine initialized (Groq/HF backends)
